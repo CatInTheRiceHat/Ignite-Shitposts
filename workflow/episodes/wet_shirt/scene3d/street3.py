@@ -77,6 +77,8 @@ def _toon(m, shadow=(0.46, 0.38, 0.74), mid=(0.76, 0.68, 0.88), lit=(1.08, 1.0, 
     if b is None or out is None:
         return
     gentle = crevice == 0.0 or min(shadow) >= 0.80
+    if m.name.startswith("M3_shirt"):                             # the shirt keeps soft folds (deep violet ones read as stains)
+        shadow, mid, lit, gentle = (0.60, 0.57, 0.78), (0.86, 0.84, 0.93), (1.10, 1.03, 0.92), True
     if not gentle:
         if rim and FOLK_TINT:                                     # a citizen in shade stays ORANGE: a plum shade turned the cream of
             shadow, mid, lit = (0.58, 0.41, 0.33), (0.86, 0.73, 0.64), (1.06, 1.0, 0.90)      # their faces dusky pink (audit of v5)
@@ -141,7 +143,21 @@ def _toon(m, shadow=(0.46, 0.38, 0.74), mid=(0.76, 0.68, 0.88), lit=(1.08, 1.0, 
         nt.links.new(src, mul.inputs["A"])
     else:
         mul.inputs["A"].default_value = b.inputs["Base Color"].default_value
-    nt.links.new(ramp.outputs["Color"], mul.inputs["B"])
+    tone = ramp.outputs["Color"]
+    if rim and src is not None:
+        # Audit of the film (2026-11-29): when Sol turns or bows, the edge between two shading steps fell across his
+        # cream face as a pale band or ellipse, which on a mouthless face reads as a mark or a smile line. Wherever his
+        # own colour is the cream of the face, the shading is held at the lit step; the orange of his body still shades.
+        fb = nt.nodes.new("ShaderNodeRGBToBW")
+        nt.links.new(src, fb.inputs["Color"])
+        face = mth('DIVIDE', mth('SUBTRACT', fb.outputs["Val"], 0.50), 0.18, clamp=True)
+        keep = nt.nodes.new("ShaderNodeMix")
+        keep.data_type = 'RGBA'
+        keep.inputs["B"].default_value = tuple(lit) + (1,)
+        nt.links.new(face, keep.inputs["Factor"])
+        nt.links.new(tone, keep.inputs["A"])
+        tone = keep.outputs["Result"]
+    nt.links.new(tone, mul.inputs["B"])
     col = mul.outputs["Result"]
     in_shadow = mth('LESS_THAN', fac, 0.34)
     if not gentle:
@@ -401,9 +417,10 @@ def build_gobo(seed=4, target=(-0.4, 0.4, 0.8), dist=6.0, half=(9.5, 6.0), pools
             p = (n - 0.16) / 0.20 + 0.12                           # how likely a leaf is here: clumps with ragged, thinning edges
             P = Cc + U * a + V * b_
             for px, py, pz, pr in pools:
-                G = P - L * ((P.z - pz) / L.z)
-                dd = math.hypot(G.x - px, G.y - py)
-                p = min(p, (dd - pr) / (0.45 * pr))
+                for zz, rr in ((pz, pr), (pz + 0.42, 0.72 * pr)):  # at his middle, and at his flame tips (a leaf shadow there read as a blotch)
+                    G = P - L * ((P.z - zz) / L.z)
+                    dd = math.hypot(G.x - px, G.y - py)
+                    p = min(p, (dd - rr) / (0.45 * rr))
             if thin:
                 G = P - L * ((P.z - 0.45) / L.z)
                 if thin[0] < G.x < thin[1] and thin[2] < G.y < thin[3]:
@@ -1082,9 +1099,9 @@ def sculpt_shirt(sh):
         d = min(max((TEE_TOP - z) / TEE_LEN, 0.0), 1.0)           # 0 at the shoulders .. 1 at the hem
         dy = -0.028 * math.cos(math.pi * x / (2 * TEE_SL)) * (0.35 + 0.65 * d)
         ph = (abs(x) * 0.62 + (TEE_TOP - z) * 0.80) / 0.098       # folds sagging from the two shoulders
-        dy -= 0.017 * math.sin(TAU * ph) * d ** 0.6 * (1 - 0.55 * d) * min(abs(x) / 0.02 + 0.5, 1.0)
-        dy -= 0.027 * math.sin(TAU * x / 0.086 + 0.7) * d ** 2.2  # pipes at the hem
-        dz = 0.006 * math.sin(TAU * x / 0.086 + 0.7 + 1.57) * d ** 3
+        dy -= 0.011 * math.sin(TAU * ph) * d ** 0.6 * (1 - 0.55 * d) * min(abs(x) / 0.02 + 0.5, 1.0)
+        dy -= 0.014 * math.sin(TAU * x / 0.086 + 0.7) * d ** 2.2  # pipes at the hem
+        dz = 0.002 * math.sin(TAU * x / 0.086 + 0.7 + 1.57) * d ** 3
         if abs(x) > TEE_BW:                                       # the sleeves droop and curl back
             k = (abs(x) - TEE_BW) / (TEE_SL - TEE_BW)
             dz -= 0.018 * k ** 1.5
@@ -1113,6 +1130,17 @@ def sculpt_shirt(sh):
     sh["lift"] = (0.050, 0.050, GRIP_X)                           # (back, up, sideways) in the shirt's own units
     sh["mesh"].location = (sh["lift"][2], sh["lift"][0], sh["lift"][1])
     sh["mesh"].rotation_euler = (0, D(7.0), 0)
+    # the hem never goes through the ground: when his arm drops low the shirt stops with its hem on the bricks
+    fl = sh["root"].constraints.new('LIMIT_LOCATION')
+    fl.use_min_z, fl.owner_space = True, 'WORLD'
+    sh["floor"] = fl
+    shirt_floor(sh, 0.0)
+
+
+def shirt_floor(sh, ground=0.0):
+    """Set the level the shirt's hem may not go below (the bricks; lower for the gutter in the last shot)."""
+    k = sh["root"].scale[2]
+    sh["floor"].min_z = ground + 0.012 + (TEE_LEN - TEE_TOP - sh["lift"][1] + 0.02) * k
 
 
 _shirt_point_v2 = shirt_point
@@ -1371,6 +1399,7 @@ def build_folk3(name, loc, yaw=0.0, size=0.85, wear=None, tint=(0.5, 0.85, 0.92)
         sol = build_sol2(loc, 0)
     finally:
         FOLK_TINT = None
+    no_mark_shadows(sol)
     hand = _hand(sol, "arm_r")
     sol["root"].scale = (size, size, size)
     if wear:
@@ -1382,8 +1411,8 @@ def build_folk3(name, loc, yaw=0.0, size=0.85, wear=None, tint=(0.5, 0.85, 0.92)
             box("FOLK3_bag_flap_" + name, "bag", (0, -0.046, -0.105), (0.165, 0.012, 0.07), parent=pr)
             torus("FOLK3_bag_handle_" + name, "bag", (0, 0, -0.045), 0.045, 0.011, parent=pr, rot=(D(90), 0, 0))
         else:
-            cone("FOLK3_cup_" + name, "cup", (0, -0.02, -0.035), 0.032, 0.042, 0.085, parent=pr)
-            cone("FOLK3_cup_lid_" + name, "bag", (0, -0.02, 0.05), 0.045, 0.040, 0.014, parent=pr)
+            cone("FOLK3_cup_" + name, (0.74, 0.52, 0.32), (0, -0.02, -0.035), 0.032, 0.042, 0.085, parent=pr)      # a brown paper cup
+            cone("FOLK3_cup_lid_" + name, "cup", (0, -0.02, 0.05), 0.045, 0.040, 0.014, parent=pr)
     return {"sol": sol, "root": sol["root"], "size": size, "home": tuple(loc), "yaw": yaw, "wear": wear,
             "ph": sum(ord(c) for c in name) % 7}
 
@@ -1580,3 +1609,13 @@ def dress_table():
     for i in (-1, 1):
         box(f"PRP_crate3_slat{i}", "box_w", (TABLE[0] + 0.02, TABLE[1] + 0.62 - 0.203, CRATE_H / 2 + i * 0.055), (0.53, 0.012, 0.05))
     return c
+
+
+def no_mark_shadows(sol):
+    """Sol's emotion marks (stars, bulb, flowers ...) float beside him and must not shade him: a star's shadow on his
+    body read as a blemish in the film's audit."""
+    for objs in sol["eyes"]["marks"].values():
+        for o in objs:
+            o.visible_shadow = False
+            for c in o.children_recursive:
+                c.visible_shadow = False

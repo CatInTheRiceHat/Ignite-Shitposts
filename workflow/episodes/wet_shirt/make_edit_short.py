@@ -14,7 +14,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[1] / "scripts"))
 import check_narration as cn                                              # noqa: E402
 
-OUT = sys.argv[1] if len(sys.argv) > 1 else "wet-shirt-short-v8.mp4"
+OUT = sys.argv[1] if len(sys.argv) > 1 else "wet-shirt-short-v9.mp4"
 JSON = os.environ.get("EDIT_OUT", "edit-short.json")              # which edit file to write
 MIN_PAUSE = 0.4
 MUSIC = {"file": "Alleycat 4.mp3", "start": 0.0, "gain": 0.09}
@@ -26,11 +26,11 @@ MUSIC = {"file": "Alleycat 4.mp3", "start": 0.0, "gain": 0.09}
 # its first render: the audit found a twig's shadow and a blown leaf across Sol's face; v4 is the fix.) The v2 cut used
 # s1-3d-v1, s2-3d-v2, s3-3d-v2, s4-3d-v2, s5-3d-v1; its edit files are kept as edit-short-v2-voice.json / -clean.json.
 CLIPS = [
-    ("s1-3d-v8.mp4", 3.5),                  # 0  the proud bounce along the busy sidewalk, shirt held aloft
-    ("s2-3d-v8.mp4", 2.5),                  # 1  the blue hatchback through the kerb puddle
-    ("s3-3d-v8.mp4", 2.5),                  # 2  the splash hits: impact frame, flinch, indigo, steam
-    ("s4-3d-v8.mp4", 3.5),                  # 3  the slump over the dripping shirt
-    ("s5-3d-v8.mp4", 3.0),                  # 4  he puffs back up, determined
+    ("s1-3d-v9.mp4", 3.5),                  # 0  the proud bounce along the busy sidewalk, shirt held aloft
+    ("s2-3d-v9.mp4", 2.5),                  # 1  the blue hatchback through the kerb puddle
+    ("s3-3d-v9.mp4", 2.5),                  # 2  the splash hits: impact frame, flinch, indigo, steam
+    ("s4-3d-v9.mp4", 3.5),                  # 3  the slump over the dripping shirt
+    ("s5-3d-v9.mp4", 3.0),                  # 4  he puffs back up, determined
 ]
 # The brief says "No readable text ... anywhere", so the main cut has no narration and no captions (VOICE=0).
 # VOICE=1 builds the same picture with the film's opening lines and captions.

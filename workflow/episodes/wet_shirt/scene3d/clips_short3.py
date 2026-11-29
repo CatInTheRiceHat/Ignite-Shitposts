@@ -46,8 +46,10 @@ def _short(name, n, free_shirt=False, sol_x=SX, walk=False, pools=None):
             bpy.data.objects.remove(o)
     dress_table()                                                 # the block is clear ice; a crate stands behind the table
     upgrade_street(walk, pools)                                              # golden-hour light, trees, the leaf gobo, ivy, window boxes, pots
+    C["shirt"] = (0.74, 0.745, 0.76)                              # a lighter gray: it has to read against the gray road, and the wet patch against it
     sol = build_sol2((sol_x, SOL[1], 0), 0)
     clean_wet(sol)
+    no_mark_shadows(sol)
     sh = build_shirt(None if free_shirt else sol)
     sculpt_shirt(sh)                                              # soft folds, not a flat cutout
     for o in sh["root"].children_recursive:                       # he holds the shirt itself: no hanger in this short
@@ -55,7 +57,8 @@ def _short(name, n, free_shirt=False, sol_x=SX, walk=False, pools=None):
             o.hide_render = True
     k = 1.6 if free_shirt else 1.25
     sh["root"].scale = (k, k, k)
-    seats = build_cafe_set("a", (-2.5, 1.95, 0)) + build_cafe_set("b", (1.9, 2.05, 0))
+    shirt_floor(sh, 0.0)                                          # its hem stops on the bricks
+    seats = build_cafe_set("a", (-2.5, 1.95, 0)) + build_cafe_set("b", (2.75, 2.05, 0))      # b stands clear of the line behind the shirt
     places = {"w1": ((0, 0.55, 0), 90), "w2": ((0, 1.05, 0), -90), "w3": ((0, 0.36, 0), -90), "w4": ((0, 1.35, 0), 90),
               "s1": (seats[0], 40), "s2": (seats[1], -40), "s3": (seats[2], 40), "s4": (seats[3], -40)}
     folk = {}
@@ -101,7 +104,7 @@ def clips1():
     lv = build_drift(7, 31, (0.47, -3.80, 0.86), (-0.77, -1.20, 0.66), 24, 3.5, depth=(0.9, 2.8))
     build_beams((0.47, -3.80, 0.86))
     S["live"] = lambda t, f: drift(lv, t)
-    TL = [(0.0, "awe")]
+    TL = [(0.0, "sparkle")]                                       # sparkle eyes, no stars: a star covered the shirt during "nice shirt"
     YAW = 46.0
     f_ = Vector((math.sin(D(YAW)), -math.cos(D(YAW)), 0))        # the way he is going
     h_ = Vector((math.cos(D(YAW)), math.sin(D(YAW)), 0))         # from his left hand to his right
@@ -151,7 +154,7 @@ def clips2():
     fg_branch("s2l", P0, T0, 28, corner=-1, d=1.7, seed=14, reach=0.42, top=0.74)
     lv = build_drift(6, 32, P0, T0, 28, 2.5, depth=(1.0, 3.2))
     build_beams(P0)
-    TL = [(0.0, "awe"), (1.30, "surprised")]
+    TL = [(0.0, "sparkle"), (1.30, "surprised")]
     T_HIT = 0.95
     S["puddle_hit"] = True
 
@@ -275,7 +278,7 @@ def clips4():
             look=(0.75 * sag, -0.2 - 0.6 * sag),
             yaw=10 + 10 * sag, lean=3 * sag, pitch=4 - 7 * sag - 5 * low,
             squash=0.012 * math.sin(TAU * 0.35 * t) + 0.05 * sag + 0.03 * low,
-            arm_l=(-40 - 6 * sag, 0), arm_r=hold(t, -14 * sag - 6 * low))
+            arm_l=(-40 - 6 * sag, 0), arm_r=hold(t, 2 * sag + 4 * low))       # the arm stays up as he sags, so the shirt's hem rests on the bricks, not in them
         pose_shirt(sh, f, wet=1.0, swing=0.05 * math.sin(TAU * 0.4 * t), toward=0.05 + 0.03 * math.sin(TAU * 0.3 * t + 1.0), tilt=-2 * sag)
     return animate(n, state)
 
@@ -332,7 +335,7 @@ def clips5():
             yaw=18 * (1 - up) + 6 * up, lean=11 * shake * w, pitch=-10 * (1 - up) + 8 * up,
             squash=0.12 * (1 - up) + antic(t, 0.35, 0.10, 0.12) - 0.05 * up + 0.03 * shake * math.sin(TAU * 16 * t)
                    + 0.08 * bump(t, 1.50, 1.62) - 0.07 * bump(t, 1.62, 1.80) + 0.012 * math.sin(TAU * 0.45 * t),
-            arm_l=(-40 + 62 * up, 0), arm_r=hold(t, -18 * (1 - up) + 16 * up + 6 * wobble(t, 1.62, freq=12, decay=4)))
+            arm_l=(-40 + 62 * up, 0), arm_r=hold(t, 8 * (1 - up) + 16 * up + 6 * wobble(t, 1.62, freq=12, decay=4)))
         pose_shirt(sh, f, wet=1.0, swing=0.05 * math.sin(TAU * 0.5 * t) + 0.5 * shake * w + 0.3 * wobble(t, 1.62, freq=9, decay=3),
                    toward=0.06 + 0.3 * shake * math.sin(TAU * 8 * t + 1.5), tilt=6 * shake * w)
     return animate(n, state)

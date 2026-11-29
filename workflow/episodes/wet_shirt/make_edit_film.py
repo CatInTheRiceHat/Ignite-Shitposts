@@ -16,11 +16,11 @@ sys.path.insert(0, str(HERE))
 import check_narration as cn                                              # noqa: E402
 from film_plan import FILM                                                # noqa: E402
 
-OUT = sys.argv[1] if len(sys.argv) > 1 else "wet-shirt-film-v1.mp4"
+OUT = sys.argv[1] if len(sys.argv) > 1 else "wet-shirt-film-v2.mp4"
 MIN_PAUSE = 0.4
 MUSIC = {"file": "Alleycat 4.mp3", "start": 0.0, "gain": 0.09}
 VOICE_DIR = "audio/v12/edit"
-VER = {"s": "v8", "f": "v1"}                                              # clip versions: the opening, the film's own shots
+VER = {"s": "v9", "f": "v2"}                                              # clip versions: the opening, the film's own shots
 # (file in audio/sfx, slice start, slice end, shot, seconds into that shot, volume)
 # Not a sound on every face (Elaine, 2026-11-27): the beats that matter get one, the faces between them are left bare.
 SFX = [
