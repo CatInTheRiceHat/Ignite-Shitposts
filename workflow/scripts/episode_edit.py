@@ -27,17 +27,22 @@ Optional (added for the landscape "All Due This Week" ad, 2026-11-26; the defaul
   "width", "height":   frame size, default 1080 x 1920.   "caption_size": font size in px, default 105.
   "caption_stroke":    outline width in px, default 12.
 
+Optional (added for the 3D wet-shirt film, 2026-11-28; the defaults are the painted pipeline's):
+  "fps":               frame rate of the clips and of the cut, default 24 (the painter's). The 3D renders are 30.
+  "clips_dir":         folder of the clips, relative to the episode, default "clips".
+  Environment EDIT=<file> reads that file in the episode folder instead of edit.json.
+
   "min_tail":          seconds of room every narrator take and sound effect must leave before its clip ends, default 0.25
                        (Elaine, 2026-11-27: no sound still playing at a cut, and room for it to end before the switch).
 
 After building it checks the result and prints PASS/FAIL lines: no sound across a cut, room before each cut, length, picture and sound ending together, and no
 black at the end. It exits 1 if a check fails.
 """
-import json, pathlib, subprocess, sys
+import json, os, pathlib, subprocess, sys
 
 EP = pathlib.Path(sys.argv[1]).resolve()
 WF = pathlib.Path(__file__).resolve().parent.parent
-CFG = json.loads((EP / "edit.json").read_text())
+CFG = json.loads((EP / os.environ.get("EDIT", "edit.json")).read_text())      # EDIT=edit-3d.json builds another cut of the same episode
 OUT = EP / "renders" / (sys.argv[2] if len(sys.argv) > 2 else CFG["out"])
 if OUT.exists():
     sys.exit(f"{OUT} already exists; pick a new name (earlier cuts are never overwritten)")
@@ -47,6 +52,8 @@ HAS_MUSIC = bool(CFG.get("music"))
 MUSIC = WF / "assets" / "music" / CFG["music"]["file"] if HAS_MUSIC else None
 MUSIC_START, MUSIC_GAIN = (CFG["music"].get("start", 0.0), CFG["music"].get("gain", 0.16)) if HAS_MUSIC else (0.0, 0.0)
 CLIPS = [tuple(c) for c in CFG["clips"]]
+CLIPS_DIR = EP / CFG.get("clips_dir", "clips")
+FPS = CFG.get("fps", 24)
 VOICE = [(v["take"], v["clip"], v["start"], [tuple(p) for p in v["phrases"]]) for v in CFG["voice"]]
 SFX = [tuple(s) for s in CFG.get("sfx", [])]
 VOICE_DIR, SFX_DIR = EP / CFG["voice_dir"], EP / CFG.get("sfx_dir", "audio/sfx")
@@ -83,7 +90,7 @@ def probe(path, stream):
 
 
 for f, d in CLIPS:
-    have = probe(EP / "clips" / f, "v:0")
+    have = probe(CLIPS_DIR / f, "v:0")
     if have + 0.05 < d:
         sys.exit(f"{f} is {have:.2f}s but edit.json uses {d}s of it")
 
@@ -121,7 +128,7 @@ for i, (a_, b_, txt) in enumerate(events):
 
 cmd = ["ffmpeg", "-y", "-v", "error"]
 for f, _ in CLIPS:
-    cmd += ["-i", str(EP / "clips" / f)]
+    cmd += ["-i", str(CLIPS_DIR / f)]
 for take, *_ in VOICE:
     cmd += ["-i", str(VOICE_DIR / take)]
 if HAS_MUSIC:
@@ -137,7 +144,7 @@ for f, a_, b_, *_ in SFX:
 nv = len(CLIPS)
 fc = []
 for i, (_, d) in enumerate(CLIPS):
-    fc.append(f"[{i}:v]fps=24,trim=duration={d},setpts=PTS-STARTPTS,scale={FW}:{FH}:flags=lanczos,setsar=1[v{i}]")
+    fc.append(f"[{i}:v]fps={FPS},trim=duration={d},setpts=PTS-STARTPTS,scale={FW}:{FH}:flags=lanczos,setsar=1[v{i}]")
 fc.append("".join(f"[v{i}]" for i in range(nv)) + f"concat=n={nv}:v=1:a=0[vc]")
 prev = "vc"
 for i, (f, a_, b_) in enumerate(caps):
@@ -156,7 +163,7 @@ for j, (f, a_, b_, ci, t_, vol) in enumerate(SFX):
 fc.append("".join(f"[a{j}]" for j in range(len(VOICE))) + "".join(f"[s{j}]" for j in range(len(SFX)))
           + f"[mus]amix=inputs={len(VOICE) + len(SFX) + 1}:normalize=0:duration=longest,"
           f"atrim=duration={total}[aout]")
-cmd += ["-filter_complex", ";".join(fc), "-map", "[vout]", "-map", "[aout]", "-r", "24", "-c:v", "libx264", "-crf", "16",
+cmd += ["-filter_complex", ";".join(fc), "-map", "[vout]", "-map", "[aout]", "-r", str(FPS), "-c:v", "libx264", "-crf", "16",
         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-t", str(total), str(OUT)]
 subprocess.run(cmd, check=True)
 

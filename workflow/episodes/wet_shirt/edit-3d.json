@@ -1,0 +1,99 @@
+{
+ "out": "wet-shirt-3d-sample-v5.mp4",
+ "fps": 24,
+ "clips_dir": "clips3d",
+ "music": {
+  "file": "Alleycat 4.mp3",
+  "start": 0.0,
+  "gain": 0.09
+ },
+ "voice_dir": "audio/edit",
+ "sfx_dir": "audio/sfx",
+ "clips": [
+  [
+   "01-3d-v5.mp4",
+   6.0
+  ],
+  [
+   "02-3d-v5.mp4",
+   9.4
+  ]
+ ],
+ "voice": [
+  {
+   "take": "01.wav",
+   "clip": 0,
+   "start": 2.3,
+   "phrases": [
+    [
+     0.0,
+     1.42,
+     "WOAH Sol,"
+    ],
+    [
+     2.12,
+     2.66,
+     "nice shirt."
+    ]
+   ]
+  },
+  {
+   "take": "02-pauses.wav",
+   "clip": 1,
+   "start": 3.7,
+   "phrases": [
+    [
+     0.0,
+     0.38,
+     "Well."
+    ],
+    [
+     1.16,
+     2.2,
+     "That wasn't so"
+    ],
+    [
+     2.2,
+     2.58,
+     "nice."
+    ],
+    [
+     3.8,
+     4.5,
+     "Let's fix this"
+    ],
+    [
+     4.5,
+     5.06,
+     "shirt up."
+    ]
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "emo-pride.mp3",
+   0.0,
+   1.03,
+   0,
+   0.55,
+   0.26
+  ],
+  [
+   "car-puddle.mp3",
+   0.0,
+   2.3,
+   1,
+   0.0,
+   0.5
+  ],
+  [
+   "emo-shocked.mp3",
+   0.0,
+   1.16,
+   1,
+   1.5,
+   0.3
+  ]
+ ]
+}

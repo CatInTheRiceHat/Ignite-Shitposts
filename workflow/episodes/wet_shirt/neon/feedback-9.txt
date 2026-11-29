@@ -1,0 +1,57 @@
+V11 has the right order and the right pictures. The explanation lines are still clipped into telegrams: "Crushed ice
+is tiny chips with air.", "It goes deeper past gray dye. Dye soaks up light each pass, called absorbing, so less
+comes back.", "Air between fibers scatters light, so gray looks pale." Nobody talks like that, and dropping "the" and
+"a" to save words makes them harder to follow, not easier. So for this pass the words are given. Use the lines below
+EXACTLY as written (you may fix a slip, nothing else) and build V12 around them. Do not use tools, do not ask
+questions, answer in one message.
+
+THE LINES OF V12 (18 shots)
+01   "WOAH Sol, nice shirt."
+02   "Well. That wasn't so nice. Let's fix this shirt up."
+03   "Are you finished?"  then  "Relax, Sol, it's not a stain, it's clear water."
+04   "Look at this, Sol. A block of ice is clear. Crush it, and it turns white. Same ice. Why?"
+       Sol and the cafe table: he looks from the clear block to the white heap and back.
+05   "Here's the trick. Light slows down when it enters ice. And whenever light changes speed, a little of it
+      bounces back."
+       Close-up of the block, no Sol: arrows slow down inside it; a small branch bounces back off the face.
+06   "A block has just two faces, so most of the light sails right through."
+       Back to Sol at the table: he peers through the clear block and we see his eye through it; arrows sail
+       through the block, front face to back face.
+07   "Crushed ice has thousands of tiny faces. Light bounces off every one, in every direction."
+       Close-up of the heap of chips, no Sol: arrows bounce chip to chip and spray back out.
+08   "That's called scattering. And all that light coming back out is what you see as white."
+       Back to Sol at the table, looking at the bright white heap: arrows come off it toward us.
+09   "Your dry shirt is like the crushed ice, Sol. Thin cotton fibers with air in between scatter the sunlight, so
+      the gray looks pale."
+       Sol between the table and his shirt: IDEA. The camera moves to the dry part of the shirt; arrows scatter off it.
+10   "Now add water. Light moves through water almost as fast as through cotton. So hardly any of it bounces back."
+       Close-up of the yarns, no Sol: dry and scattering; hard cut on "Now add water" to the same yarns under clear
+       water; the arrows go straight in.
+11   "The wet fibers are like the clear block now, not the crushed ice. So where does the light go?"
+       Sol looks from the clear block to the wet patch.
+12   "Deeper. Past more and more gray dye. And the dye soaks up a little light on every pass. That's called
+      absorbing."
+       Close-up deep in the wet yarns, no Sol: arrows sink, thin and dim, gold to amber to bronze.
+13   "Now look at your shirt. The dry part sends lots of light back. The wet patch, hardly any."
+       Sol holds the shirt still: four gold arrows off the dry cloth, one thin bronze one off the patch. Then AWE.
+14   "The cloth never changed color, it only looks darker because more light is absorbed and less comes back to your
+      eyes."
+       The definite conclusion. He listens through the line, then one nod.
+15   "And when it dries, air fills the gaps again. The light bounces back, and the gray is pale again."
+       He holds the shirt up in the sun; the patch shrinks and is gone. JOY.
+16   "Good as new. Just keep it away from the puddle."   then, after the dunk,   "OH MY GOODNESS!"
+       The bow at the kerb, the dunk, the outburst, the silence, the shuffle to hide it.
+(16 numbered shots; 03 and 16 hold two lines each. If you split 09 or 16 into two shots for time, say so.)
+
+WHAT TO RETURN: SCRIPT V12, COMPLETE BUT COMPACT, so it fits in one answer
+1. The header (runtime, shots, spoken word count, voice), with every timing worked out for these lines at the real
+   pace: 2.3 words a second, plus 0.3 s at each comma and 0.5 s at each full stop or question mark inside a shot,
+   about 1 s of quiet before each shot's first word and at least 0.45 s after its last. No shot over 12 s.
+2. "DIALOGUE AND WHAT SOL DOES", every shot, as in V11.
+3. "HOW IT IS FILMED": ONLY what differs from V11, in a few lines (say "otherwise as V11").
+4. One CLIP block per shot, SHORT: Camera, Action (timed), Eyes (timed, names only from the 38), Narrator window,
+   Arrows, Sound. At most eight lines per block. No "Props in frame" lists.
+5. Accuracy (may be as V11, in full), TITLE, DESCRIPTION (tracker style, no dash characters), five HASHTAGS.
+Rules that still hold: every face at least 0.8 s and each swap on a bounce; no more than two close-ups in a row
+without Sol (the order above already alternates); captions sit low, so close-up subjects stay in the upper half;
+Sol holds still while arrows land on his shirt; feet on the ground; the shirt stays on the screen-right arm.

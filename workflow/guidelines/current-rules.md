@@ -1,6 +1,6 @@
 # Elaine's current rules: read this first
 
-Updated 2026-11-27 (late), with Elaine's notes on the first Neon-written script (more science, a definite conclusion, section 2); earlier that day with her notes on the shower-curtain script and on its first cut (camera and emotions, section 4); before that 2026-11-26, after the coffee-ring episode; first written after the candle episode ("Why does a flame always point up?").
+Updated 2026-11-28 (later) with Elaine's **production guidelines for 2.5D slice-of-life shorts** ([style-2.5d-slice-of-life.md](style-2.5d-slice-of-life.md)): pure Blender in EEVEE, toon shading and hand-painted textures, warm outlines, Sol on twos with a smooth camera, and the 4×3 audit (sections 1, 3, 4 and 7). Earlier that day, with her notes on the first cut of the wet-shirt video: **the look is now 3D, not painted** (section 3), Sol wears no clothes, scripts slow down and say why (section 2). Before that 2026-11-27 (late), with her notes on the first Neon-written script (more science, a definite conclusion, section 2); earlier that day with her notes on the shower-curtain script and on its first cut (camera and emotions, section 4); before that 2026-11-26, after the coffee-ring episode; first written after the candle episode ("Why does a flame always point up?").
 
 This page collects everything Elaine has asked for into one place, sorted by topic, so a new episode can
 start from here. Where this page and an older guide disagree, **this page wins**; the
@@ -24,6 +24,15 @@ making the candle episode, not preferences she stated. The dated history behind 
   tip: "not too pointy look at the reference". Arms are "the same shape", longer. Both stay short stubs.
 - **Sol is mouthless, always.** "sol is a mouthless charcter it must only express emotions through
   motion so no random mouths popping up". Happiness is arms up, a bounce, a tilt, a nod. Never a smile.
+  Her production guidelines (2026-11-28) say it again: "STRICTLY MOUTHLESS ... Never model, draw, shade, or imply a
+  mouth, lips, jaw crease, or open-mouth expression under any circumstance."
+- **The expression toolkit** (her production guidelines, 2026-11-28). All of Sol's emotion comes from four things:
+  eye shapes and swaps (blinks, squints, `> <` stress eyes, wide eyes); body squash-and-stretch, slumping, fidgeting
+  and snappy posture changes; colour and mood shifts ("shifting to dark purple during stress beats"); and emotion
+  marks around him (stress scribbles, sweat drops, steam, sparkles, impact lines). The sheet says the marks are flat
+  2D; asked about it the same day she said **"keep the 3d expression effects"**, so his marks stay the inflated 3D
+  ones in the eyes model. The stress colour is the indigo shade she picked on 2026-11-26 (section 4), confirmed
+  ("yes").
 - **Face:** plain cream with two navy (#1C2447) oval eyes close together and low on the face, and
   nothing else. Eyes that are "so far apart" are wrong. This is his resting face. Planned anime expressions
   (section 4) may change the eyes or add a small mark for a beat; anything unplanned is still a glitch.
@@ -35,6 +44,10 @@ making the candle episode, not preferences she stated. The dated history behind 
   his eyes were half shut and striped. A clean blink (open, flat closed line, open) stays. Eyes that are
   striped, split or half drawn for a few frames get repaired in the edit: lay the eye area of the last good
   frame over them. No repaint needed.
+- **No clothes on Sol; hats are fine.** Elaine, 2026-11-28, after the wet-shirt cut where he wore a tee and then pants:
+  "sol's neck cut is inconsistent ... i think we should have sol hold the shirt at his side instead of him wearing
+  it", and "i think sol can only look good with like hat accessories not sure about clothes". So Sol is never dressed.
+  A hat or other headwear is allowed. If a story needs a garment, he holds it at his side or it is a prop near him.
 - **No particles** come off Sol, ever: "scrap the fire particles".
 - **A logo version exists** (body only, no arms or legs), saved at her request beside the full model.
 
@@ -116,6 +129,14 @@ making the candle episode, not preferences she stated. The dated history behind 
   does not mention it afterwards. *(my reading)* Her "that's good" was said about the last scene, with the rest of
   the answer not objected to; the other three points are applied on that footing and are hers to overrule. This
   narrows the two rules above: caps and exclamations stay available, but one outburst per film.
+- **Slow down, explain more, and say WHY.** Elaine, 2026-11-28, on the first wet-shirt cut (81 s, 120 words, four ideas
+  in 30 seconds): "someone commented on the script bc rn its going over it too fast like im not absorbing anything.
+  soooo uhhhh lets see if we can fix that somehow by redoing the script he wants more explanation yk and the why most
+  importantly". *(my reading)* One idea per shot. Say it, show it, and give the reason behind it before moving on:
+  not only "light scatters where two materials meet" but why it does. Use something the viewer already knows as a way
+  in (snow is white and ice is clear for the same reason). Let a picture sit long enough to be read, and let the
+  Narrator check in with what Sol just saw before the next step. A longer film is fine if every second is easy to
+  follow; cut gags before cutting explanation.
 - **A friendly opening before the trouble.** Her opening for the wet-shirt episode: "woah sol nice shirt and then
   he gets sprayed with water by a car and then we do like the explanation thing". *(my reading)* The Narrator can
   open by greeting Sol or remarking on what he has or is doing, a calm beat, and then the thing that needs
@@ -153,8 +174,90 @@ making the candle episode, not preferences she stated. The dated history behind 
 
 ## 3. Look
 
-- **Painted gouache, not Arcane.** "lets just keep this painted gouache painting ... arcane style is a
-  bit too hard to perfect". Matte brushwork, layered colour, paper texture, no inked outlines.
+- **3D, not painted.** Elaine, 2026-11-28, on the first wet-shirt cut: "i think lets just pass on the painted vibe
+  instead lets do like 3d the texture depends on what we're seeing and sol we can make him like a plastic sort of
+  texture. i rly like the 3d views which is good!". The finished video is the Blender render itself, lit and
+  textured: there is no Higgsfield paint pass any more. Each thing gets the surface it would really have (brick,
+  wet asphalt, cloth, glass, water, metal), and Sol was at first smooth plastic (her suggestion); **she changed that to felt the same day, see the next
+  bullet**. This replaces "painted gouache" below and the skeleton-then-paint pipeline in section 7.
+  *(my reading)* Everything in the older rules that exists because of the painter (never the word for a mouth,
+  repair blinks, the painter adds puddles, eyebrows, smiles, long arms) no longer applies to new work; what Sol IS
+  (mouthless, stubby, round, the eye set, bounces, feet on the ground) does not change.
+- **The production guidelines for 2.5D slice-of-life shorts** (`guidelines/style-2.5d-slice-of-life.md`, pasted by
+  Elaine 2026-11-28, her second and fuller sheet that day; her text is on that page, unchanged). The current look:
+  - **2.5D, not photoreal.** "Reject photorealism, smooth CG plastic, and generic 3D motion." Real 3D depth and camera
+    parallax, with a hand-made illustrated surface. References: *Puss in Boots: The Last Wish* (first), the quiet
+    moments of *Spider-Verse*, *Arcane* for painted textures and rim light.
+  - **Vertical 9:16, clean silhouettes, tight medium and close-up framing** for face and body acting.
+  - **Toon shading:** `Shader to RGB` with a `ColorRamp`, stepped, with shadow edges broken up like paint dabs.
+    Shadows are never pure black: warm purple, muted teal, soft indigo or blue.
+  - **Hand-painted gouache textures on the set** (desks, walls, rugs, bowls, notebooks), in place of smooth
+    procedural or photographed surfaces.
+  - **Warm, lived-in light:** golden-hour sunbeams, dappled window light, cozy desk lamps. **A subtle coloured rim
+    light on Sol in every shot.**
+  - **No outlines. None.** *(Replaces the sheet's "Ink outlines / Grease Pencil Line Art", which was built and shown.)*
+    Elaine, 2026-11-28, on that sample: "i dont like the lineart." Her brief for the redo
+    (`episodes/wet_shirt/lineless-brief.md`): "zero lineart"; shapes are separated "with light and value, not lines"
+    (warm rim light, soft shade in crevices, strong light against shadow); emotion marks stay as "clean lineless painted
+    shapes". Also from that brief, kept as working rules: Sol is never frozen while the Narrator speaks (flame tips
+    flicker, he breathes, he blinks); two or three frames of anticipation and overshoot round every change of pose; a
+    strong low golden sun with plum-indigo cast shadows; windows that glow; no flat colour fills; a dressed street.
+  - **Brushstroke pass:** the EEVEE render goes through the `Anisotropic Kuwahara` compositor node at a subtle
+    setting, then a subtle paper or canvas grain over the whole frame.
+  - **Text protection rule:** anything readable (whiteboards, sticky notes, boards, notebook pages, graphs) is masked
+    out of the Kuwahara pass, by Cryptomatte or its own view layer, so text is never blurred or warped.
+  - **EEVEE always, never Cycles; 3D motion blur off.**
+  - **Arcane / Spider-Verse charm, nature, and all-orange Sols** (her brief of 2026-11-28 on the 15-second short v2,
+    `episodes/wet_shirt/style-upgrade-brief.md`; she called v2 "the flat mobile-game look"). Kept as rules for the
+    look from now on:
+    - **Nature and depth:** "stylized, painterly trees near the street", "a leaf-pattern shadow gobo on the Sun light"
+      for dappled light over the set and Sol, "soft, out-of-focus painted tree branches and leaves framing the upper
+      edges of the shot, plus a few wind-blown leaves drifting across the foreground", ivy, overflowing flower boxes
+      and pots "to break up the straight architectural lines".
+    - **Background Sols are Sol's own kind:** "Remove all pink and teal background flame-folk. Every background Sol
+      must be in the warm orange/amber flame palette". Main Sol stays "the brightest, most saturated golden-orange
+      focal point"; the others are softer orange-red or amber, of varied heights, with tiny props.
+    - **Contrast:** "No Washed-Out Pastels". Shadows are "rich, deep indigo and plum (not pale grey)" against golden
+      sunbeams and bright warm windows.
+    - **Shading:** "cleaner, directional painterly shadow breaks", no muddy or blotchy noise; "subtle Spider-Verse
+      Ben-Day halftone dots inside the shadow regions only and very light chromatic aberration on the outer frame
+      edges".
+    - **Effects and action:** splashes are "bold, asymmetrical, hand-painted 2D splash arcs and dry-brush spray
+      streaks", never "neat rows of uniform blue ovals"; a "1-frame high-contrast graphic impact flash" on a big hit.
+    - **Props and camera:** cloth has "soft sculpted folds (not a flat cardboard cutout)", vehicles have rounded
+      edges; "a slight dynamic Dutch tilt" on a shocked reaction, "subtle foreground parallax during camera moves".
+    *(my reading)* The code for all of this is `episodes/wet_shirt/scene3d/street3.py`; reuse it for the next set.
+    - **Background Sols use the approved Sol model itself** (her note on that cut, the same day: "for the walking
+      bystandards can we use the same sol model cuz its rendering weird"). No simplified stand-in bodies for citizens:
+      the real model, resized and a shade softer.
+    - **Sound effects for the physical events** (the same day: "can we add sound efffects for the cars driving by and
+      etc the water splashing?"): a car pass-by, the splash, water landing. See section 6.
+
+  Her answers the same day on three points where the sheet met earlier notes (that page has them in full): Sol
+  stays matte ("yup keep it matte"); his emotion marks stay 3D ("keep the 3d expression effects"); the stress colour
+  is the indigo shade she already picked ("yes").
+- **The 4×3 continuity audit** (`guidelines/continuity-audit-12fps.md`; section 6 of the same guidelines, replacing
+  the version she gave earlier on 2026-11-28). No shot is approved from single frames. Every rendered clip and every
+  finished cut is cut into one-second 4×3 contact sheets with `scripts/audit_sheets.py` (frame 1 of each sheet
+  repeats frame 12 of the one before) and each sheet is read frame against frame for: jump cuts and camera snaps;
+  background and lighting flicker, including Kuwahara boiling; character and prop continuity, including any stray
+  line on Sol's lower face; text staying crisp and readable; pacing and holds. Answered as PASS / NEEDS FIX with a
+  transition log naming the Blender fix. Fix in Blender, audit that second again, save the verdicts beside the cut.
+- **Realistic, and Sol is felt.** *(Partly overtaken a few hours later by the production guidelines above, which say
+  "reject photorealism" and ask for hand-painted textures. Asked, she said "yup keep it matte": Sol stays soft and
+  matte, things still behave as they would, and the set's look follows the guidelines, not photographs.)* Elaine, 2026-11-28, on the first 3D sample (glossy plastic Sol, flat toy colours, a
+  splash whose every drop landed on the shirt): "its ironic that all the water lands on the shirt could we have the
+  water land on sol too? like make this realistic. can we also make sol's texture smth normal like felt? and once
+  again can we make the scene realistic with the other textures as well as the water". So: **Sol is felt** (soft,
+  matte, fuzzy; this replaces plastic), the set uses real-looking materials (photographed brick, asphalt, plaster,
+  wood, cloth; glass and water that reflect), and things behave as they would: a splash wets everything in its way
+  (Sol, the shirt, the ground), not one convenient target. *(my reading)* Sol's shape, colours and face do not
+  change; only what he is made of.
+- **Nothing floats.** The same message: "flags are floating" (the pennants under the shop awning hung in the air, apart
+  from it). Every hanging or standing thing is attached to what holds it, and is checked from the shot's own camera.
+- *(Superseded 2026-11-28, kept for the earlier videos)* **Painted gouache, not Arcane.** "lets just keep this painted
+  gouache painting ... arcane style is a bit too hard to perfect". Matte brushwork, layered colour, paper texture,
+  no inked outlines.
 - **One paint style across the whole episode.** "the paint styles are a bit off depending on the
   scenes". Give every paint pass the same style reference frame, including scenes set somewhere else.
 - **A different backdrop for every video.** "we should try to change the scene up every video cuz then it will
@@ -175,8 +278,16 @@ making the candle episode, not preferences she stated. The dated history behind 
 
 ## 4. Motion and camera
 
-- **Smooth motion. No on-twos.** "lets just remove the 2 frame choppy step". Smooth skeleton keys,
-  smooth painted motion, no stepping conform.
+- **Sol and his props on twos, the camera on ones** (her production guidelines, 2026-11-28; this replaces "lets just
+  remove the 2 frame choppy step" from 2026-11-25). The timeline is 24 fps. Characters and the props they handle are
+  animated at 12 poses a second (constant interpolation, or a stepped F-curve modifier with step 2). Camera sweeps,
+  pans and parallax stay smooth at 24 fps, "so 3D spatial depth feels cinematic against the stepped character motion".
+- **Holds and snaps.** Twos for everyday micro-acting (writing, sipping, blinking, looking around, fidgeting).
+  "Intentional 2–3 frame holds (or drop to 8 FPS / on 3s) for deadpan stares, awkward pauses, punchlines, and sudden
+  reaction poses." Asymmetric silhouettes and snappy ease-in and ease-out arcs, not realistic physics.
+- **No 3D motion blur; flat 2D smears instead.** A fast move (a hop, a quick turn, knocking something over) gets one
+  or two frames of flat 2D smear arcs, multiple-limb echoes or dry-brush speed lines.
+- **Cozy ambient effects are flat 2D** placed in the 3D scene: coffee steam, dust motes in sunbeams, breeze lines.
 - **Dynamic camera.** "can these camera angles be dynamic". Plan one purposeful move per shot (push,
   arc, crane, slide) and animate it in the Blender skeleton so the paint pass follows it.
 - **A different angle for each shot.** "I rly love dynamic angles so see if u can make the video more lively and
@@ -327,6 +438,11 @@ Props must behave like real objects. Each rule below came from a clip she sent b
   needs to be a pause ... be really aware of like the pauses make sure that the video flows nicely", and "the 'second'
   from arthur is cut off. make sure that you put full audio for each thing". About a second of quiet between lines; no
   take that starts or ends mid-sound. How: "Several Sols, square films and a bare set" in section 8.
+- **Sounds for what physically happens.** Elaine, 2026-11-28, on the upgraded 15-second short: "can we add sound
+  efffects for the cars driving by and etc the water splashing?" Every physical event on screen (a car passing, a
+  splash, water landing, drips) gets its own clear sound, timed to the frame it happens on. *(working practice)*
+  Higgsfield's sound search (Epidemic Sound) has them; cut each to its event, peak-match to about -3 dB, keep the
+  source list in the episode's `audio/sfx/`.
 - **Cute sound effects.** "can we add like cute sound effects like squeaks". Small squeaks, boings and
   twinkles on Sol's actions. The candle set is in `episodes/candle_flame_up/audio/sfx/`.
 - **Emotion sounds for Sol's faces.** Elaine, 2026-11-27: "i also put smth in assets called emotion sounds there
@@ -357,8 +473,15 @@ Props must behave like real objects. Each rule below came from a clip she sent b
 
 ## 7. How she wants the work done
 
-- **Pipeline:** gray Blender skeleton clip, then a Higgsfield paint pass (Gemini Omni Flash 1.2, mode
-  `edit`) with the skeleton as the video reference. No intermediate stills unless she asks.
+- **Pipeline (from 2026-11-28):** the film is rendered in Blender, finished: set, textures, lighting, Sol and the
+  camera, 1080 by 1920. No paint pass and no painter credits; Higgsfield is still used for the Narrator's voice and
+  for sound effects. Her production guidelines the same day make it a rule: **no AI video-to-video on Blender clips**
+  ("breaks 3D prop contact, warps readable text ... and hallucinates unwanted facial features onto Sol"). Blender in
+  **EEVEE (never Cycles)** does all of the staging, prop interaction, animation, camera, lighting, shading and final
+  render; her target is 2 to 4 minutes of rendering per short. **AI image generation is optional and static only:**
+  seamless, flat, hand-painted gouache textures (wood grain, plaster, fabric, countertops, paper) used as image
+  textures on Blender materials. *(my reading)* Making those textures still spends credits, so ask first as usual. *(Before that: gray Blender skeleton clip, then a Higgsfield paint pass, Gemini Omni Flash 1.2,
+  mode `edit`, with the skeleton as the video reference.)*
 - **Keep credit use down.** "to cut down on credits". Repaint only the clips that need it, and ask before
   a big spend.
 - **720p is the final quality.** "i lwk couldnt tell it was low quality lets just keep it like this"
@@ -376,6 +499,10 @@ Props must behave like real objects. Each rule below came from a clip she sent b
 ## 8. Making an episode, step by step *(working practice)*
 
 The candle episode folder (`episodes/candle_flame_up/`) is the worked example; copy its scripts.
+
+*(From 2026-11-28 the film is the Blender render: steps 3 to 7 below, the gray skeleton and the paint pass, describe
+the earlier videos. For new work, build and render the shot with the scene kit (`episodes/wet_shirt/scene3d/`) to
+the production guidelines in section 3, then run the 4×3 audit on every clip before assembling.)*
 
 1. **Script** in the interactive format, with the filming plan per clip. Get her read on it.
 2. **Narrator takes** first. **Transcribe each take and compare it with its line** (`check_narration.py`);
@@ -626,6 +753,36 @@ The candle episode folder (`episodes/candle_flame_up/`) is the worked example; c
   one shot). A mouth on a turned face: `group_project/fix_mouth_below_eyes.py` (it finds the eyes and fills the patch
   between and under them).
 
+### Clothes, a mark on Sol, and long scripts *(working practice, from the wet-shirt episode, 2026-11-28)*
+
+- **Dress Sol the way the painter will draw it.** His eyes sit as low as his arm nubs, so a tee "below his eyes with
+  his arms through the sleeves" cannot exist on the model. A wide scoop showing his whole face was redrawn as an
+  ordinary tee and his eyes were once painted onto the cloth. What held in every shot: cloth copied off his own
+  surface and pushed out a little (`episodes/wet_shirt/skeleton/base.py`, `_skin`), with the neck in a U just under
+  his eyes; say in the prompt that his eyes are on his cream face above the neck and never on the cloth. Pants are a
+  low band under his face. Give a scene where he wears something else a swatch of wall and floor as its style
+  image, not a frame with the old clothes in it.
+- **A dark mark on him must face the camera, with him upright.** When he bowed forward, the wet patch on his chest
+  sank to the bottom edge of his body and the painter painted it on the ground as a dark blot (three paints). Keep him
+  upright, keep the camera low and in front, and show sadness with a straight sink and closed eyes, not a bow.
+- **A shot that keeps failing in its second half can be cut in two** at a pause in the take: use the good first half,
+  then a new shot from a different angle for the rest.
+- **Light is drawn afterwards, like air.** `skeleton/arrows.py` describes each ray's path, colour and width;
+  `export_arrows.py` and `overlays/draw_arrows.py` (wet-shirt copies) draw them. Keep Sol still while arrows land on
+  him, bring them in from the side so none crosses his face, and say "paint no arrows or rays" in the prompt.
+- **Close-ups of a material** paint well from a chunky model in its real colour (yarns as thick as rope). Leave
+  anything round with a dot in it out of the model: a row of cut yarn ends with dots read as faces.
+- **Narrator takes: no leading "..."** in the text sent to the voice; it produced stray words ("in Sortly Teen. Are
+  you finished?"). Put the pause in the edit. Expect to record some lines three or four times; `audio/audit.sh`
+  (wet-shirt) checks a whole round. A sentence that runs across a cut is recorded as two takes.
+- **The sky must not light the scene.** With a blue world the gray tee rendered pale blue; `sky_world()` in the
+  wet-shirt `base.py` shows the sky to the camera and lights with neutral white.
+- **Push in on a shot in the edit** when the painter draws Sol too small for the point of the shot (a 1.5x crop of a
+  720p clip still holds up), as long as no caption sits in that shot.
+- **Uploading many files to Higgsfield:** each upload link is about 2,000 characters; keep them in a list file and
+  loop over it. Paint requests go in one JSON file, fetched into the Higgsfield sandbox and passed by reference.
+- A long script costs in proportion: this 81 s film was about 265 credits of paint with three shots painted twice.
+
 ### Paint prompt rules *(working practice)*
 
 - Never write the word "mouth", not even "no mouth", and no mood words such as "happily". Say what his
@@ -736,7 +893,12 @@ These still appear in older guides and in `CLAUDE.md` / `AGENTS.md`. They no lon
 
 | Old rule | Replaced by |
 | --- | --- |
-| Animate on twos (each pose held 2 frames at 30 fps) | Smooth motion (section 4) |
+| Animate everything on twos at 30 fps | Sol and his props on twos on a 24 fps timeline, camera smooth (section 4, 2026-11-28) |
+| Smooth motion, no on-twos (2026-11-25) | On twos is back for Sol and props (section 4, 2026-11-28) |
+| No inked outlines (2026-11-25), then warm ink outlines (style sheet, 2026-11-28 morning) | No outlines at all: "i dont like the lineart" (section 3, 2026-11-28, lineless brief) |
+| Photographed, realistic set textures (2026-11-28, morning) | Hand-painted gouache textures and toon shading; "reject photorealism" (section 3, 2026-11-28, later) |
+| Checking a shot from single frames | The 4×3 one-second audit (section 3) |
+| Flat 2D emotion marks around Sol (production guidelines, section 3 item 4) | His marks stay 3D: "keep the 3d expression effects" (section 1, 2026-11-28) |
 | Sol has a voice (two-voice skits) | Sol is silent (section 2) |
 | Make first and last stills and get the pair approved before each clip | Blender skeleton, then paint; no stills (section 7) |
 | Fixed camera by default | Dynamic camera (section 4) |
@@ -744,5 +906,7 @@ These still appear in older guides and in `CLAUDE.md` / `AGENTS.md`. They no lon
 | Arcane / ink linework trial | Painted gouache (section 3) |
 | Mascot.png as the image reference for paint passes | Style frame plus Sol's turnaround sheet (section 8) |
 | Repair every painter blink | Keep the cartoony blinks (section 1) |
+| Painted gouache look; gray skeleton clip, then a Higgsfield paint pass | 3D: the Blender render is the film (sections 3 and 7, 2026-11-28) |
+| Sol may wear a garment (wet-shirt first cut) | No clothes on Sol; hats are fine (section 1) |
 | Draft at 720p, then a 1080p final pass | 720p is final (section 7) |
 | "Sol looks up for the whole Narrator turn" as a blanket rule | He looks up when addressed or answering and at the prop while demonstrating (a reading of her clip 1 example, not her words) |

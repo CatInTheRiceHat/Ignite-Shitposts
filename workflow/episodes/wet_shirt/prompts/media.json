@@ -1,0 +1,22 @@
+{
+ "note": "Higgsfield media and jobs for the wet-shirt episode, 2026-11-28. Paint: gemini_omni_flash_1_2, mode edit, 720p, 9:16.",
+ "turnaround": "3818cc1f-d8bd-4361-b6c0-219e18340cc7",
+ "style_shower_frame_for_first_test": "6ac17737-640d-4866-9d76-e22190e09e40",
+ "style_frame_clip01_v1_3s": "4afa00f8-c0a8-4e79-8475-93694335266b",
+ "style_frame_clip02_v1_patch": "435bb474-cdc1-465f-946a-6852199ef2f0",
+ "swatch_wall_bricks": "52cdc027-4b5f-4d80-a676-a521ed521da0",
+ "skeleton_v1": {"1": "17cb01ad-bd0e-4ec3-b0f3-374554316626"},
+ "skeleton_v2": {"1": "a10aa4e4-6491-444c-a440-a2bba00ddb6d", "2": "14ff62e6-ac63-4e6c-9aa7-9b308216e01d", "3": "606e71a9-b167-42ba-9959-f660021b2a6b",
+  "4a": "c1f7fbe5-ed1c-4221-b605-f1c32b3ccf87", "4b": "6443a393-9d24-49d2-aea6-9433d904c72e", "5": "9e6d8ca3-4a14-4e82-8dfe-e1e3e4e5f1ef",
+  "6": "7780f0a7-36be-47b2-9bcb-2b3ae95f51f2", "7": "d731e9a4-4b7c-43fb-84b8-af557c3107f6", "8": "943f889f-89b1-460d-a125-dbcf7963f935",
+  "9": "6a60c4ee-28cd-4603-a2e0-d7b299c713df", "10": "b68ee526-a452-4554-ad49-197368e7e470", "11": "22893b97-f916-4eae-a9af-e9f507227f59"},
+ "paint_jobs": {
+  "1-v1 (skeleton v1, wide scoop tee; the painter drew an ordinary tee and once put his eyes on it; not used)": "9f7c9d66-123d-42ea-bf2c-45be388aeb25",
+  "1-v2": "6ebd6e0b-4515-4d51-a539-ef8dee668efb",
+  "2-v1 (a dark puddle appears on the bricks at 5.2 s; not used)": "20f4dd16-22cb-417e-aa3d-0d4bdf34ad77",
+  "2-v2": "30da0cf1-e2ab-4925-b786-03344b1289e9",
+  "3-v1": "b3ded379-7828-4fbd-95aa-e4159f884e4b", "4a-v1": "10de1f88-531f-48b8-9fb6-c36664a66645", "4b-v1": "2f6d733d-48e3-4e03-a45b-49efbb21312a",
+  "5-v1": "a0639c61-2487-41f8-a12d-f7a8e67a8f80", "6-v1": "577b2b72-c9e8-44ba-ad44-d64c2e1376c6", "7-v1": "303ca646-1221-46dd-9d14-136806ccc03f",
+  "8-v1": "bc27ae28-d86a-4856-987a-420bbc7bbf03", "9-v1": "f7d37f7e-f744-4c29-ad65-edfc75010d11", "10-v1": "1bf3cfc7-0506-40d6-9850-5f9afe9f7110",
+  "11-v1": "b50b75fb-73c7-47ad-a46f-30edaa143d16"}
+}

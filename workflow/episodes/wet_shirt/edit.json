@@ -1,0 +1,620 @@
+{
+ "out": "wet-shirt-v2.mp4",
+ "music": {
+  "file": "Alleycat 4.mp3",
+  "start": 0.0,
+  "gain": 0.09
+ },
+ "voice_dir": "audio/edit",
+ "sfx_dir": "audio/sfx",
+ "clips": [
+  [
+   "01-paint-v2.mp4",
+   6.0
+  ],
+  [
+   "02-paint-v1.mp4",
+   4.95
+  ],
+  [
+   "02b-paint-v2.mp4",
+   5.0
+  ],
+  [
+   "03-paint-v1-nosmile.mp4",
+   7.6
+  ],
+  [
+   "04a-paint-v1-arrows.mp4",
+   4.1
+  ],
+  [
+   "04b-paint-v1-arrows.mp4",
+   7.3
+  ],
+  [
+   "05-paint-v1-arrows.mp4",
+   7.1
+  ],
+  [
+   "06-paint-v1.mp4",
+   3.1
+  ],
+  [
+   "07-paint-v1-arrows.mp4",
+   7.6
+  ],
+  [
+   "08-paint-v1-arrows.mp4",
+   6.5
+  ],
+  [
+   "09-paint-v1.mp4",
+   9.9
+  ],
+  [
+   "10-paint-v1.mp4",
+   8.2
+  ],
+  [
+   "11-paint-v1-push.mp4",
+   3.75
+  ]
+ ],
+ "voice": [
+  {
+   "take": "01.wav",
+   "clip": 0,
+   "start": 2.3,
+   "phrases": [
+    [
+     0.0,
+     1.42,
+     "WOAH Sol,"
+    ],
+    [
+     2.12,
+     2.66,
+     "nice shirt."
+    ]
+   ]
+  },
+  {
+   "take": "02a.wav",
+   "clip": 1,
+   "start": 3.6,
+   "phrases": [
+    [
+     0.0,
+     0.34,
+     "Well."
+    ]
+   ]
+  },
+  {
+   "take": "02b.wav",
+   "clip": 2,
+   "start": 0.5,
+   "phrases": [
+    [
+     0.0,
+     0.9,
+     "That wasn't so"
+    ],
+    [
+     0.9,
+     1.32,
+     "nice."
+    ],
+    [
+     2.5,
+     3.2,
+     "Let's fix this"
+    ],
+    [
+     3.2,
+     3.76,
+     "shirt up."
+    ]
+   ]
+  },
+  {
+   "take": "03a.wav",
+   "clip": 3,
+   "start": 3.35,
+   "phrases": [
+    [
+     0.0,
+     0.3,
+     "Are you"
+    ],
+    [
+     0.3,
+     0.6,
+     "finished?"
+    ]
+   ]
+  },
+  {
+   "take": "03b.wav",
+   "clip": 3,
+   "start": 5.55,
+   "phrases": [
+    [
+     0.0,
+     0.62,
+     "It's not a"
+    ],
+    [
+     0.62,
+     0.98,
+     "stain."
+    ]
+   ]
+  },
+  {
+   "take": "04a.wav",
+   "clip": 4,
+   "start": 0.3,
+   "phrases": [
+    [
+     0.0,
+     0.9,
+     "Light scatters"
+    ],
+    [
+     0.9,
+     1.66,
+     "wherever two"
+    ],
+    [
+     1.66,
+     2.02,
+     "different"
+    ],
+    [
+     2.02,
+     2.54,
+     "materials"
+    ],
+    [
+     2.54,
+     2.98,
+     "meet,"
+    ]
+   ]
+  },
+  {
+   "take": "04b.wav",
+   "clip": 5,
+   "start": 0.35,
+   "phrases": [
+    [
+     0.0,
+     1.22,
+     "and air and"
+    ],
+    [
+     1.22,
+     2.16,
+     "cotton are"
+    ],
+    [
+     2.16,
+     2.4,
+     "very"
+    ],
+    [
+     2.4,
+     2.88,
+     "different,"
+    ],
+    [
+     2.88,
+     4.28,
+     "so dry cloth"
+    ],
+    [
+     4.28,
+     4.8,
+     "scatters"
+    ],
+    [
+     4.8,
+     5.56,
+     "sunlight right"
+    ],
+    [
+     5.56,
+     6.24,
+     "back at you."
+    ]
+   ]
+  },
+  {
+   "take": "05.wav",
+   "clip": 6,
+   "start": 0.4,
+   "phrases": [
+    [
+     0.0,
+     0.72,
+     "Water bends"
+    ],
+    [
+     0.72,
+     1.54,
+     "light almost"
+    ],
+    [
+     1.54,
+     2.2,
+     "like cotton"
+    ],
+    [
+     2.2,
+     3.1,
+     "does,"
+    ],
+    [
+     3.1,
+     3.66,
+     "so light"
+    ],
+    [
+     3.66,
+     4.48,
+     "scatters less"
+    ],
+    [
+     4.48,
+     5.48,
+     "and sinks"
+    ],
+    [
+     5.48,
+     5.88,
+     "deeper."
+    ]
+   ]
+  },
+  {
+   "take": "07.wav",
+   "clip": 8,
+   "start": 0.4,
+   "phrases": [
+    [
+     0.0,
+     0.58,
+     "The water's"
+    ],
+    [
+     0.58,
+     0.96,
+     "surface"
+    ],
+    [
+     0.96,
+     1.74,
+     "reflects"
+    ],
+    [
+     1.74,
+     2.9,
+     "escaping light"
+    ],
+    [
+     2.9,
+     4.1,
+     "back in,"
+    ],
+    [
+     4.1,
+     4.38,
+     "which is"
+    ],
+    [
+     4.38,
+     5.32,
+     "called total"
+    ],
+    [
+     5.32,
+     5.8,
+     "internal"
+    ],
+    [
+     5.8,
+     6.26,
+     "reflection."
+    ]
+   ]
+  },
+  {
+   "take": "08.wav",
+   "clip": 9,
+   "start": 0.5,
+   "phrases": [
+    [
+     0.0,
+     0.84,
+     "It passes the"
+    ],
+    [
+     0.84,
+     1.68,
+     "dyed fibers"
+    ],
+    [
+     1.68,
+     1.98,
+     "again,"
+    ],
+    [
+     2.44,
+     3.3,
+     "so they absorb"
+    ],
+    [
+     3.3,
+     3.96,
+     "even more."
+    ]
+   ]
+  },
+  {
+   "take": "09.wav",
+   "clip": 10,
+   "start": 1.0,
+   "phrases": [
+    [
+     0.0,
+     0.5,
+     "The cloth"
+    ],
+    [
+     0.5,
+     1.3,
+     "never changed"
+    ],
+    [
+     1.3,
+     1.72,
+     "color,"
+    ],
+    [
+     2.18,
+     2.82,
+     "it just looks"
+    ],
+    [
+     2.82,
+     4.02,
+     "darker because"
+    ],
+    [
+     4.02,
+     4.64,
+     "less light"
+    ],
+    [
+     4.64,
+     5.22,
+     "reaches your"
+    ],
+    [
+     5.22,
+     5.62,
+     "eyes,"
+    ],
+    [
+     6.1,
+     6.76,
+     "since more of"
+    ],
+    [
+     6.76,
+     7.1,
+     "it gets"
+    ],
+    [
+     7.1,
+     7.56,
+     "absorbed."
+    ]
+   ]
+  },
+  {
+   "take": "10a.wav",
+   "clip": 11,
+   "start": 0.5,
+   "phrases": [
+    [
+     0.0,
+     0.92,
+     "And next time,"
+    ],
+    [
+     1.48,
+     2.04,
+     "make sure that"
+    ],
+    [
+     2.04,
+     2.46,
+     "you don't"
+    ],
+    [
+     2.46,
+     3.26,
+     "stain anywhere"
+    ],
+    [
+     3.26,
+     3.74,
+     "suspicious"
+    ],
+    [
+     3.74,
+     4.18,
+     "looking."
+    ]
+   ]
+  },
+  {
+   "take": "10b.wav",
+   "clip": 11,
+   "start": 5.6,
+   "phrases": [
+    [
+     0.0,
+     0.88,
+     "HOLY CHEESE"
+    ],
+    [
+     0.88,
+     1.68,
+     "AND CRACKERS!"
+    ]
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "emo-pride.mp3",
+   0.0,
+   1.03,
+   0,
+   0.55,
+   0.26
+  ],
+  [
+   "car-puddle.mp3",
+   0.0,
+   2.3,
+   1,
+   0.0,
+   0.5
+  ],
+  [
+   "emo-shocked.mp3",
+   0.0,
+   1.16,
+   1,
+   1.5,
+   0.3
+  ],
+  [
+   "squeaks-tiny.mp3",
+   1.08,
+   1.19,
+   3,
+   0.45,
+   0.35
+  ],
+  [
+   "squeaks-tiny.mp3",
+   1.64,
+   1.76,
+   3,
+   0.72,
+   0.35
+  ],
+  [
+   "squeaks-tiny.mp3",
+   1.08,
+   1.19,
+   3,
+   0.99,
+   0.35
+  ],
+  [
+   "squeaks-tiny.mp3",
+   1.64,
+   1.76,
+   3,
+   1.26,
+   0.35
+  ],
+  [
+   "squeaks-tiny.mp3",
+   1.08,
+   1.19,
+   3,
+   1.53,
+   0.35
+  ],
+  [
+   "emo-bewilderment.mp3",
+   0.0,
+   0.54,
+   3,
+   2.05,
+   0.3
+  ],
+  [
+   "twinkle.mp3",
+   0.0,
+   1.24,
+   5,
+   1.5,
+   0.14
+  ],
+  [
+   "emo-thought.mp3",
+   0.0,
+   1.27,
+   7,
+   0.1,
+   0.28
+  ],
+  [
+   "emo-amazed.mp3",
+   0.0,
+   1.15,
+   9,
+   5.0,
+   0.3
+  ],
+  [
+   "splash-sit.mp3",
+   0.0,
+   1.0,
+   11,
+   5.42,
+   0.45
+  ],
+  [
+   "emo-worry.mp3",
+   0.0,
+   0.53,
+   12,
+   1.0,
+   0.32
+  ],
+  [
+   "squeaks-tiny.mp3",
+   1.08,
+   1.19,
+   12,
+   2.95,
+   0.3
+  ],
+  [
+   "squeaks-tiny.mp3",
+   1.64,
+   1.76,
+   12,
+   3.12,
+   0.3
+  ],
+  [
+   "squeaks-tiny.mp3",
+   1.08,
+   1.19,
+   12,
+   3.29,
+   0.3
+  ]
+ ]
+}

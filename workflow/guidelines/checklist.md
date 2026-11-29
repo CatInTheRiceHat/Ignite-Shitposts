@@ -874,3 +874,177 @@ Her words, each with what was done. Elaine's notes, not reviewer findings.
 - **"remove the cross hands and replace it with that good one"** (a picture of our Sol on the last beat, with the small
   built bent arms). The smirk at the end uses the approved hands-on-hips pose too; the built arms are gone from the film.
 
+## Wet-shirt build: technical findings (2026-11-28, not Elaine's notes)
+
+- [ ] Is Sol dressed the way the painter will draw it? A garment whose edge crosses his face gets redrawn as an
+  ordinary one, and his eyes can end up on the cloth. The tee that held: neck in a U just under his eyes.
+- [ ] Is any dark mark on Sol in plain view on him, with him upright? When he bowed forward the wet patch on his chest
+  was painted on the ground as a blot, three times.
+- [ ] Sheepish and pleased faces: is there a small navy smile under his eyes? (`episodes/wet_shirt/fix_smile.py`)
+- [ ] Narrator takes: did any open with stray words or end mid-sound? Lines written with a leading "..." did both.
+- [ ] Is Sol big enough in the frame for the thing the shot is about? The painter drew him small in the last shot.
+
+## Wet-shirt cut v2 (the first finished cut): Elaine's notes (2026-11-28)
+
+She watched `renders/wet-shirt-v2.mp4` (painted, 81 s; Sol wears a gray tee, then gray pants in the last shot) and
+sent a frame of the shop awning with its pennants hanging apart from it. Her message, whole:
+
+> "flags are floating, sol's neck cut is inconsistent, hmm i think we should have sol hold the shirt at his side
+> instead of him wearing it. also i think lets just pass on the painted vibe instead lets do like 3d the texture
+> depends on what we're seeing and sol we can make him like a plastic sort of texture. i rly like the 3d views which
+> is good! so someone commented on the script bc rn its going over it too fast like im not absorbing anything.
+> soooo uhhhh lets see if we can fix that somehow by redoing the script he wants more explanation yk and the why most
+> importantly. lastly lets not do the last clip so lets find another ending. i think sol can only look good with like
+> hat accessories not sure about clothes. make the video again"
+
+- [ ] Is the film 3D, rendered in Blender, with each thing textured as what it is, and Sol in a plastic finish? No
+  paint pass.
+- [ ] Is Sol undressed (a hat is allowed)? For this film: he holds the gray shirt at his side.
+- [ ] Is every flag, pennant, sign and hanging thing attached to what holds it, from every camera?
+- [ ] Does the script go slowly enough to take in: one idea at a time, more explanation, and above all the WHY?
+- [ ] For this film: the last clip (gray pants, the slip, the patch) is gone and there is a different ending.
+
+## 3D sample v1 (wet shirt): Elaine's notes (2026-11-28)
+
+She watched `renders/wet-shirt-3d-sample-v1.mp4` (fly-in and car splash; plastic Sol, toy-coloured set).
+
+> "its ironic that all the water lands on the shirt could we have the water land on sol too? like make this
+> realistic. can we also make sol's texture smth normal like felt? and once again can we make the scene realistic
+> with the other textures as well as the water"
+
+- [ ] Does a splash (or anything thrown, spilled, blown) hit everything in its way, Sol and the ground included?
+- [ ] Is Sol felt: matte, soft, a little fuzzy? Not glossy plastic.
+- [ ] Do the set's surfaces look real (brick, asphalt, plaster, wood, cloth, glass)? Does water look like water:
+  clear, reflecting, wetting what it lands on?
+
+## Style sheet and continuity audit (Elaine, 2026-11-28)
+
+- [ ] Does the shot follow `style-2.5d-slice-of-life.md`: warm soft light with tinted shadows, painterly soft
+  background behind a crisp Sol, thin warm outline, acting on twos, holds and snaps on the beats, flat 2D accents?
+- [ ] Has every second of the clip been through the 4×3 audit (`continuity-audit-12fps.md`,
+  `scripts/audit_sheets.py`) with a PASS, and are the verdicts saved beside the cut?
+
+## Production guidelines for 2.5D slice-of-life shorts (Elaine, 2026-11-28, later)
+
+She pasted a full production sheet ("can you put all of this ... into the respected guideline folders"): her text is in
+`style-2.5d-slice-of-life.md` (sections 1 to 5) and `continuity-audit-12fps.md` (section 6). It replaces the two
+shorter sheets above.
+
+Asked about three points where it met her earlier notes, she answered (2026-11-28):
+
+> "1. yup keep it matte. 2. keep the 3d expression effects. 3. yes"
+
+(1: is Sol still felt, soft and matte. 2: are his emotion marks flat 2D as the sheet says, or the inflated 3D ones.
+3: is "dark purple during stress" the indigo top-down shade she picked on 2026-11-26.)
+
+Pipeline
+- [ ] Is the clip a straight Blender render, with no AI video-to-video pass anywhere?
+- [ ] EEVEE, not Cycles? 3D motion blur off?
+- [ ] If AI images were used, are they only flat, seamless, hand-painted textures applied to Blender materials?
+
+Sol
+- [ ] No mouth, lips, jaw crease or open-mouth shape, modelled, drawn, shaded or implied?
+- [ ] Is every emotion carried by the toolkit: eye shapes and swaps, squash-and-stretch and posture, a colour or mood
+  shift, marks around him?
+- [ ] Is he matte and soft, never glossy?
+- [ ] Are his emotion marks the 3D ones from the eyes model, not flat drawings?
+- [ ] Is a stress beat shaded with the indigo fade from his flame tip downward, not a whole-body colour change?
+- [ ] Is there a subtle coloured rim light on him, and does his silhouette read at once?
+
+Shading, line and finish
+- [ ] Stepped toon shading with broken, paint-dab shadow edges? No smooth CG gradients, no plastic?
+- [ ] Shadows tinted (warm purple, muted teal, soft indigo or blue), never pure black?
+- [ ] Hand-painted textures on the set, no smooth procedural or photographed surfaces?
+- [ ] Warm, lived-in light (golden hour, dappled window light, a desk lamp)?
+- [ ] Ink outline on Sol and key foreground props, deep brown or muted navy, thicker in shadow and thinner or broken
+  near bright light?
+- [ ] Subtle Kuwahara brushwork, then one paper or canvas grain over the whole frame?
+- [ ] **Is every readable surface masked out of the Kuwahara pass, and is its text crisp in every frame?**
+
+Motion
+- [ ] 24 fps timeline; Sol and the props he handles on twos; camera smooth on ones?
+- [ ] Holds of two or three frames, or threes, on deadpan stares, pauses, punchlines and reactions, and only there?
+- [ ] Fast moves shown with one or two frames of flat 2D smear, echo or speed lines?
+- [ ] Ambient effects (steam, dust motes, breeze lines) flat 2D, placed in the scene?
+- [ ] Vertical 9:16, tight medium or close-up framing where the acting matters?
+
+Audit
+- [ ] Was the shot judged from the one-second 4×3 sheets, not single frames, with frame 1 of each sheet repeating
+  frame 12 of the one before?
+- [ ] All five checks answered (jump cuts, flicker and Kuwahara boiling, continuity and Sol's lower face, text,
+  pacing and holds), in her output format, with the Blender fix named for each flag?
+
+## Lineless brief (Elaine, 2026-11-28, after 3D sample v4)
+
+"i dont like the lineart." Full brief: `episodes/wet_shirt/lineless-brief.md`.
+
+- [ ] Is there any outline anywhere (Sol, props, set, emotion marks)? There must be none.
+- [ ] Do Sol and every prop read against what is behind them by light and value alone (rim, shade, contrast)?
+- [ ] Is there a strong low sun with cool plum or indigo cast shadows? Do the windows glow?
+- [ ] Is any surface a flat fill? Is the street dressed (road paint, leaves, a chair, a sign, haze on far buildings)?
+- [ ] Is Sol ever frozen while the Narrator speaks? Is there anticipation and overshoot at each change of pose?
+- [ ] Before the final render: 4×3 sheets of the busiest moment and of each expression change, checked for jump
+  cuts, outline artefacts and anything like a mouth.
+
+
+## Style and scene upgrade brief (Elaine, 2026-11-28, after the 15-second short v2)
+
+Her words on v2: "the flat mobile-game look". Full brief: `episodes/wet_shirt/style-upgrade-brief.md`.
+
+- [ ] Nature in the frame: painterly trees near the street, ivy on the wall, overflowing window boxes, pots along
+  the shop's foot? Do straight architectural lines get broken up by greenery?
+- [ ] Is the sun dappled through leaves (a leaf gobo) across the shop front, the bricks and Sol?
+- [ ] Foreground depth: soft out-of-focus branches at the upper edges, a few leaves blowing across, and do they
+  slide against the background when the camera moves?
+- [ ] Are ALL background flame-folk warm orange, orange-red or amber (no pink, no teal), softer than Sol, of
+  varied heights, each with a small prop? Is Sol the brightest, most saturated thing in the frame?
+- [ ] Shadows deep indigo and plum, not pale gray? Golden sunbeams, bright warm windows? Nothing washed-out pastel?
+- [ ] Shading clean: directional painterly shadow breaks, no muddy or blotchy noise on Sol or the car?
+- [ ] Ben-Day halftone dots present but subtle, and inside shadows ONLY? Chromatic aberration very light and only
+  at the outer frame edges?
+- [ ] Splash: bold, asymmetrical, hand-painted arcs and dry-brush streaks (never rows of equal ovals)? ONE
+  high-contrast graphic impact frame at the moment the water hits Sol?
+- [ ] Shirt has sculpted folds (not a cardboard cutout)? Car edges rounded? A slight Dutch tilt on the shock?
+
+Technical findings from building it (Claude, not her words): the compositor's AO pass is not available in this
+EEVEE, so crevice shade is skipped (it was already skipped in v2); halftone and fringing are laid in the compositor
+after the Kuwahara pass so the dots stay crisp; the gobo needs a pool of clear sun on Sol's spot or his face goes
+patchy.
+
+Found by the 4×3 audit of the first render (Claude, not her words). Each of these put a dark mark on Sol's mouthless
+face, so check for them on every shot that has foliage:
+- [ ] Does any leaf shadow from the gobo cross Sol's FACE (dapples on his flame tips and the ground are wanted)?
+  Where he walks, the gobo keeps a strip clear at face height.
+- [ ] Does a foreground branch throw its shadow on Sol? Branches by the lens cast no shadows.
+- [ ] Does a blown leaf pass in front of his face? Leaves travel in bands above and below the middle of the frame.
+- [ ] Do wet marks stay off the cream of his face?
+- [ ] Do the townsfolk still read orange in shade (a pale core goes pinkish under plum shadow)?
+
+## Notes on the upgraded short v4 (Elaine, 2026-11-28)
+
+- [ ] **Background Sols are the real Sol model.** "for the walking bystandards can we use the same sol model cuz its
+  rendering weird" (with a screenshot of a simplified stand-in citizen behind the tree, which read as a different
+  creature). Every bystander, walking or seated, is the approved Sol model, only smaller or larger and a shade
+  softer. No simplified stand-in bodies.
+- [ ] **Sol holds the shirt at his side, always.** "can we just make sol hold the shirt by his side not up over his
+  head". This was already her rule for the film ("have sol hold the shirt at his side instead of him wearing it");
+  a later brief's "proudly holding up" does not override it.
+- [ ] **Sound for what happens on screen.** "can we add sound efffects for the cars driving by and etc the water
+  splashing?" A passing car has a pass-by sound, a splash has a splash, water landing has a splat. Check each
+  physical event in the shot list has its own sound, loud enough to hear over the music.
+
+Technical notes (Claude, not her words): scarves were dropped from the Sol-model citizens (on Sol's shape a scarf sits
+across the face or round the flame like a headband); they carry satchels and cups. Eight more Sol rigs double the
+object count (about 1,540) and add about half again to render time.
+
+## Note on the short v6 (Elaine, 2026-11-29)
+
+- [ ] **His hand is ON what he holds.** "can u place the hand on the shirt it looks like its floating right now."
+  With the hanger gone the shirt hung a hand's width below his arm and in front of it, so nothing seemed to hold it.
+  Anything Sol carries comes up into his grip, sits just behind the tip of his arm (the nub seen closed over it) and
+  hangs clear of his body. Check it from the shot's own camera in every shot.
+
+Technical notes from building the full film (Claude, not her words): Sol side-on shows no face (never orbit past
+three-quarters); his eyes are lower than a table top (he stands on a crate to look through the ice block); ice went
+solid white under the low sun, so the "clear" block has its own see-through material; a reverse angle needs the sun
+brought round to his face.

@@ -23,6 +23,9 @@
 >   punched word, a stretched word (NOOOOOOOO) = drawn out; one or two per line where the moment is big. The voice
 >   model performs them, so the text goes to it exactly as written.
 > - **The opening can be a friendly remark to Sol** before the thing that needs explaining happens to him.
+> - **Slow down and say why (2026-11-28).** One idea per shot: say it, show it, give the reason behind it, and only
+>   then move on. More explanation beats more gags. A longer film is fine if it is easy to follow.
+> - **The look is 3D (2026-11-28):** the Blender render is the film, in the 2.5D look of `style-2.5d-slice-of-life.md`; Sol wears no clothes (hats are fine).
 > - **Show Elaine the script before building.** No takes, skeleton clips or paint until she says go.
 
 Current production order: prepare first and last stills (generate or reuse) -> show BOTH to the user ->

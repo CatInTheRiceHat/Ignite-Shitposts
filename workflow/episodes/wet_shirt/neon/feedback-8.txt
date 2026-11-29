@@ -1,0 +1,63 @@
+Thank you. V10 has the right shape: the ice way in, one idea per shot, the shirt held, the drying proof, the new ending.
+One more pass, on the WORDS of the explanation, and a few facts about the 3D set I have now built. Do not use tools
+and do not ask questions. Return the COMPLETE document again as SCRIPT V11 (every section, every CLIP block,
+Accuracy, TITLE / DESCRIPTION / HASHTAGS), with all timings redone.
+
+1. THE EXPLANATION LINES ARE STILL TOO COMPRESSED. This is the complaint we are fixing ("its going over it too fast
+   like im not absorbing anything ... he wants more explanation yk and the why most importantly"). Lines 05 to 10 and
+   12 read like one-sentence textbook summaries: "Light changes speed in each material, and a sharp speed change turns
+   part of it back." "Light's speed in water nearly matches cotton, unlike air, so wet fibers turn back far less."
+   A listener hears each once, at speaking pace, and cannot unpack them. Rewrite lines 04 to 10 and 12 so that:
+   - They are plain spoken English, the way a kind old man explains something to a child he likes. Short everyday
+     words: "slows down", "bounces back", "soaks up", "goes deeper". Keep "scatter" and "absorb" but say what each
+     means the first time ("bounces off in every direction: that is called scattering").
+   - Each shot may have TWO or THREE short sentences with a beat between them: the thing you see, then the why.
+     Short sentences are not slop when each one says one new thing in order. No sentence over 16 words.
+   - The Narrator keeps talking TO Sol: "Look at this, Sol.", "Here is the trick.", "Now add water.", "So what happens
+     to the light?", "See the difference?". A question the Narrator then answers is a good way to slow down.
+   - Each step states its WHY out loud, in order:
+       a) a clear block of ice is clear, the same ice crushed is white. Same stuff. Why?
+       b) light slows down when it goes from air into ice, and whenever light changes speed, a little of it bounces
+          back off the surface. One smooth block: two surfaces, most light goes straight through, so it looks clear.
+       c) crushed ice: thousands of little surfaces with air between; a little bounces back at every one, off in
+          every direction (scattering), until nearly all the light has come back out. All that light coming back is
+          what white is.
+       d) the dry shirt is like the crushed ice: thin cotton fibers with air between. It scatters most of the sunlight
+          back. That is why dry gray cloth looks pale.
+       e) now water fills the gaps. Light moves through water at almost the same speed as through cotton, so there is
+          hardly any change of speed at each fiber, and hardly any light bounces back. The fibers are like the ice
+          block now, not the crushed ice. (Say this link out loud: it is the payoff of the ice.)
+       f) so the light keeps going, deeper into the cloth, past more and more gray dye. The dye soaks up a little
+          light on every pass (absorbing). Less light is left to come back out.
+       g) on Sol's real shirt: the dry part sends lots of light back, the wet patch sends little. See the difference?
+     Those are the ideas, not the lines: write them in the Narrator's voice.
+   - Fix by name: line 09 "absorbs and soaks up light" says the same thing twice. Line 08 "nearly matches cotton,
+     unlike air" is not how anyone talks. Line 12 "so strong scattering returns" is jargon: say what Sol sees (the air
+     comes back into the gaps, the light bounces back again, and the gray is pale again).
+   - Length: up to 125 seconds and about 200 to 240 spoken words. No shot over 11 s: split a shot in two (two angles
+     of the same thing) when its words need more time. Real pace 2.3 words a second, plus 0.3 s at every comma and
+     0.5 s at every full stop inside a shot, about 1 s of quiet between shots' lines.
+   - The conclusion sentence (clip 11) stays as you wrote it. The opening three shots stay as they are.
+   - Line 13: two sentences, "Good as new. Just keep it away from the puddle."
+
+2. FACTS OF THE 3D SET (plan the actions for these; they are built):
+   - 30 frames a second.
+   - Sol stands on the brick sidewalk near the kerb, about four metres in front of the shop. So the ice is NOT on a
+     counter on the wall: it is on ONE small round wooden cafe table standing on the bricks just to screen left of
+     Sol (one piece, a single centre leg and a round foot, the blue tray on top; the top is at the height of his
+     eyes). It is there from clip 01 to the end. The awning is on the shop wall, behind and above him: the fly-in
+     comes down over the wet road and past the lamp post to him. It does not go under the awning.
+   - The shirt is small, in scale with Sol: it hangs on a little wooden hanger whose hook is in his hand (the arm on
+     SCREEN RIGHT, raised a little), so it hangs flat, facing us, beside him, in every shot. It is about a third of
+     his height and its hem is just above the bricks. He can lift it higher by raising that arm, swing it, shake it,
+     turn toward it and look at it. He cannot bring it in front of his face or behind his back, and he does not
+     change hands. (So the last beat is not "hides it behind his back": pick something he can do, for example he
+     shuffles round to put himself between us and the shirt, peeking back at us.)
+   - Clip 13: he stands at the very edge of the kerb with the shirt out over the gutter, above the puddle. When he
+     bows, the arm comes down and the bottom half of the shirt goes into the puddle.
+   - There are no flags or pennants anywhere. The awning has a scalloped edge that is part of it.
+   - Close-ups of the weave: the dry yarns and the wet yarns are separate shots or a hard cut inside a shot (the same
+     yarns, same camera, water appears). A slide across a dry/wet boundary is hard to read; do not use one.
+   - Ice close-ups: the block is a clear cube; the crushed ice is a heap of small clear chips with air between
+     them, which is exactly why it is white. Show light going straight through the block (a little bouncing off each
+     face) and then bouncing chip to chip in the heap and coming back out in all directions.

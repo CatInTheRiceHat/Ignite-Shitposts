@@ -1,0 +1,197 @@
+{
+ "out": "wet-shirt-short-v2-voice.mp4",
+ "fps": 24,
+ "clips_dir": "clips3d",
+ "music": {
+  "file": "Alleycat 4.mp3",
+  "start": 0.0,
+  "gain": 0.09
+ },
+ "voice_dir": "audio/edit",
+ "sfx_dir": "audio/sfx",
+ "clips": [
+  [
+   "s1-3d-v1.mp4",
+   3.5
+  ],
+  [
+   "s2-3d-v2.mp4",
+   2.5
+  ],
+  [
+   "s3-3d-v2.mp4",
+   2.5
+  ],
+  [
+   "s4-3d-v2.mp4",
+   3.5
+  ],
+  [
+   "s5-3d-v1.mp4",
+   3.0
+  ]
+ ],
+ "voice": [
+  {
+   "take": "01.wav",
+   "clip": 0,
+   "start": 0.38,
+   "phrases": [
+    [
+     0.0,
+     1.42,
+     "WOAH Sol,"
+    ],
+    [
+     2.12,
+     2.66,
+     "nice shirt."
+    ]
+   ]
+  },
+  {
+   "take": "02a.wav",
+   "clip": 3,
+   "start": 0.3,
+   "phrases": [
+    [
+     0.0,
+     0.34,
+     "Well."
+    ]
+   ]
+  },
+  {
+   "take": "02b1.wav",
+   "clip": 3,
+   "start": 1.75,
+   "phrases": [
+    [
+     0.0,
+     0.7,
+     "That wasn't so"
+    ],
+    [
+     0.7,
+     1.0,
+     "nice."
+    ]
+   ]
+  },
+  {
+   "take": "02b2.wav",
+   "clip": 4,
+   "start": 0.55,
+   "phrases": [
+    [
+     0.0,
+     0.76,
+     "Let's fix this"
+    ],
+    [
+     0.76,
+     1.32,
+     "shirt up."
+    ]
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "emo-joy.mp3",
+   0.0,
+   1.9,
+   0,
+   0.1,
+   0.22
+  ],
+  [
+   "squeaks-tiny.mp3",
+   1.08,
+   1.19,
+   0,
+   0.4,
+   0.3
+  ],
+  [
+   "squeaks-tiny.mp3",
+   1.64,
+   1.76,
+   0,
+   0.78,
+   0.3
+  ],
+  [
+   "squeaks-tiny.mp3",
+   1.08,
+   1.19,
+   0,
+   1.16,
+   0.3
+  ],
+  [
+   "squeaks-tiny.mp3",
+   1.64,
+   1.76,
+   0,
+   1.54,
+   0.3
+  ],
+  [
+   "squeaks-tiny.mp3",
+   1.08,
+   1.19,
+   0,
+   1.92,
+   0.3
+  ],
+  [
+   "squeaks-tiny.mp3",
+   1.64,
+   1.76,
+   0,
+   2.3,
+   0.3
+  ],
+  [
+   "car-puddle.mp3",
+   0.08,
+   2.2,
+   1,
+   0.0,
+   0.55
+  ],
+  [
+   "emo-shocked.mp3",
+   0.0,
+   1.16,
+   2,
+   0.2,
+   0.3
+  ],
+  [
+   "emo-sighing.mp3",
+   0.0,
+   0.86,
+   3,
+   2.35,
+   0.2
+  ],
+  [
+   "boing.mp3",
+   0.0,
+   0.2,
+   4,
+   0.33,
+   0.3
+  ],
+  [
+   "emo-confident.mp3",
+   0.0,
+   0.69,
+   4,
+   1.62,
+   0.3
+  ]
+ ]
+}

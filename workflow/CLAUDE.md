@@ -1,5 +1,18 @@
 # Ignite production instructions for Claude
 
+**2026-11-28: the look is now 3D, not painted.** Elaine: "lets just pass on the painted vibe instead lets do like 3d".
+The Blender render is the film (no clothes on Sol; the look is set by the style page named below); there
+is no Higgsfield paint pass. The painted-gouache and skeleton-then-paint lines below describe the earlier videos.
+Details: `workflow/guidelines/current-rules.md`, sections 1, 3 and 7.
+
+**Also 2026-11-28:** follow `workflow/guidelines/style-2.5d-slice-of-life.md` (Elaine's production guidelines for
+2.5D slice-of-life shorts, replaced by a fuller sheet later that day): pure Blender in EEVEE, never Cycles, no AI
+video-to-video, AI images only as flat hand-painted textures; toon shading, tinted shadows, warm ink outlines, a rim
+light on Sol, subtle Kuwahara brushwork that never touches readable text, paper grain; Sol and his props on twos on a
+24 fps timeline with the camera smooth; Sol strictly mouthless. Not photoreal. Review every clip and cut with
+`workflow/guidelines/continuity-audit-12fps.md` (her 4×3 one-second audit; sheets from `scripts/audit_sheets.py`);
+never approve a shot from single frames. Where the motion and outline lines below disagree, those two pages win.
+
 **Read `workflow/guidelines/current-rules.md` first.** It is the one-page summary of everything Elaine
 has asked for (Sol, script, look, motion, props, sound, pipeline) and the step-by-step way an episode is
 made. Where an older line in this file disagrees with it (on-twos, paired stills, Sol's voice), that page

@@ -109,3 +109,13 @@ with the episode title, for example `How Fire Was Discovered.mp4`. Omit version
 numbers and draft/review/final suffixes from these delivery filenames. Preserve
 the episode's original renders and edit history. Flag differing filename
 collisions before replacing a completed copy.
+
+## Style sheet and review (2026-11-28)
+
+Follow `guidelines/style-2.5d-slice-of-life.md` for new work: Elaine's production guidelines for 2.5D slice-of-life
+shorts (replaced by a fuller sheet later on 2026-11-28). In short: pure Blender in EEVEE, never Cycles, and no AI
+video-to-video; AI images only as flat hand-painted textures; toon shading, tinted shadows, warm ink outlines, a rim
+light on Sol, a subtle Kuwahara pass that never touches readable text, paper grain; Sol and his props on twos on a
+24 fps timeline with a smooth camera; Sol strictly mouthless. Review every rendered clip and finished cut with
+`guidelines/continuity-audit-12fps.md` (sheets from `scripts/audit_sheets.py`); do not approve a shot from single
+frames. Both pages are Elaine's text; `guidelines/current-rules.md` sections 1, 3, 4 and 7 say how they are applied.

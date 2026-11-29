@@ -13,7 +13,7 @@ argv = sys.argv[sys.argv.index("--") + 1:]
 WHICH, OUT = argv[0], argv[1]
 HERE = os.path.dirname(os.path.abspath(__file__))
 ns = {"RIG_DIR": HERE, "__name__": "skel"}
-for src in ("rig.py", os.environ.get("CLIPS", "clips.py")):
+for src in ("rig.py", "base.py", os.environ.get("CLIPS", "clips.py")):
     exec(compile(open(os.path.join(HERE, src)).read(), src, "exec"), ns)
 ns["clip" + WHICH]()
 exec(compile(open(os.path.join(HERE, "arrows.py")).read(), "arrows.py", "exec"), ns)

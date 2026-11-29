@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/elaine/Documents/Ignite Shitposts/workflow/episodes/wet_shirt/scene3d/render_clip.py", line 20, in <module>
+    info = ns["clip" + WHICH]()
+           ~~^^^^^^^^^^^^^^^^
+KeyError: 'clips4 20,70'
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

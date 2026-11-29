@@ -1,0 +1,510 @@
+WHY DOES A WET PATCH LOOK DARKER ON A GRAY SHIRT? — SCRIPT V10 (NARRATOR ONLY, INTERACTIVE)
+
+About 107.6 seconds, 13 shots (clips 01 to 13), 184 spoken words.
+Timing note: timed at Arthur's real 1x pace (2.3 words/s + 0.3 s per internal comma or stop + ~0.2 s per ALL-CAPS emphasized word), with ~1.0 s of quiet between lines, 2.0 s of dead silence after the car splash, a ≥0.45 s quiet tail before every cut, no line over 21 words, and no shot over 10.5 s.
+Voice: Narrator = Arthur (config/voices.json, Eleven v4), a warm, fond, straight-faced older gentleman who slows down to explain every "why" clearly, lets the picture carry the comedy, and saves his ONE big PG old-fashioned outburst ("OH MY GOODNESS!") for the closing puddle dunk. Sol has no voice and no mouth.
+
+------------------------------------------------------------------------------
+DIALOGUE AND WHAT SOL DOES (read this first)
+------------------------------------------------------------------------------
+01  (no words yet) The camera flies in from high over a bright, toy-like 3D sunny street corner just after rain,
+      swooping cleanly beneath a solidly bracketed blank red-and-cream striped café awning and settling on Sol
+      standing on the dry terracotta-brick sidewalk. Sol wears NO clothes—his smooth glossy plastic flame body
+      is completely bare—and he stands proudly (SMUG) holding a plain light-gray woven cotton T-shirt at his
+      right side (draped cleanly from his short right arm nub, hanging flat beside him, about as tall as he is,
+      facing us).
+    Narrator: "WOAH Sol, nice shirt."
+      On "nice shirt" he gives a joyful planted-feet bounce (EXCITED, yellow burst dashes) and tilts the held
+      shirt slightly forward to show it off.
+02    (no words yet) Still beaming (EXCITED), a glossy teal painted-metal toy cartoon car zooms once across the
+      wet asphalt road beside him, slams through the fixed kerb puddle, and launches one crisp sheet of clear
+      water drops straight onto the light-gray T-shirt Sol is holding at his side, leaving a crisp dark-gray
+      wet patch right across its middle. Sol jolts sharply backward on planted feet like a spring—still holding
+      the shirt out beside him—and freezes staring wide-eyed at the dark wet patch for TWO FULL SECONDS OF
+      COMPLETE SILENCE, nothing heard once the car fades off (SHOCKED, indigo shade, side lines, O O eyes).
+    Narrator (small and flat): "...Well. That wasn't so nice. Let's fix this shirt up."
+      On "That wasn't so nice" he slumps sadly, SAD (indigo shade off), the held shirt drooping slightly lower
+      beside him. On "Let's fix this shirt up" he springs upright (DETERMINED), glaring at the dark patch.
+03    (no words yet) His fix: eyes squeezed shut (SQUEEZE) with both feet planted, Sol furiously shakes his
+      right arm nub so the held T-shirt flaps wildly back and forth in the air (tiny squeaks and soft cloth
+      rustle). He stops dead, holds the shirt closer in front of his right side, and peers intently at it
+      (CONFUSED, ?): the dark wet patch hasn't budged. A beat of quiet.
+    Narrator (dry): "...Are you finished?"
+      Sol blushes sheepishly (BASHFUL) and gives one small embarrassed nod.
+    Narrator: "Relax, Sol, it's not a stain, it's clear water."
+      Sol springs upright looking up at the Narrator, puzzled (CONFUSED, ?), tilting the dark-patched shirt
+      toward him as if wondering how clear water could make a dark mark.
+04  Narrator: "Look, Sol. Solid ice is clear, yet crushed ice looks white, though both are ice."
+      Camera swings across to frame Sol beside the café's solidly mounted outdoor wooden counter, where a blue
+      ceramic tray holds ONE clear solid ice block beside ONE bright white mound of crushed ice. Holding his
+      shirt low at his left side, Sol leans in curiously (THINKING, dots), then glances back and forth between
+      the clear block and the white crushed pile on "yet crushed ice looks white" (CONFUSED, ?).
+05  Narrator: "Light changes speed in each material, and a sharp speed change turns part of it back."
+      CLOSE-UP 1 (no Sol), steady side-on 3D macro on the smooth glossy front face of the clear ice block (upper
+      half of frame). Bright golden light arrows glide smoothly through open air; the instant they hit the sharp
+      air-to-ice surface, the entering ray slows visibly inside the clear ice while a bright golden branch turns
+      cleanly back off the surface. Sol is not here.
+06  Narrator: "Crushed ice is full of tiny surfaces, so light scatters in every direction and looks white."
+      CLOSE-UP 2 (no Sol), steady steep three-quarter 3D macro looking down into the faceted mound of crushed
+      ice packed with tiny air pockets (upper half of frame). Bright golden light arrows strike crystal surface
+      after crystal surface, scattering sharply outward in every direction at full brightness so the pile gleams
+      white. Sol is not here.
+07  Narrator: "Your dry shirt works the same way, because air between its cotton fibers scatters sunlight back."
+      Back on the sidewalk: Sol lights up with realization (IDEA, yellow light bulb) holding his gray shirt out
+      beside him, glancing from the café ice tray back to the dry light-gray half of his shirt. On "scatters
+      sunlight back" he settles happily (HAPPY), holding the shirt still while bright golden arrows scatter
+      boldly off the dry cloth toward us.
+08  Narrator: "Light's speed in water nearly matches cotton, unlike air, so wet fibers turn back far less."
+      CLOSE-UP 3 (no Sol), steep three-quarter 3D macro sliding smoothly across real woven light-gray cotton
+      yarns (upper half of frame): on the dry left side, open air gaps scatter golden arrows brightly back out;
+      across the glossy wet boundary on the right, clear water fills every gap between the exact same yarns, so
+      the golden arrows barely turn back at the top fibers and glide straight into the cloth. Sol is not here.
+09  Narrator: "Instead, light sinks deeper where gray dye absorbs and soaks up light on every pass."
+      CLOSE-UP 4 (no Sol), low side-on 3D cross-section macro deep inside the exact same water-filled gray
+      cotton yarns (upper half of frame). Golden arrows sink deep between the submerged dyed fibers, bouncing
+      from yarn to yarn; on every pass against the gray dye, each arrow thins and dims from bright gold to muted
+      amber to faint bronze, with most fading out completely before ever escaping. Sol is not here.
+10  Narrator: "See that? Dry cloth scatters bright light back, while the wet patch returns barely any."
+      Back on the sidewalk: straight-on medium-close facing Sol standing completely still (CONTENT) holding his
+      shirt flat at his right side so dry light-gray cloth sits right beside the dark wet patch (upper half of
+      frame). Four bright golden arrows scatter boldly off the dry cloth while only ONE thin faint bronze arrow
+      trickles weakly out of the dark wet patch. Only after every arrow fades cleanly out does Sol dip and
+      spring tall on planted feet into AWE (sparkle eyes, inflated yellow four-point stars).
+11  Narrator: "The cloth never changed color, it only looks darker because more light is absorbed and less comes
+      back to your eyes."
+      DEFINITE CONCLUSION. Camera orbits cleanly around the OUTSIDE of a terracotta marigold planter down to an
+      eye-level front medium shot on Sol, then eases slowly in through the sentence. Standing tall (NORMAL) with
+      his wet-patched shirt held calmly at his right side, Sol tilts his compact glossy plastic body gently
+      upward and listens through the entire line, glancing briefly sideways at the shirt on "never changed
+      color" and straight back up, with two clean blinks. Once the line ends, he gives one big bouncy satisfied
+      nod.
+12  Narrator: "When the sun dries it out, air fills the gaps again, so strong scattering returns."
+      CLOSURE SCENE, PART 1 (drying proof). Low upward hero angle on Sol raising his right arm nub to hold the
+      gray shirt high up into a warm golden shaft of sunlight (HAPPY). As the Narrator speaks, the dark-gray wet
+      patch steadily shrinks and fades completely back to spotless bright light gray, proving air is back in the
+      gaps. As the last trace of dark gray vanishes, Sol bounces gleefully on planted feet (JOY, floating
+      outline flowers).
+13  Narrator (warm, straight-faced): "Good as new, just keep it away from the puddle."
+      CLOSURE SCENE, PART 2 (the payoff). Wide-to-medium kerbside shot: Sol stands proudly (SMUG) on the dry
+      brick sidewalk right beside the fixed kerb rainwater puddle, holding his spotless dry light-gray shirt at
+      his right side. Right after the line finishes, he takes a grand, sweeping proud bow toward us—and dips
+      the entire bottom half of his hanging shirt straight into the kerb puddle with a quick comic *splish!*,
+      turning the whole lower half crisp dark gray in an instant.
+    Narrator (his ONE big outburst in the film): "OH MY GOODNESS!"
+      Bursts out right as Sol pops upright startled (SHOCKED, indigo shade, side lines, O O eyes), lifting the
+      freshly half-darkened shirt beside him.
+    (COMPLETE SILENCE — Narrator says nothing more) Sol stares wide-eyed at the huge fresh dark-gray band across
+      the bottom half of his shirt, then snaps his eyes straight to us, mortified (BASHFUL, bright blush, indigo
+      shade off), and turns half-sideways on planted feet to awkwardly hide the soaked shirt behind his back.
+      Video ends cleanly right there, no black.
+
+------------------------------------------------------------------------------
+HOW IT IS FILMED
+------------------------------------------------------------------------------
+Look and rendering: clean, bright, toy-like 3D world rendered directly in Blender (1080x1920, 24 fps, finished
+  materials and lighting; NO Higgsfield paint pass). Every object has the realistic tactile surface it would
+  actually have, while Sol looks like a smooth glossy moulded-plastic collectible toy of himself in his own
+  approved red, orange, and cream colours (subtle crisp specular highlight, soft fresnel sheen, zero fire
+  particles, flat matte-navy eye polygons hugging his face).
+Set and surfaces: a lively, sunlit corner café street corner just after rain, kept clean and simple with ZERO
+  floating parts and ZERO words, letters, logos, or numbers anywhere in the frame.
+  - Terracotta-brick sidewalk: warm matte baked-clay bricks with subtle gritty bump and recessed mortar joints
+    (completely dry under Sol's feet in every shot).
+  - Kerb and street: pale rough-hewn weathered stone kerb; dark damp asphalt road along the right-front edge
+    with glossy post-rain specular reflections and ONE fixed shallow crystal-clear rainwater puddle (glossy
+    reflective water, IOR 1.333) sitting in the gutter right beside the kerb from frame 0 of clip 01 through
+    clip 13.
+  - Corner café facade: warm cream-and-butter-yellow matte painted stucco wall; tall wooden-framed shop windows
+    with reflective clear glass panes showing colorful flowers and pastel pastries inside; dark-green
+    gloss-painted cast-iron street lamp post bolted directly into the bricks; one-piece bright red
+    gloss-painted cast-iron fire hydrant bolted at the far corner; matte rough terracotta planter resting
+    flush on the sidewalk bricks filled with bright yellow marigolds and waxy green leaves.
+  - Awning (NOTHING FLOATS): ONE blank red-and-cream striped matte woven-canvas shop awning stretched taut over
+    a rigid dark-green painted-metal frame that is bolted solidly into the stucco wall with two clearly visible
+    diagonal metal wall brackets. Zero loose pennants, zero hanging flags, zero detached banners.
+  - Outdoor café counter and ice tray (NOTHING FLOATS, present from clip 01 onward): a sturdy varnished
+    warm-oak outdoor counter ledge bolted solidly under the shop window with two wooden wall corbels. Resting
+    flush on the wood counter from clip 01 onward is ONE simple glazed sky-blue ceramic tray holding two
+    stationary one-piece props: ONE crystal-clear glossy refractive solid ice block (IOR 1.31) on the left, and
+    ONE bumpy faceted bright-white mound of crushed ice on the right.
+Lighting: warm morning key sunlight from a high upper-left directional sun lamp (~45° elevation, golden-white
+  key casting soft grounded contact shadows under Sol's feet, the held shirt, the planter, the hydrant, and the
+  ice tray) paired with a neutral soft-white sky fill (visible pale blue post-rain sky dome with soft white
+  clouds for camera rays only, neutral white world lighting for scene illumination so the light-gray cotton
+  shirt always reads true neutral light gray #B8BCC4 and never tints blue).
+Fixed places and props:
+  - Sol: stands bare (NO clothes, NO hat) on the dry terracotta-brick sidewalk near the kerb and just beside
+    the outdoor café counter in every shot, feet planted firmly on the bricks and touching his shadow in every
+    single frame (NO hops, NO slips).
+  - The held T-shirt (clips 01 to 13): ONE simple one-piece plain light-gray woven cotton T-shirt (#B8BCC4,
+    soft matte textile bump, completely blank—no words, logo, pocket, or pattern). Sol never wears it: he holds
+    its top shoulder edge cleanly from his short right arm nub so it hangs naturally at his right side, about
+    as tall as he is, facing us. (In clip 04 he holds it briefly on his left side as he leans toward the right
+    counter, or keeps it cleanly on his right side turned three-quarter—keep it on his RIGHT arm nub in EVERY
+    shot for 100% continuity!) Let's lock it to his RIGHT arm nub in every clip 01 to 13: in clip 04 the café
+    counter sits to his LEFT-rear so he turns slightly left to peer at the ice tray while his right arm nub
+    keeps holding the shirt neatly at his right side!
+  - The shirt's wet patch (intentional 3D texture transitions):
+      * Clip 01 to 02 (0.70 s): spotless plain light gray (#B8BCC4).
+      * Clip 02 (0.85 s) to Clip 11: ONE crisp dark-gray wet patch (#555860, slight damp sheen) centered on the
+        front of the held shirt—exact same shape, size, and position across clips 02 to 11.
+      * Clip 12 (1.10 to 5.80 s): as Sol holds the shirt up into the bright sunbeam, the dark-gray wet patch
+        smoothly shrinks inward and fades cleanly back to spotless light gray (#B8BCC4) by 5.80 s.
+      * Clip 13 (5.85 s onward): spotless light gray until Sol's proud bow dunks the bottom hem into the kerb
+        puddle at 5.85 s, when a brand-new crisp dark-gray wet band (#555860) instantly soaks the bottom half
+        of the hanging shirt and stays fixed until the final frame.
+  - The car and splash (clip 02 ONLY): ONE simple rounded glossy teal painted-metal cartoon car (#2B8C9E, blank
+    tinted glass windows, matte black wheels, zero text or plates) driving left-to-right once through the kerb
+    puddle (0.00–0.85 s), flinging one clean 3D sheet of glossy clear water drops straight onto the held shirt
+    and stopping cleanly. The brick sidewalk under Sol stays dry in every frame.
+  - Macro materials (clips 05, 06, 08, 09): clear glossy ice block (05) and faceted crushed ice crystals (06)
+    matching the café tray; chunky woven multi-ply light-gray cotton yarns (#B8BCC4, exact same yarn thickness,
+    twist, and color in clips 08 and 09) with crystal-clear glossy refractive water (IOR 1.333) filling the wet
+    gaps in clips 08 and 09. No cut yarn ends with center dots.
+How the invisible thing (light) is shown: smooth animated light arrows rendered along exact 3D paths from each
+  shot's Blender camera (`arrows.py` / `draw_arrows.py`), soft edges, clean fade-ins and fade-outs. Incoming
+  and brightly scattered rays are warm golden-yellow (#FFD447). In clip 05, the ray entering the clear ice
+  visibly glides slower with tighter spacing than the ray in open air to show the speed change. In clip 09 and
+  clip 10, rays losing energy to the gray dye thin and dim step by step from bright gold (#FFD447) to muted
+  amber (#C98A2E) to faint bronze (#7A5524). In clips 07 and 10, Sol holds his shirt completely still while
+  arrows land on the cloth, moving only after the arrows fade completely out.
+Camera idea: real 3D Blender camera moves with a different angle and shot size on every clip; no two
+  neighbouring clips share a framing; clip 01 opens with an aerial fly-in cleanly beneath the solidly bracketed
+  awning; clip 11 orbits cleanly around the outside of the terracotta planter; the camera never passes through
+  any geometry; no long shot sits still; science close-ups (05, 06, 08, 09) and the shirt comparison (10) use
+  slow steady camera motion and place their subject strictly in the upper half of the frame so low captions
+  stay completely clear. Close-ups occur in pairs at most (05–06, then Sol in 07; 08–09, then Sol in 10),
+  never three in a row without Sol.
+Gags (each cartoon trope used once):
+  1. Spring-recoil splash freeze + 2 full seconds of dead silence (clip 02).
+  2. Frantic shirt-flap shake + dry "...Are you finished?" check-in (clip 03).
+  3. Straight-faced setup + proud bow dunking the freshly dried shirt straight back into the kerb puddle +
+     Arthur's ONE big outburst + silent awkward behind-the-back hide (clip 13).
+What stays identical from shot to shot: the bright 3D Blender toy-world lighting and material shaders, the
+  approved separate-eyes 3D Sol model (`assets/sol-3d/eyes/sol-eyes.blend`, glossy plastic finish, mouthless,
+  bare with no clothes, short stubby arms, short blunt bare red legs, feet planted on the ground, cartoony
+  blinks kept, every expression swap riding a ~0.35 s bounce via `emotion_at`, every face held ≥0.80 s,
+  floating marks timed only when camera faces Sol's front, indigo distress shade on only during SHOCKED in
+  clips 02 and 13 and off immediately on the next bounce), the plain light-gray cotton T-shirt (#B8BCC4) held
+  on Sol's right arm nub in every sidewalk shot, the fixed kerb puddle, and the solidly attached café set.
+Sound and edit: Arthur's Eleven v4 takes recorded first and verified word-for-word with `check_narration.py`
+  (no leading "..." sent to TTS—the 2.0 s splash silence in clip 02 and the pause before "Are you finished?" in
+  clip 03 are built cleanly in the edit). Every line starts only after its visual subject is on screen; ~1.0 s
+  of quiet sits between lines; level-matched emotion sounds from `assets/emotion sounds/` are used sparingly
+  (never stacked with a squeak or twinkle on the same face); every line and sound finishes at least 0.45 s
+  before its cut; picture and sound end on the exact same final frame with no black.
+
+CLIP 01 — fly-in, proud held shirt, friendly opener — 4.20s
+  Camera: 0.00-0.80 starts high above the bright post-rain 3D street corner looking down on the corner café,
+    solidly bracketed striped awning, wooden counter with ice tray, brick sidewalk, and wet street with kerb
+    puddle; swoops smoothly downward and cleanly beneath the awning (never through it), settling at 0.80 on an
+    eye-level front three-quarter medium shot of bare glossy-plastic Sol holding his plain light-gray shirt at
+    his right side. 0.80-4.20 gentle slow drift right.
+  Action: 0.00-2.35 Sol stands proudly on the dry brick sidewalk (feet planted, bare glossy plastic body, no
+    clothes) holding the plain light-gray woven cotton T-shirt neatly from his short right arm nub so it hangs
+    flat beside him, facing us. 2.35-4.20 on "nice shirt" he gives one buoyant planted-feet bounce, tilting his
+    right nub slightly forward to show off the spotless shirt.
+  Eyes: SMUG 0.00-2.35 (2.35 s) / EXCITED 2.35-4.20 (1.85 s; bounce at 2.35, yellow burst dashes).
+  Narrator: 0.85-3.10 ("WOAH Sol, nice shirt." — 4 words, 1 comma, 1 ALL-CAPS word, 2.25 s). Starts after the
+    fly-in settles with Sol and his held shirt clearly framed; 1.10 s calm quiet tail before cut.
+  Arrows/overlays: None.
+  Sound: `pride` 0.35-0.75 (on SMUG, ends before voice). EXCITED silent.
+  Props in frame: Dry terracotta-brick sidewalk, pale stone kerb, wet asphalt street with fixed kerb puddle,
+    plain light-gray woven cotton T-shirt held on Sol's right nub, solidly bracketed blank striped café awning,
+    wooden café counter with blue ceramic tray holding clear ice block and white crushed ice, paned shop
+    windows, bolted dark-green lamp post, terracotta marigold planter, bolted red fire hydrant.
+
+CLIP 02 — the car, splash on the held shirt, 2 seconds of silence, flat reaction — 8.25s
+  Camera: 0.00-0.80 opens low at kerbside wide-to-medium three-quarter looking past the fixed kerb puddle up at
+    beaming Sol and his held shirt, wet asphalt sweeping across the lower foreground. 0.80-1.05 quick comedic
+    snap push-in with subtle jolt as the splash hits the shirt, then 1.05-8.25 slow steady creep in.
+  Action: 0.00-0.80 Sol beams holding his spotless gray shirt while ONE glossy teal painted-metal cartoon car
+    enters left along the wet road (0.00), slams through the kerb puddle at 0.10, and exits right cleanly by
+    0.85. 0.10-0.85 ONE crisp sheet of glossy 3D water drops arcs from the puddle straight onto the front of
+    the T-shirt Sol is holding and stops cleanly (brick sidewalk under Sol stays dry; Sol stays bare plastic
+    and never looks wet). 0.70-0.85 a crisp dark-gray wet patch (#555860) blooms across the center of the held
+    shirt (fixed shape and place through clip 11). 0.80-2.85 spring recoil into TWO FULL SECONDS OF DEAD
+    SILENCE: Sol jolts sharply backward on planted feet holding the shirt out beside him, freezing wide-eyed as
+    he stares sideways at the dark wet patch (0.85-2.85 = 2.00 s of complete silence once the car fades).
+    4.75-6.35 on "That wasn't so nice" he slumps sadly, shirt drooping slightly lower. 6.35-8.25 on "Let's fix
+    this shirt up" he springs upright, glaring determinedly at the dark patch.
+  Eyes: EXCITED 0.00-0.80 (0.80 s) / SHOCKED 0.80-4.75 (3.95 s; bounce/jolt at 0.80, indigo shade, side lines,
+    O O eyes) / SAD 4.75-6.35 (1.60 s; bounce at 4.75, indigo shade off) / DETERMINED 6.35-8.25 (1.90 s; bounce
+    at 6.35).
+  Narrator: 2.85-7.80 ("...Well. That wasn't so nice. Let's fix this shirt up." — 10 words, 2 internal stops,
+    4.95 s; spoken flatly after 2.00 full seconds of silence; TTS fed without leading "..."). 0.45 s quiet tail
+    before cut.
+  Arrows/overlays: None.
+  Sound: Car pass-and-splash 0.05-1.30 fading completely to pin-drop silence so 1.30-2.85 is dead quiet. All
+    faces silent so silence carries the gag.
+  Props in frame: Dry brick sidewalk, pale stone kerb, wet asphalt street with fixed kerb puddle, held
+    light-gray cotton T-shirt (with fixed dark-gray wet patch from 0.70), glossy teal one-piece cartoon car
+    (0.00-0.85 only, blank tinted windows, no text), solidly bracketed blank awning, café facade, lamp post.
+
+CLIP 03 — frantic shirt shake, "Are you finished?", "it's clear water" — 8.80s
+  Camera: 0.00-1.00 opens tight eye-level left three-quarter medium-close framing Sol and his wildly flapping
+    held T-shirt. 1.00-1.55 cranes smoothly up to a high three-quarter angle looking down at Sol as he stops to
+    check it. 1.55-8.80 gentle slow ease-in.
+  Action: 0.00-1.00 Sol tries his fix: feet planted firmly on the brick sidewalk and eyes squeezed shut, he
+    rapidly shakes his short right arm nub so the hanging T-shirt flaps wildly back and forth in the air
+    (nothing drips; the dark wet patch stays completely unchanged). 1.00-2.85 he stops dead, holds the shirt
+    slightly closer in front of his right side, and peers intently at the stubborn dark patch in baffled quiet.
+    2.85-3.85 after the dry question, he blushes sheepishly and gives one tiny embarrassed nod (3.10-3.65).
+    3.85-8.80 on "Relax, Sol..." he bounces upright looking up at the Narrator puzzled, tilting the dark-patched
+    shirt outward as if asking how clear water made it dark.
+  Eyes: SQUEEZE 0.00-1.00 (1.00 s) / CONFUSED 1.00-2.85 (1.85 s; bounce at 1.00, `?` mark) / BASHFUL 2.85-3.85
+    (1.00 s; bounce at 2.85, blush) / CONFUSED 3.85-8.80 (4.95 s; bounce at 3.85, `?` mark).
+  Narrator: 1.55-2.85 ("...Are you finished?" — 3 words, 1.30 s, dry; TTS without leading "...") and 3.85-8.35
+    ("Relax, Sol, it's not a stain, it's clear water." — 9 words, 2 internal commas, 4.50 s), with 1.00 s quiet
+    between them for Sol's sheepish nod. 0.45 s quiet tail before cut.
+  Arrows/overlays: None.
+  Sound: Two tiny `squeak`s + soft cloth flap 0.15-0.85 (during SQUEEZE shake); `shyness` 2.90-3.35 (on BASHFUL
+    nod). CONFUSED silent.
+  Props in frame: Dry brick sidewalk, held light-gray cotton T-shirt with fixed dark-gray wet patch, stone
+    kerb, café stucco wall, terracotta marigold planter.
+
+CLIP 04 — everyday way in: clear solid ice block vs. white crushed ice — 8.50s
+  Camera: 0.00-0.60 medium-wide horizontal swing left from Sol toward the solidly mounted wooden outdoor café
+    counter just beside him, framing Sol on the right (angled front three-quarter so his face and marks read
+    clearly) and the sky-blue ceramic tray on the upper-left holding ONE solid crystal-clear ice block beside
+    ONE bright white mound of crushed ice. 0.60-8.50 slow steady slide left bringing the ice pair cleanly into
+    focus beside curious Sol.
+  Action: 0.00-4.10 holding his wet-patched gray shirt low on his right arm nub, Sol leans slightly left on
+    planted feet peering curiously at the solid clear ice block and the bright white crushed-ice mound sitting
+    side by side on the blue tray. 4.10-8.50 on "yet crushed ice looks white" he bounces into puzzled wonder,
+    glancing back and forth between the see-through solid cube and the bright white crushed mound.
+  Eyes: THINKING 0.00-4.10 (4.10 s; `dots` mark) / CONFUSED 4.10-8.50 (4.40 s; bounce at 4.10, `?` mark;
+    glances between solid ice and crushed ice).
+  Narrator: 0.60-8.00 ("Look, Sol. Solid ice is clear, yet crushed ice looks white, though both are ice." — 15
+    words, 1 internal stop, 2 internal commas, 7.40 s). Starts 1.05 s after clip 03's line, once the ice tray
+    is cleanly framed; 0.50 s quiet tail before cut.
+  Arrows/overlays: None.
+  Sound: `curiosity` 0.15-0.55 (on THINKING as Sol spots the ice tray). CONFUSED silent.
+  Props in frame: Dry brick sidewalk, held light-gray cotton T-shirt with dark wet patch, solidly mounted oak
+    café counter with wooden corbels, glazed sky-blue ceramic tray, ONE solid clear glossy ice block, ONE
+    faceted bright-white mound of crushed ice, café window.
+
+CLIP 05 — close-up 1: WHY light turns back at a surface (speed change) — 8.25s
+  Camera: 0.00-0.45 tight side-on 3D macro looking straight across the smooth glassy front boundary of the
+    solid clear ice block on the blue tray (ice boundary centered in the upper half of the frame, open air on
+    the left, translucent refractive ice on the right). 0.45-8.25 slow, steady drift right (lower half softly
+    defocused clear for captions).
+  Action: The crystal-clear ice block sits rock steady while animated golden light arrows demonstrate light
+    changing speed as it enters the ice and splitting part of its light back off the sharp boundary.
+  Eyes: None (Sol not in frame).
+  Narrator: 0.50-7.75 ("Light changes speed in each material, and a sharp speed change turns part of it back."
+    — 16 words, 1 internal comma, 7.25 s). Starts 1.00 s after clip 04's line once the ice boundary and
+    incoming ray are on screen; 0.50 s quiet tail before cut.
+  Arrows/overlays: 0.30-7.65 smooth golden-yellow 2D/3D-tracked light arrows (#FFD447) develop in step with the
+    words: 0.30-3.70 (on "Light changes speed in each material") two bright golden arrows glide swiftly from
+    upper-left through open air, hit the sharp air-to-ice surface, and enter the clear ice visibly moving
+    slower with shorter, tighter segments; 3.70-7.55 (on "and a sharp speed change turns part of it back") a
+    crisp bright golden reflected branch splits off right at the ice surface and bounces cleanly back out to
+    upper-left, fading out smoothly by 7.65.
+  Sound: One soft `twinkle` 3.80-4.15 right as the reflected golden branch turns cleanly back off the surface.
+  Props in frame: Clear glossy solid ice block surface resting on the blue ceramic tray (upper half of frame).
+
+CLIP 06 — close-up 2: WHY crushed ice looks white (scattering off tiny surfaces) — 8.25s
+  Camera: 0.00-0.45 steep three-quarter 3D macro looking down into the bright white faceted mound of crushed
+    ice packed with tiny dark-shadowed air pockets between crystal chunks (upper half of frame; distinct steep
+    angle from clip 05's side-on boundary view). 0.45-8.25 slow, steady drift left (lower half softly blurred
+    clear for captions).
+  Action: The sparkling faceted crushed-ice mound sits steady while sunlight strikes dozens of tiny ice-to-air
+    crystal faces and scatters off in every direction.
+  Eyes: None (Sol not in frame; second of two close-ups before returning to Sol).
+  Narrator: 0.50-7.75 ("Crushed ice is full of tiny surfaces, so light scatters in every direction and looks
+    white." — 16 words, 1 internal comma, 7.25 s). Starts 1.00 s after clip 05's line; 0.50 s quiet tail before
+    cut.
+  Arrows/overlays: 0.30-7.65 bright golden-yellow light arrows (#FFD447) develop in step with the words:
+    0.30-3.60 (on "Crushed ice is full of tiny surfaces") four golden arrows stream down onto the faceted ice
+    chunks, pulsing crisply at multiple tiny ice-to-air crystal boundaries; 3.60-7.55 (on "so light scatters in
+    every direction and looks white") the arrows burst outward in a lively fan across every angle at full
+    brightness, bathing the mound in strong returned light before fading cleanly out by 7.65.
+  Sound: One soft `twinkle` 3.65-4.00 right as the golden arrows scatter outward in every direction.
+  Props in frame: Faceted white crushed-ice mound resting on the blue ceramic tray (upper half of frame).
+
+CLIP 07 — back to Sol: check-in and tie crushed ice directly to the dry shirt — 8.25s
+  Camera: 0.00-0.50 low upward-looking front-right three-quarter medium shot on Sol standing on the dry brick
+    sidewalk holding his gray shirt cleanly out on his right nub, with the café ice tray softly visible behind
+    his left shoulder. 0.50-8.25 gentle steady orbit left around toward the sunlit dry light-gray half of his
+    held shirt.
+  Action: 0.00-3.70 Sol lights up with an "aha!" bounce on planted feet (IDEA, floating light bulb cleanly in
+    front of him), glancing briefly back toward the café ice tray and then proudly at the dry light-gray half
+    of his held shirt. 3.70-8.25 he settles upright holding the shirt completely steady at his right side
+    (HAPPY) while bright golden light arrows scatter cleanly off the dry gray cloth toward the camera, fading
+    out cleanly by 7.80.
+  Eyes: IDEA 0.00-3.70 (3.70 s; light bulb mark) / HAPPY 3.70-8.25 (4.55 s; bounce at 3.70).
+  Narrator: 0.50-7.75 ("Your dry shirt works the same way, because air between its cotton fibers scatters
+    sunlight back." — 16 words, 1 internal comma, 7.25 s). Starts 1.00 s after clip 06's line; 0.50 s quiet tail
+    before cut.
+  Arrows/overlays: 3.90-7.75 three bright golden-yellow light arrows (#FFD447) glide onto the dry light-gray
+    half of Sol's steady held shirt (on "because air between its cotton fibers scatters sunlight back") and
+    scatter cleanly straight back out at full brightness, fading smoothly by 7.75.
+  Sound: `inspiration` 0.10-0.48 (on IDEA light bulb, ends before voice). HAPPY silent.
+  Props in frame: Dry brick sidewalk, held light-gray woven cotton T-shirt with fixed dark wet patch, café
+    wooden counter and ice tray in soft background, solidly bracketed striped awning, lamp post.
+
+CLIP 08 — close-up 3: dry vs. wet cotton weave — WHY water reduces scattering — 8.55s
+  Camera: 0.00-0.45 steep three-quarter 3D macro looking down on chunky woven light-gray cotton yarns (#B8BCC4,
+    upper half of frame): dry open-air yarns on the left meeting crystal-clear glossy water filling every fiber
+    gap on the right. 0.45-8.55 slow, steady slide right from the dry air-filled yarns across the smooth wet
+    boundary onto the water-filled yarns (lower half softly defocused clear for captions).
+  Action: Real 3D woven light-gray cotton yarns sit steady in frame while the camera glides from dry yarns with
+    open air gaps into the exact same yarns completely filled and coated with glossy clear water.
+  Eyes: None (Sol not in frame).
+  Narrator: 0.50-8.05 ("Light's speed in water nearly matches cotton, unlike air, so wet fibers turn back far
+    less." — 16 words, 2 internal commas, 7.55 s). Starts 1.00 s after clip 07's line; 0.50 s quiet tail before
+    cut.
+  Arrows/overlays: 0.30-7.95 smooth golden-yellow light arrows (#FFD447) develop in step with the words:
+    0.30-3.10 on the dry left yarns, two bright golden arrows bounce sharply back out off the air-to-cotton
+    surfaces; 3.10-7.85 as the view glides onto the water-filled yarns (on "Light's speed in water nearly
+    matches cotton... so wet fibers turn back far less"), three golden arrows enter the clear glossy water
+    with only one tiny faint glint turning back at the top fibers while almost all the light passes smoothly
+    right on past the upper yarns into the wet weave, fading cleanly by 7.95.
+  Sound: None (clean acoustic focus on the speed-matching explanation).
+  Props in frame: Woven light-gray cotton yarns (#B8BCC4) transitioning from dry air gaps to clear glossy
+    refractive water (upper half of frame).
+
+CLIP 09 — close-up 4: deep wet cross-section — WHY going deeper makes it darker — 7.85s
+  Camera: 0.00-0.45 low side-on 3D cross-section macro deep inside the exact same water-filled light-gray
+    cotton yarns (#B8BCC4, upper half of frame; distinct low cross-section angle from clip 08's steep
+    three-quarter view). 0.45-7.85 slow, steady drift left (lower half softly blurred clear for captions).
+  Action: Submerged dyed gray cotton yarns wrapped in clear glossy water sit steady while light rays plunge
+    deep inside the cloth, bouncing past yarn after yarn and dimming with every dyed surface they hit.
+  Eyes: None (Sol not in frame; second of two close-ups before returning to Sol).
+  Narrator: 0.50-7.35 ("Instead, light sinks deeper where gray dye absorbs and soaks up light on every pass." —
+    15 words, 1 internal comma, 6.85 s). Starts 1.00 s after clip 08's line; 0.50 s quiet tail before cut.
+  Arrows/overlays: 0.30-7.25 three light arrows develop in step with the words: 0.30-3.20 (on "Instead, light
+    sinks deeper") bright golden arrows (#FFD447) plunge far down through the water-filled gaps between deep
+    layers of gray yarns; 3.20-7.15 (on "where gray dye absorbs and soaks up light on every pass") each arrow
+    ricochets past multiple dyed gray fibers, visibly thinning and dimming at every contact from bright gold
+    (#FFD447) to muted amber (#C98A2E) to faint bronze (#7A5524)—two arrows vanish completely inside the weave
+    while only one faint thin bronze ray creeps weakly back up, fading out by 7.25.
+  Sound: None (clean acoustic focus on dye absorption).
+  Props in frame: Exact same woven light-gray cotton yarns (#B8BCC4) submerged deep inside crystal-clear glossy
+    water (upper half of frame).
+
+CLIP 10 — back to Sol: dry vs. wet comparison on his real shirt + AWE — 8.15s
+  Camera: 0.00-5.90 straight-on eye-level medium-close facing Sol on the brick sidewalk holding his shirt flat
+    at his right side so both the bright dry cloth and the dark wet patch fill the upper-right area of the
+    upper half of the frame (slow subtle drift left). 5.90-6.45 ONLY AFTER every arrow has faded completely,
+    gentle playful push-in and slight low tilt up as Sol springs tall in wonder, then 6.45-8.15 slow steady
+    ease-in.
+  Action: 0.00-5.90 Sol holds completely still on planted feet (CONTENT) holding his light-gray shirt steady at
+    his right side so the overlaid 2D arrows stay locked cleanly to the dry and wet parts of the cloth.
+    5.95-6.55 ONLY AFTER all arrows fade out cleanly at 5.85, Sol dips into a delighted squash and springs tall
+    on planted feet into wide-eyed wonder (AWE), beaming at his shirt and glancing toward us.
+  Eyes: CONTENT 0.00-5.95 (5.95 s) / AWE 5.95-8.15 (2.20 s; bounce at 5.95, sparkle eyes and yellow inflated
+    four-point stars).
+  Narrator: 0.50-7.65 ("See that? Dry cloth scatters bright light back, while the wet patch returns barely
+    any." — 15 words, 1 internal stop, 1 internal comma, 7.15 s). Starts 1.00 s after clip 09's line; 0.50 s
+    quiet tail before cut.
+  Arrows/overlays: 0.35-5.85 right over the dry and wet areas of Sol's held shirt while he holds still:
+    0.35-3.45 (on "See that? Dry cloth scatters bright light back") four bright golden arrows (#FFD447) scatter
+    boldly outward off the dry light-gray half of the shirt; 3.45-5.80 (on "while the wet patch returns barely
+    any") golden rays enter the dark-gray wet patch and only ONE thin faint bronze arrow (#7A5524) trickles
+    weakly back out; every arrow fades cleanly out by 5.85 before Sol moves.
+  Sound: CONTENT silent; `amazed` 5.95-6.55 (on AWE spring-up, ends 1.60 s before cut).
+  Props in frame: Dry brick sidewalk, held light-gray woven cotton T-shirt with fixed dark-gray wet patch,
+    solidly bracketed striped awning, butter-yellow café facade, bolted red fire hydrant in soft background.
+
+CLIP 11 — definite conclusion and satisfied nod — 10.50s
+  Camera: 0.00-0.55 opens from a high three-quarter angle slightly past the round terracotta marigold planter
+    looking down at Sol on the dry brick sidewalk. 0.55-1.60 orbits smoothly around the OUTSIDE of the planter
+    (going cleanly around it, never through it) down to an eye-level front medium shot facing Sol. 1.60-10.50
+    eases slowly and continuously in toward a warm medium close-up so the long shot never sits still, keeping
+    Sol and his held wet-patched shirt clearly framed.
+  Action: 0.00-0.40 Sol stands tall and calm (NORMAL, feet planted, bare plastic body, no leftover marks,
+    wet-patched shirt held relaxed on his right nub) and tilts his compact body gently upward to look up at the
+    Narrator above the camera before the line begins. 0.45-9.90 listens attentively through the entire definite
+    conclusion with gentle listening idle: on "never changed color" (1.00-1.95) he gives one quick glance
+    sideways at his held shirt (1.00-1.50) and looks cleanly back up (1.50-1.95), with clean cartoony blinks at
+    4.60 and 8.10. 9.90-10.50 once the sentence finishes completely, he gives one big bouncy satisfied nod on
+    planted feet and settles tall.
+  Eyes: NORMAL 0.00-10.50 (10.50 s; brief glance at shirt 1.00-1.95, clean blinks at 4.60 and 8.10).
+  Narrator: 0.45-9.90 ("The cloth never changed color, it only looks darker because more light is absorbed and
+    less comes back to your eyes." — 21 words, 1 internal comma, 9.45 s). Starts 0.95 s after clip 10's line
+    once Sol is looking up; 0.60 s satisfied-nod tail before cut.
+  Arrows/overlays: None.
+  Sound: Silent (clean spoken focus on the definite conclusion).
+  Props in frame: Dry brick sidewalk, held light-gray cotton T-shirt with fixed dark wet patch, pale stone kerb,
+    wet asphalt road with fixed kerb puddle back-right, round terracotta marigold planter, solidly bracketed
+    blank striped awning, café windows, bolted dark-green lamp post.
+
+CLIP 12 — closure part 1: holding the shirt up in the sun proves drying brings scattering back — 8.15s
+  Camera: 0.00-0.45 low upward-looking hero angle from Sol's left side aiming up past his raised right arm nub
+    and held shirt toward bright golden morning sunlight streaming past the edge of the shop awning. 0.45-8.15
+    gentle slow tilt-and-push up onto the sunlit shirt and beaming Sol as the wet patch dries away.
+  Action: 0.00-5.90 Sol turns slightly toward the sun and lifts his short right arm nub slightly upward so the
+    plain light-gray shirt hangs squarely in a warm bright shaft of sunlight (HAPPY, feet planted). From 1.10
+    to 5.80, bathed in golden sunlight, the dark-gray wet patch (#555860) smoothly shrinks inward from its
+    edges and fades completely away until the entire shirt is spotless, bright light gray (#B8BCC4) again—
+    proving the water has left and air is back in the fiber gaps. 5.90-8.15 as the last trace of dark gray
+    vanishes, Sol bounces gleefully on planted feet (JOY, floating outline flowers), beaming proudly at his
+    spotless dry shirt.
+  Eyes: HAPPY 0.00-5.90 (5.90 s) / JOY 5.90-8.15 (2.25 s; bounce at 5.90, floating outline flowers).
+  Narrator: 0.45-7.60 ("When the sun dries it out, air fills the gaps again, so strong scattering returns." —
+    15 words, 2 internal commas, 7.15 s). Starts 1.05 s after clip 11's line; 0.55 s quiet tail before cut.
+  Arrows/overlays: Subtle warm golden volumetric sunbeam shining cleanly across the raised shirt (3D Blender
+    lighting, no arrows needed).
+  Sound: HAPPY silent; `joy` 5.95-6.55 (on JOY bounce as the shirt finishes drying, ends 1.60 s before cut).
+  Props in frame: Dry brick sidewalk, held light-gray cotton T-shirt (dark wet patch smoothly drying away to
+    spotless #B8BCC4 from 1.10-5.80), solidly bracketed blank striped awning edge, warm sunlit sky and café
+    wall.
+
+CLIP 13 — closure part 2: straight setup, proud bow dunk, ONE outburst, silent mortified finish — 9.85s
+  Camera: 0.00-5.10 wide-to-medium kerbside front three-quarter shot framing proud Sol standing on the dry
+    terracotta-brick sidewalk right beside the fixed kerb rainwater puddle, holding his spotless bright
+    light-gray shirt neatly at his right side; gentle slow pull-back during the setup line. 5.85-6.15 quick
+    comedic snap push-in with subtle jolt right on the dunk-splash, then 6.15-9.85 slow steady ease-in onto
+    Sol's silent mortified reaction.
+  Action: 0.00-5.10 Sol puffs up proudly on planted feet (SMUG), holding his spotless dry light-gray T-shirt at
+    his right side right beside the kerb puddle while Arthur delivers warm straight-faced advice. 5.10-5.90
+    right after the advice line ends, Sol sweeps forward into a grand, overly proud little gentlemanly bow
+    toward the camera (feet planted on the dry bricks)—and dips the entire bottom half of his hanging T-shirt
+    straight into the fixed kerb puddle at 5.85 with one crisp comic *splish!* (5.85-6.00 a brand-new crisp
+    dark-gray wet band #555860 instantly soaks across the whole lower half of the hanging shirt). 5.90-7.95
+    Sol pops sharply upright startled (SHOCKED) as Arthur lets out his ONE big outburst, lifting the shirt
+    beside him so the huge fresh dark-gray band across its bottom half faces us unmistakably. 7.95-9.85 in
+    COMPLETE SILENCE, Sol stares down at the freshly soaked shirt, then snaps his eyes straight to us,
+    mortified (BASHFUL, bright blush, indigo shade off), and slowly rotates his body half-sideways on planted
+    feet to awkwardly hide the half-dark shirt behind his back. Video ends cleanly at 9.85 s, no black.
+  Eyes: SMUG 0.00-5.90 (5.90 s) / SHOCKED 5.90-7.95 (2.05 s; bounce/jolt at 5.90, indigo shade, side lines, O O
+    eyes) / BASHFUL 7.95-9.85 (1.90 s; bounce at 7.95, indigo shade off, bright blush).
+  Narrator: 0.45-5.10 ("Good as new, just keep it away from the puddle." — 10 words, 1 internal comma, 4.65 s,
+    warm and straight-faced) and 6.05-7.65 ("OH MY GOODNESS!" — 3 ALL-CAPS words, 1.60 s, his ONE big PG
+    outburst, timed right as Sol pops upright holding the soaked shirt), with 0.95 s between them for the proud
+    bow dunk. 2.20 s of pure silent visual comedy from 7.65 to 9.85; video cuts cleanly at 9.85, no black.
+  Arrows/overlays: None.
+  Sound: Small water `splash` 5.80-6.20 (on the shirt dunk); `shyness` 8.00-8.45 (on BASHFUL mortified hide,
+    ends 1.40 s before final frame). SMUG and SHOCKED silent.
+  Props in frame: Dry terracotta-brick sidewalk under Sol, pale stone kerb, wet asphalt street with fixed kerb
+    rainwater puddle, held plain light-gray cotton T-shirt (spotless #B8BCC4 until 5.85, then crisp dark-gray
+    wet band #555860 across its bottom half from 5.85 onward), solidly bracketed blank striped awning, café
+    facade, terracotta marigold planter, bolted lamp post.
+
+Accuracy: Light reflects partially wherever it crosses a boundary between two materials with different
+  refractive indices (different speeds of light, $v = c/n$). Air ($n \approx 1.00$) and solid ice ($n \approx
+  1.31$) or cotton cellulose ($n \approx 1.53$–$1.56$) have a large refractive-index mismatch, so many tiny
+  ice-to-air or fiber-to-air surfaces cause strong multiple scattering in every direction, making crushed ice
+  look white and dry dyed cotton look pale. Filling the air gaps in cotton with water ($n \approx 1.33$) cuts
+  the refractive-index jump sharply, reducing early back-scattering so light travels deeper into the cloth,
+  passes through more dyed fibers, and suffers greater Beer–Lambert absorption before re-emerging. When the
+  water evaporates, air returns to the gaps and strong scattering returns.
+  What is simplified: In real wet fabrics, total internal reflection at the smooth top water-to-air film
+  (Lekner & Dorf, *Applied Optics* 1988) traps additional upward-going rays at shallow angles and bounces them
+  back through the dyed fibers for even stronger absorption; this secondary mechanism is left out of the
+  narration so viewers can absorb the core speed-change, scattering, and absorption chain without overload.
+  Light rays are shown as geometric arrows rather than waves, and macro cotton yarns are modelled chunky for
+  clarity on phone screens.
+  What is uncertain: Exact darkening depends on weave density, fiber roughness, dye concentration, and how
+  fully water saturates the air spaces (a lightly misted shirt with trapped air pockets darkens less than a
+  soaked patch).
+
+TITLE: Why Does a Wet Patch Look Darker on a Gray Shirt?
+
+DESCRIPTION:
+Why does a wet patch look darker on a gray shirt? Sol and the Narrator find out: light changes speed whenever it enters a new material, and a sharp speed change bounces part of that light back. Dry cotton is full of tiny air gaps that scatter sunlight right back to your eyes, just like crushed ice looks white while a solid ice block looks clear. Water fills those gaps and matches cotton's light speed much better than air does, so less light bounces back at the surface and more sinks deeper where the gray dye absorbs it. The cloth never actually changed color, and once the sun dries the water away, air fills the gaps again and the bright gray returns. Sol celebrates his spotless dry shirt a little too proudly right next to the kerb puddle.
+
+HASHTAGS:
+#physics #light #optics #everydayscience #howthingswork

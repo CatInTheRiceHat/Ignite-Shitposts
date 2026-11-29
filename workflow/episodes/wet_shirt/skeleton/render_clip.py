@@ -14,6 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 RIG_DIR = HERE
 ns = {"RIG_DIR": RIG_DIR, "__name__": "skel"}
 exec(compile(open(os.path.join(HERE, "rig.py")).read(), "rig.py", "exec"), ns)
+exec(compile(open(os.path.join(HERE, "base.py")).read(), "base.py", "exec"), ns)      # the set, Sol's clothes, the weave
 CLIPS = os.environ.get("CLIPS", "clips.py")          # CLIPS=clips_v2.py renders version 2
 exec(compile(open(os.path.join(HERE, CLIPS)).read(), CLIPS, "exec"), ns)
 info = ns["clip" + WHICH]()

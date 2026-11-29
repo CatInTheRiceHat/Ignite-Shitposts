@@ -6,6 +6,11 @@ Read these before writing or generating an episode:
 sorted by topic, plus the step-by-step way an episode is made. Where it disagrees with the older guides
 below (on-twos motion, paired stills, Sol's voice, fixed cameras), the current-rules page wins.
 
+**The look and the review (2026-11-28):** [production guidelines for 2.5D slice-of-life shorts](style-2.5d-slice-of-life.md)
+(pure Blender in EEVEE, no AI video-to-video, toon shading and hand-painted textures, warm outlines, Sol on twos with
+a smooth camera) and the [4×3 continuity audit](continuity-audit-12fps.md) every clip and cut goes through. Both are
+Elaine's text. They replace the painted-finish, paired-stills and video-model lines further down this page.
+
 **Sol himself:** use the approved [3D Sol model](sol-3d-model.md) (2026-11-25) as the character reference.
 It has the full Sol and a body-only logo version, with turnaround pictures in `sol-3d/`.
 

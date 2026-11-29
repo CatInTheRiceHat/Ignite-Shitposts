@@ -61,3 +61,9 @@ workflow/episodes/**/overlays/*/seq*/
 # Shower-curtain episode: first-try arrow renders (175 MB of PNG frames, superseded by overlays/arrows2-*.json) and render logs
 workflow/episodes/shower_curtain/overlays/arrows-*/
 workflow/episodes/**/skeleton/logs/
+
+# Wet-shirt episode: painted frames kept as style references are exports too (2026-11-28)
+workflow/episodes/wet_shirt/refs/
+
+# Downloaded CC0 materials and sky (workflow/assets/pbr/fetch_pbr.py gets them again)
+workflow/assets/pbr/*/
