@@ -1,5 +1,5 @@
 {
- "out": "wet-shirt-short-v8-voice.mp4",
+ "out": "wet-shirt-short-v10-voice.mp4",
  "fps": 24,
  "clips_dir": "clips3d",
  "music": {
@@ -11,23 +11,23 @@
  "sfx_dir": "audio/sfx",
  "clips": [
   [
-   "s1-3d-v8.mp4",
+   "s1-3d-v10.mp4",
    3.5
   ],
   [
-   "s2-3d-v8.mp4",
+   "s2-3d-v10.mp4",
    2.5
   ],
   [
-   "s3-3d-v8.mp4",
+   "s3-3d-v10.mp4",
    2.5
   ],
   [
-   "s4-3d-v8.mp4",
+   "s4-3d-v10.mp4",
    3.5
   ],
   [
-   "s5-3d-v8.mp4",
+   "s5-3d-v10.mp4",
    3.0
   ]
  ],

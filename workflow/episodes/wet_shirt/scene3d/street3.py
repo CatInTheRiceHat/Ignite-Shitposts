@@ -1439,9 +1439,9 @@ def pose_folk(fk, t, loc=None, yaw=None, bob=0.0, lean=0.0, blink_at_=(), f=None
 
 
 # ================================================================ light, drawn: golden rays for the explanation shots
-RAY_COLS = ((1.0, 0.80, 0.20), (0.96, 0.60, 0.16), (0.64, 0.42, 0.20), (1.0, 0.94, 0.66))     # gold, amber, bronze, pale
-RAY_GLOW = (2.6, 1.7, 0.9, 2.0)
-RAY_K = 10
+RAY_COLS = ((1.0, 0.80, 0.20), (0.96, 0.60, 0.16), (0.64, 0.42, 0.20), (1.0, 0.94, 0.66), (1.0, 0.47, 0.13))     # gold, amber, bronze, pale, orange
+RAY_GLOW = (2.6, 1.7, 1.1, 2.0, 2.0)
+RAY_K = 13
 
 
 def _ray_material(i):
@@ -1462,7 +1462,7 @@ def _ray_material(i):
 def ray(pts, t0, speed=1.0, w=0.012, tone=0, stay=True, t_out=None, head=True, trail=0.25):
     """One ray of light for build_rays(): it runs along the path `pts` from time t0. speed: metres a second, or one
     value per leg (light is slower inside ice and water). stay: the line stays drawn behind the head (an arrow that
-    grows); otherwise only a pulse `trail` seconds long travels. t_out: when it fades away."""
+    grows); otherwise only a pulse `trail` seconds long travels (a bright bead ON the ray). t_out: when it fades away."""
     pts = [Vector(p) for p in pts]
     legs = [(b - a).length for a, b in zip(pts, pts[1:])]
     sp = list(speed) if isinstance(speed, (list, tuple)) else [speed] * len(legs)
@@ -1483,9 +1483,12 @@ def chain(pts, t0, speed, widths, tones, t_out=None):
     return out, t
 
 
-def build_rays(specs, name="FX_rays3"):
+def build_rays(specs, name="FX_rays3", front=1.0):
     """All the rays of a shot as ONE mesh of flat glowing ribbons with arrowheads, always turned to the lens.
-    rays() shapes it for each frame."""
+    rays() shapes it for each frame. front < 1 draws them that fraction of the way from the lens to where they really
+    are, shrunk to match: the picture is the same, but nothing in the scene can hide them or cut into them (use it in
+    the close-ups without depth of field; audit of film v2: arrowheads flickered where they dipped into the ice chips,
+    and rays vanished behind the wet yarn)."""
     K = RAY_K
     verts, faces, mis = [], [], []
     for r in specs:
@@ -1504,7 +1507,7 @@ def build_rays(specs, name="FX_rays3"):
         p.material_index = mi
     o.visible_shadow = False
     o.shape_key_add(name="Basis")
-    return {"o": o, "rays": specs}
+    return {"o": o, "rays": specs, "front": front}
 
 
 def _ray_dist(r, u):
@@ -1528,13 +1531,38 @@ def _ray_at(r, d):
     return r["pts"][-1], (r["pts"][-1] - r["pts"][-2]).normalized()
 
 
+def _ray_samples(r, dt, dh):
+    """The points a ribbon is drawn through, from its tail (dt along the path) to its head (dh): the two ends and every
+    corner of the path between them, each corner TWICE (once square to the leg that arrives, once to the leg that
+    leaves). The ribbon keeps its corners exactly where the path has them, whatever the head is doing. (Film v2 took
+    evenly spaced points, which slid along as the head moved: the bends inside the ice wobbled until the head stopped.)"""
+    out = []
+    acc = 0.0
+    n = len(r["legs"])
+    for i, (a, b, l) in enumerate(zip(r["pts"], r["pts"][1:], r["legs"])):
+        lo, hi = acc, acc + l
+        acc = hi
+        if hi <= dt + 1e-9 or lo >= dh - 1e-9 or l < 1e-9:
+            continue
+        T = (b - a) / l
+        s0, s1 = max(dt, lo), min(dh, hi)
+        out.append((a + T * (s0 - lo), T, s0))
+        out.append((a + T * (s1 - lo), T, s1))
+    return out
+
+
 def rays(R, t, f, cam):
     K = RAY_K
     cam = Vector(cam)
+    front = R.get("front", 1.0)
     n = len(R["rays"])
     per = (K + 1) * 2 + 3
     co = np.full((n * per, 3), (0.0, 0.0, -50.0))
     seen = False
+
+    def put(i, P):
+        co[i] = cam + (P - cam) * front if front != 1.0 else P
+
     for i, r in enumerate(R["rays"]):
         u = t - r["t0"]
         if u <= 0 or (r["t_out"] is not None and t >= r["t_out"]):
@@ -1543,21 +1571,29 @@ def rays(R, t, f, cam):
         dt = 0.0 if r["stay"] else min(_ray_dist(r, u - r["trail"]), r["L"])
         if dh - dt < 1e-5:
             continue
+        sm = _ray_samples(r, dt, dh)
+        if not sm:
+            continue
         seen = True
         w = r["w"] * (min((r["t_out"] - t) / 0.25, 1.0) if r["t_out"] is not None else 1.0) * min(u / 0.10, 1.0)
-        for k in range(K + 1):
-            P, T = _ray_at(r, lerp(dt, dh, k / K))
+        sm = (sm + [sm[-1]] * (K + 1))[:K + 1]
+        for k, (P, T, d) in enumerate(sm):
             B = (P - cam).cross(T)
             B = B.normalized() if B.length > 1e-9 else Vector((0, 0, 1))
-            wk = w * (0.45 + 0.55 * k / K) / 2
-            co[i * per + 2 * k] = P + B * wk
-            co[i * per + 2 * k + 1] = P - B * wk
+            fr = (d - dt) / max(dh - dt, 1e-9)
+            if r["stay"]:
+                wk = w * (0.55 + 0.45 * fr) / 2                    # a little thinner at its tail
+            else:
+                wk = w * (0.30 + 0.70 * math.sin(math.pi * fr)) / 2  # a bead: fat in the middle, so it points neither way
+                P = P + (cam - P).normalized() * (0.6 * r["w"])    # just in front of the ray it runs along (no two faces in one plane)
+            put(i * per + 2 * k, P + B * wk)
+            put(i * per + 2 * k + 1, P - B * wk)
         if r["head"]:
             P, T = _ray_at(r, dh)
             B = (P - cam).cross(T)
             B = B.normalized() if B.length > 1e-9 else Vector((0, 0, 1))
             h = i * per + (K + 1) * 2
-            co[h], co[h + 1], co[h + 2] = P + B * (1.5 * w), P - B * (1.5 * w), P + T * (3.2 * w)
+            put(h, P + B * (1.5 * w)); put(h + 1, P - B * (1.5 * w)); put(h + 2, P + T * (3.2 * w))
     if seen:
         _write_shape(R["o"], f, co)
 
@@ -1576,9 +1612,11 @@ def clear_ice(o):
         pw = nt.nodes.new("ShaderNodeMath")
         pw.operation = 'POWER'
         pw.inputs[1].default_value = 1.7
+        gn = nt.nodes.new("ShaderNodeNewGeometry")                # the faces' TRUE normals: the cube is shaded smooth, and its blended
+        nt.links.new(gn.outputs["True Normal"], lw.inputs["Normal"])   # normals laid a milky veil over the whole front face (his eye went grey behind it)
         nt.links.new(lw.outputs["Facing"], pw.inputs[0])
         mr = nt.nodes.new("ShaderNodeMapRange")
-        mr.inputs["To Min"].default_value, mr.inputs["To Max"].default_value = 0.10, 0.92
+        mr.inputs["To Min"].default_value, mr.inputs["To Max"].default_value = 0.035, 0.92      # 0.10 greyed his navy eye behind the block (audit of film v2)
         nt.links.new(pw.outputs[0], mr.inputs["Value"])
         em = nt.nodes.new("ShaderNodeEmission")
         em.inputs["Color"].default_value = _lin((0.80, 0.93, 1.0))
@@ -1593,6 +1631,9 @@ def clear_ice(o):
     o.data.materials.clear()
     o.data.materials.append(m)
     o.visible_shadow = False
+    if not any(md.type == 'BEVEL' for md in o.modifiers):         # narrow bevelled edges: they are what catches the light now
+        bv = o.modifiers.new("bevel", 'BEVEL')
+        bv.width, bv.segments = 0.055 * max(o.dimensions) / 1.2, 2
     return o
 
 

@@ -22,7 +22,7 @@ globals()["TABLE"] = (-0.80, -0.70)             # where _short() stands the litt
 LISTEN = (0.12, 0.50)                           # where he looks when the Narrator speaks: up, to the voice above the lens
 
 
-def crowd2(folk, tf, f, walk=False):
+def crowd2(folk, tf, f, walk=False, away=()):
     """The street's life through the film (time tf from the film's start): the walkers come round again and again,
     the pairs at the cafe tables talk. The walkers are kept OUT of the film's own shots by default (audit, 2026-11-29: they
     kept arriving right behind the shirt, the ice or Sol's head, side-on and faceless); walk=True lets them through."""
@@ -33,7 +33,7 @@ def crowd2(folk, tf, f, walk=False):
     for nm, base, ph in (("s1", 40, 0.0), ("s2", -40, 1.7), ("s3", 40, 0.9), ("s4", -40, 2.6)):
         talk = math.sin(TAU * 0.6 * tf + ph)
         pose_folk(folk[nm], tf, yaw=base + 6 * talk, lean=4.0 * talk if base > 0 else -4.0 * talk, bob=0.25,
-                  blink_at_=(4.1 * math.floor(tf / 4.1) + 1.5 + 0.3 * ph,), f=f)
+                  blink_at_=(4.1 * math.floor(tf / 4.1) + 1.5 + 0.3 * ph,), f=f, **({"loc": (30.0, 6.0, 0)} if nm in away else {}))
 
 
 def _film(name, key, sol_x=SX, pools=None):
@@ -61,16 +61,17 @@ def clipf03():
     "Are you finished?" (3.7): he looks up, blushes (BASHFUL), one small nod. "Relax, Sol, it's not a stain, it's clear
     water." (6.3): he listens, then puzzles (CONFUSED), the shirt swinging a little forward."""
     n, sol, sh, folk = _film("film_03", "f03")
-    cam = build_cam(28, fstop=2.0)
+    cam = build_cam(26, fstop=2.0)
     brushwork()
-    P0, T0 = (0.90, -3.50, 0.50), (0.42, -1.40, 0.44)
-    fg_branch("f03", P0, T0, 28, corner=-1, d=0.9, seed=21, reach=0.44, top=0.70)
+    # from his other side and higher than s5 (which ends low, to his right): film v2 cut between two near-identical framings
+    P0, T0 = (-0.30, -3.80, 0.86), (0.60, -1.35, 0.42)
+    fg_branch("f03", P0, T0, 26, corner=1, d=0.9, seed=21, reach=0.44, top=0.70)
     build_beams(P0)
     TL = [(0.0, "squeeze"), (2.55, "confused"), (4.80, "bashful"), (6.45, "normal"), (10.45, "confused")]
 
     def state(t, f):
-        cam(lerp3(P0, (0.80, -3.30, 0.50), smooth(t, 0.0, 11.4)), T0)
-        crowd2(folk, START["f03"] + t, f)
+        cam(lerp3(P0, (-0.22, -3.60, 0.82), smooth(t, 0.0, 11.4)), T0)
+        crowd2(folk, START["f03"] + t, f, away=("s3", "s4"))        # from here the pair at the right-hand table sat against his head
         k = smooth(t, 0.15, 0.40) * (1 - smooth(t, 2.10, 2.40))
         w = math.sin(TAU * 5.5 * t)
         peer = smooth(t, 2.45, 2.85) * (1 - smooth(t, 3.75, 4.05))
@@ -79,7 +80,7 @@ def clipf03():
         puz = smooth(t, 10.40, 10.70)
         act(sol, t, f, TL, wet=0.10, blinks=(7.7, 9.3),
             look=(0.75 * peer + LISTEN[0] * up, -0.35 * peer + LISTEN[1] * up),
-            yaw=10 + 12 * peer, lean=5 * k * w + 3 * peer, pitch=5 * up - 14 * nod + 2 * puz,
+            yaw=-6 + 12 * peer, lean=5 * k * w + 3 * peer, pitch=5 * up - 14 * nod + 2 * puz,
             squash=0.02 * k * math.sin(TAU * 11 * t) + 0.04 * nod + antic(t, 2.55, 0.04, 0.04) + idle(t) * (1 - k),
             flicker=1.0 + 0.8 * k, arm_l=(-40 + 10 * k, 0),
             arm_r=hold(t, 10 * k + 16 * k * w + 6 * puz, 8 * k * math.sin(TAU * 5.5 * t + 1.0) + 10 * puz))
@@ -94,15 +95,15 @@ def clipf04():
     table at screen left, turns to it (THINKING), points at the clear block, looks across to the white heap and back,
     then up at the Narrator, puzzled (CONFUSED)."""
     n, sol, sh, folk = _film("film_04", "f04", sol_x=-0.08, pools=((-0.08, -0.95, 0.45, 1.0),))
-    cam = build_cam(30, fstop=2.8)
+    cam = build_cam(24, fstop=2.8)
     brushwork()
-    P0, T0 = (-0.42, -3.00, 0.64), (-0.42, -0.85, 0.42)
+    P0, T0 = (-0.20, -3.05, 0.64), (-0.20, -0.85, 0.42)            # wide enough for the table, all of Sol, his marks and the shirt
     build_beams(P0)
     TL = [(0.0, "normal"), (1.3, "thinking"), (6.5, "confused")]
 
     def state(t, f):
-        cam(lerp3(P0, (-0.44, -2.78, 0.62), smooth(t, 0.0, 8.9)), T0)
-        crowd2(folk, START["f04"] + t, f)
+        cam(lerp3(P0, (-0.21, -2.92, 0.62), smooth(t, 0.0, 8.9)), T0)
+        crowd2(folk, START["f04"] + t, f, away=("s1", "s2"))        # the pair at the far table sat right behind the ice
         turn = smooth(t, 0.5, 1.0) * (1 - smooth(t, 7.2, 7.6))
         heap = smooth(t, 4.1, 4.5) * (1 - smooth(t, 5.6, 6.0))     # from the block to the heap, and back
         point = bump(t, 2.0, 3.6)
@@ -129,13 +130,15 @@ def clipf05():
     cam = build_cam(40, fstop=None)
     brushwork(near=0.9, far=1.6, size=5.0, hero_soft=1.4)
     specs = []
+    BOUNCE = 7.2
     for i, z in enumerate((0.55, 1.00, 1.45)):
         path = [(-6.4, -0.2, z), (-1.0, -0.2, z), (1.0, -0.2, z), (6.4, -0.2, z)]
         specs.append(ray(path, 0.8 + 0.22 * i, (3.6, 1.0, 3.6), 0.11, 0, True, 9.3))
-        for j in range(5):                                        # pulses: quick in air, slow in the ice
-            specs.append(ray(path, 2.6 + 1.25 * j + 0.2 * i, (3.6, 1.0, 3.6), 0.17, 3, False, 9.3, head=False, trail=0.22))
-        specs.append(ray([(-1.0, -0.2, z), (-2.9, -0.2, z + 1.25)], 5.2 + 0.3 * i, 1.5, 0.085, 1, True, 9.3))
-    R = build_rays(specs)
+        for j in range(5):                                        # beads of light: quick in air, slow in the ice
+            specs.append(ray(path, 2.6 + 1.25 * j + 0.2 * i, (3.6, 1.0, 3.6), 0.10, 3, False, 9.3, head=False, trail=0.22))
+        back = [(-1.0, -0.2, z), (-2.35, -0.2, z + 0.90)]          # "a little of it bounces back" (said 7.3-8.8): short, so its head stays in frame
+        specs.append(ray(back, BOUNCE + 0.25 * i, 1.3, 0.075, 4, True, 9.3))
+    R = build_rays(specs)                                        # in the world: the rays are seen THROUGH the clear block
     S["live"] = lambda t, f: rays(R, t, f, cam_at())
 
     def state(t, f):
@@ -151,13 +154,24 @@ def clipf06():
     us: his navy eyes are seen through the ice. Three golden rays sail straight through the block (from 2.2)."""
     bx, by, bz = ICE_BLOCK
     n, sol, sh, folk = _film("film_06", "f06", sol_x=TABLE[0], pools=((TABLE[0], TABLE[1] + 0.62, 0.60, 0.9),))
+    for o in S["sc"].objects:                                     # the block squarely to the lens, and its middle quite clear: seen through
+        if o.name.split(".")[0] == "PRP_ice_block":               # a slanting side face his navy eye went grey (audit of film v2)
+            o.rotation_euler = (0, 0, 0)
+            nt = o.data.materials[0].node_tree
+            for nd in nt.nodes:
+                if nd.type == 'MAP_RANGE':
+                    nd.inputs["To Min"].default_value = 0.0
+                if nd.type == 'MATH' and nd.operation == 'POWER':
+                    nd.inputs[1].default_value = 3.0
     cam = build_cam(35, fstop=8.0)
     brushwork()
     TL = [(0.0, "normal")]
     specs = []
-    for i, z in enumerate((bz - 0.060, bz - 0.038, bz - 0.016)):  # under his eyes: a ray through them struck them out
-        a, d = (bx - 0.55, by - 0.26, z), (bx + 0.60, by + 0.29, z)
-        specs.append(ray([a, (bx - 0.085, by - 0.04, z), (bx + 0.085, by + 0.04, z), d], 2.2 + 0.28 * i, (0.80, 0.30, 0.80), 0.006, 0, True, 5.9))
+    for i, z in enumerate((bz - 0.058, bz - 0.036, bz - 0.014)):  # under his eyes: a ray through them struck them out
+        # in from the left, through the block, and on out toward us in FRONT of the heap, sinking: film v2 sent them
+        # level, straight into the heap and across the cream of his face
+        a, d = (bx - 0.55, by - 0.10, z + 0.030), (bx + 0.50, by - 0.30, z - 0.050)
+        specs.append(ray([a, (bx - 0.085, by - 0.04, z), (bx + 0.085, by - 0.05, z - 0.006), d], 1.9 + 0.28 * i, (0.80, 0.30, 0.80), 0.007, 0, True, 5.9))
     R = build_rays(specs)
     S["live"] = lambda t, f: rays(R, t, f, cam_at())
 
@@ -185,15 +199,15 @@ def clipf07():
     brushwork(near=0.9, far=1.6, size=5.0, hero_soft=1.4)
     front = sorted([c for c, s_ in chips if c[1] < 0.3 and c[2] > 0.35], key=lambda c: c[0])
     pick = lambda u: front[min(int(u * len(front)), len(front) - 1)]
-    plans = [((-4.6, -0.7, 4.9), (0.12, 0.45, 0.22), (-2.2, -1.2, 5.4), 1.0, 0),
-             ((-5.0, -0.7, 3.6), (0.30, 0.62, 0.50), (1.0, -3.6, 3.4), 3.3, 1),
-             ((-4.2, -0.7, 5.6), (0.55, 0.38, 0.85), (5.0, -1.0, 3.0), 5.2, 3)]
+    plans = [((-4.6, -0.7, 4.9), (0.12, 0.45, 0.22), (-2.2, -1.2, 5.4), 0.25, 0),
+             ((-5.0, -0.7, 3.6), (0.30, 0.62, 0.50), (1.0, -3.6, 3.4), 2.6, 1),
+             ((-4.2, -0.7, 5.6), (0.55, 0.38, 0.85), (5.0, -1.0, 3.0), 4.9, 4)]
     specs = []
     for a_, hops, out, t0, tone in plans:
         path = [a_] + [(pick(u)[0], pick(u)[1] - 0.30, pick(u)[2] + 0.05) for u in hops] + [out]
         specs.append(ray(path, t0, 4.2, 0.13, tone, True, 8.0))
-        specs.append(ray(path, t0 + 2.0, 4.2, 0.19, 3, False, 8.0, head=False, trail=0.2))
-    R = build_rays(specs)
+        specs.append(ray(path, t0 + 2.2, 4.2, 0.11, 3, False, 8.0, head=False, trail=0.2))
+    R = build_rays(specs, front=0.6)
     S["live"] = lambda t, f: rays(R, t, f, cam_at())
 
     def state(t, f):
@@ -211,21 +225,27 @@ def clipf08():
     n, sol, sh, folk = _film("film_08", "f08", sol_x=-0.06, pools=((-0.06, -0.80, 0.45, 1.0),))
     cam = build_cam(24, fstop=2.8)
     brushwork()
-    P0, T0 = (-0.12, -3.25, 0.64), (-0.12, -0.80, 0.44)
-    TL = [(0.0, "happy"), (2.9, "amazed"), (5.4, "normal")]
+    P0, T0 = (-0.27, -3.25, 0.64), (-0.27, -0.80, 0.44)            # the table a little in from the frame's edge
+    # open eyes on the heap from the first frame, then sparkle eyes: no marks (film v2's AMAZED threw two yellow
+    # chevrons, one on his flame tip, that read as arrows among the rays)
+    TL = [(0.0, "normal"), (2.9, "sparkle"), (5.4, "normal")]
     rnd = random.Random(7)
     specs = []
     for i in range(7):
         a_ = lerp(-1.15, 0.55, i / 6.0) + rnd.uniform(-0.08, 0.08)                 # fanning up and to screen left, clear of Sol
         d = Vector((math.sin(a_) * 0.55, -0.62, 0.34 + 0.30 * math.cos(a_ * 1.3) + rnd.uniform(-0.05, 0.05))).normalized()
         o = Vector((hx + 0.05 * math.sin(a_), hy - 0.05, hz + 0.05))
-        specs.append(ray([o, o + d * rnd.uniform(0.46, 0.62)], 2.8 + 0.16 * ((i * 3) % 7), 0.80, 0.014, 0 if i % 3 else 3, True, 6.9))
+        pth = [o, o + d * rnd.uniform(0.62, 0.84)]
+        t0 = 0.9 + 0.16 * ((i * 3) % 7)                           # from "That's called scattering" on (film v2: nothing for 2.9 s)
+        specs.append(ray(pth, t0, 0.80, 0.021, 0 if i % 3 else 3, True, 6.9))
+        for j in range(2):                                        # and it keeps coming
+            specs.append(ray(pth, t0 + 1.9 + 1.5 * j, 0.80, 0.019, 3 if i % 3 else 0, False, 6.9, head=False, trail=0.22))
     R = build_rays(specs)
     S["live"] = lambda t, f: rays(R, t, f, cam_at())
 
     def state(t, f):
-        cam(lerp3(P0, (-0.14, -3.00, 0.62), smooth(t, 0.0, 7.3)), T0)
-        crowd2(folk, START["f08"] + t, f)
+        cam(lerp3(P0, (-0.28, -3.10, 0.62), smooth(t, 0.0, 7.3)), T0)
+        crowd2(folk, START["f08"] + t, f, away=("s1", "s2"))        # the pair at the far table sat right behind the clear block
         wow = smooth(t, 2.85, 3.1)
         up = smooth(t, 5.3, 5.7)                                   # up to the Narrator on "what you see as white"
         act(sol, t, f, TL, wet=0.0, blinks=(1.5, 6.4), look=(-0.75 * (1 - up) + LISTEN[0] * up, -0.18 * (1 - up) + LISTEN[1] * up),
@@ -240,16 +260,16 @@ def clipf09a():
     """"Your dry shirt is like the crushed ice, Sol." Between the table (screen left) and his shirt (screen right): the
     penny drops (IDEA, 1.4); he looks from the heap across to the shirt."""
     n, sol, sh, folk = _film("film_09a", "f09a", sol_x=0.05)
-    cam = build_cam(28, fstop=2.0)
+    cam = build_cam(50, fstop=2.8)
     brushwork()
-    P0, T0 = (0.25, -3.60, 0.62), (0.12, -1.30, 0.44)
-    fg_branch("f09a", P0, T0, 28, corner=1, d=0.9, seed=23, reach=0.42, top=0.72)
+    # close on Sol: film v2 had the same wide as f08 a third bigger, which read as a jump cut
+    P0, T0 = (0.40, -4.10, 0.66), (0.10, -1.30, 0.50)
     build_beams(P0)
-    TL = [(0.0, "normal"), (1.4, "idea")]
+    TL = [(0.0, "normal"), (1.4, "idea"), (3.0, "normal")]         # the bulb, then plain eyes on the shirt (it overstayed in v2)
 
     def state(t, f):
         S["step"] = 3 if 1.4 <= t < 1.9 else 2
-        cam(lerp3(P0, (0.25, -3.40, 0.60), smooth(t, 0.0, 4.6)), T0)
+        cam(lerp3(P0, (0.38, -3.90, 0.65), smooth(t, 0.0, 4.6)), T0)
         crowd2(folk, START["f09a"] + t, f)
         over = smooth(t, 2.3, 2.6)                                # from the heap to the shirt
         act(sol, t, f, TL, wet=0.0, blinks=(0.7,), look=(-0.75 + 1.55 * over, -0.15 - 0.10 * over),
@@ -259,7 +279,7 @@ def clipf09a():
     return animate(n, state)
 
 
-def _cloth_rays(sh, spots, t0, t_out, cam_pos, out=0.42, w=0.010, seed=3, fan=6, tone=0, sun=True):
+def _cloth_rays(sh, spots, t0, t_out, cam_pos, out=0.42, w=0.010, seed=3, fan=6, tone=0, sun=True, again=()):
     """Sunlight on the cloth: for each spot (x, z on the shirt), a ray comes down the sun's own direction onto it and a
     fan of rays leaves it toward the lens. Returns ray specs."""
     rnd = random.Random(seed)
@@ -271,6 +291,8 @@ def _cloth_rays(sh, spots, t0, t_out, cam_pos, out=0.42, w=0.010, seed=3, fan=6,
         ta = t0 + 0.30 * i
         if sun:
             specs.append(ray([P + L * 0.75, P], ta, 1.5, w, 3, True, t_out, head=True))
+            for g in again:
+                specs.append(ray([P + L * 0.75, P], ta + g, 1.5, w * 0.9, 0, False, t_out, head=False, trail=0.2))
             ta += 0.5
         back = (cam_pos - P).normalized()
         side = back.cross(ZUP).normalized()
@@ -279,7 +301,10 @@ def _cloth_rays(sh, spots, t0, t_out, cam_pos, out=0.42, w=0.010, seed=3, fan=6,
             d = back + side * math.sin(a) * 0.9 + ZUP * (0.25 + 0.5 * math.cos(a * 1.4))
             d.x = abs(d.x) * 0.9 + 0.12                              # away from Sol: a ray ending on his body read as a scratch
             d.normalize()
-            specs.append(ray([P, P + d * out * rnd.uniform(0.8, 1.1)], ta + 0.07 * j, 0.9, w, tone, True, t_out))
+            pth = [P, P + d * out * rnd.uniform(0.8, 1.1)]
+            specs.append(ray(pth, ta + 0.07 * j, 0.9, w, tone, True, t_out))
+            for g in again:                                       # beads keep running out along it: the fan never sits frozen
+                specs.append(ray(pth, ta + g + 0.5 + 0.07 * j, 0.9, w * 0.9, 3, False, t_out, head=False, trail=0.2))
     return specs
 
 
@@ -288,9 +313,9 @@ def clipf09b():
     """"Thin cotton fibers with air in between scatter the sunlight, so the gray looks pale." Closer on the dry top of
     the shirt, Sol still beside it (HAPPY). Sunlight comes down onto the dry gray (from 1.6) and sprays back off it."""
     n, sol, sh, folk = _film("film_09b", "f09b", sol_x=0.05)
-    cam = build_cam(32, fstop=2.8)
+    cam = build_cam(28, fstop=2.8)
     brushwork()
-    P0, T0 = (1.02, -3.30, 0.52), (0.44, -1.42, 0.39)
+    P0, T0 = (1.02, -3.30, 0.52), (0.31, -1.42, 0.40)              # all of Sol in (v2 cut him at the left edge)
     S["focus"] = sh["root"]
     cam_ = S["sc"].camera
     cam_.data.dof.focus_object = sh["root"]
@@ -299,12 +324,12 @@ def clipf09b():
 
     def live(t, f):
         if "r" not in R:
-            R["r"] = build_rays(_cloth_rays(sh, [(-0.07, -0.095), (0.10, -0.105)], 1.6, 6.9, P0, out=0.34, fan=5, w=0.012))
+            R["r"] = build_rays(_cloth_rays(sh, [(-0.07, -0.095), (0.10, -0.105)], 1.3, 6.9, P0, out=0.46, fan=5, w=0.019, again=(1.6, 3.2)))
         rays(R["r"], t, f, cam_at())
     S["live"] = live
 
     def state(t, f):
-        cam(lerp3(P0, (0.96, -3.12, 0.50), smooth(t, 0.0, 7.4)), T0)
+        cam(lerp3(P0, (0.98, -3.16, 0.50), smooth(t, 0.0, 7.4)), T0)
         crowd2(folk, START["f09b"] + t, f)
         act(sol, t, f, TL, wet=0.0, blinks=(1.0, 4.9), look=(0.75, -0.15), yaw=14, lean=3 + 1.5 * math.sin(TAU * 0.4 * t), pitch=2,
             squash=idle(t), arm_l=(-40, 0), arm_r=hold(t, 4))
@@ -338,9 +363,9 @@ def _wet_look(floor=True):
 
 def clipf10():
     """"Now add water. Light moves through water almost as fast as through cotton. So hardly any of it bounces back."
-    Thick gray yarns. Dry: three rays strike the yarns and spring back (0.1-1.7). HARD CUT on "add water" (1.75): the
+    Thick gray yarns. Dry: three rays strike the yarns and spring back (0.1-1.4). HARD CUT on "water" (1.40): the
     same yarns, the same camera, every gap full of clear dark water; rays now glide straight down in and on out of
-    sight (from 2.1). One small branch comes back (5.9): hardly any."""
+    sight (from 1.5). One small branch comes back (5.9): hardly any."""
     n = sec(DUR["f10"])
     stage_weave("film_10", n, wet=True)
     _macro_light((0, 1.0, 0.0))
@@ -349,17 +374,17 @@ def clipf10():
     track(water, "scale")
     cam = build_cam(40, fstop=None)
     brushwork(near=0.9, far=1.6, size=5.0, hero_soft=1.4)
-    CUT = 1.75
+    CUT = 1.40                                                    # on the word "water" (1.32-1.82)
     specs = []
     for i, x0 in enumerate((-1.75, -0.25, 1.25)):               # dry: down onto a yarn's back, and away again
         specs.append(ray([(x0 - 1.7, 1.0, 2.6), (x0, 1.0, 0.20), (x0 + 1.3, 1.0, 2.4)], 0.10 + 0.14 * i, 6.5, 0.085, 0, True, CUT))
     for i, x0 in enumerate((-1.5, 0.0, 1.5)):                   # wet: in through the water and on down between the yarns
         path = [(x0 - 1.7, 1.0, 2.6), (x0 - 0.30, 1.0, WTOP), (x0 + 0.75, 1.0, -3.4)]
-        specs.append(ray(path, 2.1 + 0.30 * i, (5.0, 3.0), 0.085, 0, True, 8.9))
-        specs.append(ray(path, 4.6 + 0.30 * i, (5.0, 3.0), 0.15, 3, False, 8.9, head=False, trail=0.2))
-        specs.append(ray(path, 7.0 + 0.30 * i, (5.0, 3.0), 0.15, 3, False, 8.9, head=False, trail=0.2))
+        specs.append(ray(path, 1.50 + 0.25 * i, (5.0, 3.0), 0.085, 0, True, 8.9))
+        specs.append(ray(path, 4.6 + 0.30 * i, (5.0, 3.0), 0.075, 3, False, 8.9, head=False, trail=0.2))
+        specs.append(ray(path, 7.0 + 0.30 * i, (5.0, 3.0), 0.075, 3, False, 8.9, head=False, trail=0.2))
     specs.append(ray([(-0.30, 1.0, WTOP), (0.55, 1.0, 1.75)], 5.9, 1.6, 0.05, 3, True, 8.9))          # hardly any comes back
-    R = build_rays(specs)
+    R = build_rays(specs, front=0.6)                             # over the yarn: v2's wet rays slid behind it and seemed to stop at the top
 
     def live(t, f):
         water.scale = full if t >= CUT - 1e-6 else (0, 0, 0)
@@ -377,16 +402,16 @@ def clipf11():
     """"The wet fibers are like the clear block now, not the crushed ice. So where does the light go?" He looks at the
     clear block (SURPRISED, 1.2), then straight across to the dark wet patch (3.0), and leans toward it (THINKING, 5.0)."""
     n, sol, sh, folk = _film("film_11", "f11", sol_x=0.05)
-    cam = build_cam(28, fstop=2.0)
+    cam = build_cam(24, fstop=2.2)
     brushwork()
-    P0, T0 = (0.30, -3.55, 0.60), (0.14, -1.30, 0.43)
-    fg_branch("f11", P0, T0, 28, corner=-1, d=0.95, seed=25, reach=0.42, top=0.72)
+    P0, T0 = (-0.02, -3.60, 0.62), (-0.05, -1.30, 0.44)            # the clear block and the heap are IN the shot (v2 had them off the left edge)
+    fg_branch("f11", P0, T0, 24, corner=1, d=0.95, seed=25, reach=0.42, top=0.72)
     build_beams(P0)
-    TL = [(0.0, "normal"), (1.2, "surprised"), (5.0, "thinking")]
+    TL = [(0.0, "normal"), (5.0, "thinking")]                      # plain eyes to the block (v2: a third ring-eyed surprise in 27 s)
 
     def state(t, f):
-        cam(lerp3(P0, (0.34, -3.45, 0.59), smooth(t, 0.0, 7.7)), T0)
-        crowd2(folk, START["f11"] + t, f)
+        cam(lerp3(P0, (-0.02, -3.50, 0.61), smooth(t, 0.0, 7.7)), T0)
+        crowd2(folk, START["f11"] + t, f, away=("s1", "s2"))
         blk = smooth(t, 0.9, 1.2)
         over = smooth(t, 2.95, 3.2)
         lean_ = smooth(t, 4.9, 5.4)
@@ -403,6 +428,7 @@ def clipf12():
     absorbing." Side-on to the cut ends of the yarns, water in every gap, high in the frame. Rays sink between the dyed
     fibers, knocking from one to the next, each pass thinner and dimmer: gold, amber, bronze, gone."""
     n = sec(DUR["f12"])
+    C["fiber_d"] = (0.37, 0.38, 0.47)                             # the deeper cloth is darker: more dye between it and us (and the dim last ray shows on it)
     stage_weave("film_12", n, wet=True)
     _macro_light((0, 0.0, -0.4))
     _wet_look()
@@ -410,17 +436,18 @@ def clipf12():
     brushwork(near=0.9, far=1.6, size=5.0, hero_soft=1.4)
     specs = []
     Y = -0.06                                                     # just in front of the cut ends, so nothing hides the rays
-    for i, x0 in enumerate((-1.75, -0.25, 1.25)):
+    for i, x0 in enumerate((-0.25, -1.25, 0.75)):                # three gaps, all inside the frame (v2: one ray off-screen, one on the edge)
         path = [(x0 - 1.1, Y, 2.3), (x0 - 0.45, Y, WTOP), (x0, Y, 0.0), (x0, Y, -0.86 + WR), (x0 + 0.26, Y, -WR * 0.9),
                 (x0 + 0.25, Y, -0.86), (x0 + 0.36, Y, -2.35)]
-        rs, _ = chain(path, 0.55 + 1.5 * i, (4.0, 1.5, 1.2, 1.0, 0.9, 0.7), (0.095, 0.095, 0.082, 0.066, 0.052, 0.036), (0, 0, 0, 1, 1, 2), 10.3)
+        # the first sets off with "Deeper." (0.5); each pass thinner and dimmer, the last still thick enough to see
+        rs, _ = chain(path, 0.25 + 2.2 * i, (4.0, 1.5, 1.2, 1.0, 0.9, 0.7), (0.10, 0.10, 0.09, 0.078, 0.066, 0.056), (0, 0, 0, 1, 1, 2), 10.3)
         specs += rs
-    R = build_rays(specs)
+    R = build_rays(specs, front=0.6)
     S["live"] = lambda t, f: rays(R, t, f, cam_at())
 
     def state(t, f):
         k = smooth(t, 0.0, 10.8)
-        cam((0.5 - 0.3 * k, -5.6 + 0.6 * k, 0.6 - 0.35 * k), (0.0, 0.0, -0.95))
+        cam((-0.05 - 0.15 * k, -5.6 + 0.5 * k, 0.6 - 0.35 * k), (-0.22, 0.0, -0.95))
     return animate(n, state)
 
 
@@ -432,14 +459,14 @@ def clipf13():
     n, sol, sh, folk = _film("film_13", "f13", sol_x=0.05)
     cam = build_cam(28, fstop=2.4)
     brushwork()
-    P0, T0 = (0.95, -3.45, 0.54), (0.38, -1.40, 0.42)
-    TL = [(0.0, "normal"), (7.45, "awe")]
+    P0, T0 = (0.95, -3.45, 0.54), (0.31, -1.40, 0.42)
+    TL = [(0.0, "normal"), (7.45, "sparkle")]                      # sparkle eyes, no stars: v2's big star sat on the shirt's collar
     R = {}
 
     def live(t, f):
         if "r" not in R:
-            sp = _cloth_rays(sh, [(-0.06, -0.095), (0.11, -0.10)], 2.5, 7.15, P0, out=0.38, fan=2, sun=False, w=0.013)
-            sp += _cloth_rays(sh, [(PATCH_C[0], PATCH_C[1])], 5.6, 7.15, P0, out=0.24, w=0.008, fan=1, tone=1, sun=False)
+            sp = _cloth_rays(sh, [(-0.06, -0.095), (0.11, -0.10)], 2.5, 7.15, P0, out=0.50, fan=2, sun=False, w=0.020, again=(1.2, 2.6))
+            sp += _cloth_rays(sh, [(PATCH_C[0], PATCH_C[1])], 5.6, 7.15, P0, out=0.24, w=0.012, fan=1, tone=1, sun=False)
             R["r"] = build_rays(sp)
         rays(R["r"], t, f, cam_at())
     S["live"] = live
@@ -449,9 +476,10 @@ def clipf13():
         cam(lerp3(P0, (0.88, -3.25, 0.52), smooth(t, 0.0, 8.6)), T0)
         crowd2(folk, START["f13"] + t, f)
         awe = smooth(t, 7.4, 7.6)
-        act(sol, t, f, TL, wet=0.0, blinks=(1.4, 4.6), look=(0.75 * (1 - awe), -0.15 * (1 - awe) + 0.2 * awe), yaw=14 - 6 * awe, lean=3 * (1 - awe),
-            pitch=2 + 5 * awe, squash=idle(t) + antic(t, 7.45, 0.07, 0.09) - 0.05 * awe, flicker=1.0 + 0.8 * awe,
-            arm_l=(-40 + 50 * awe, 0), arm_r=hold(t, 4 + 6 * awe))
+        see = smooth(t, 0.75, 1.15) * (1 - awe)                     # "Now look at your shirt": he turns and leans to it (v2: he never looked)
+        act(sol, t, f, TL, wet=0.0, blinks=(1.6, 4.6), look=(LISTEN[0] * (1 - see) * (1 - awe) + 0.85 * see, LISTEN[1] * (1 - see) * (1 - awe) - 0.20 * see + 0.2 * awe),
+            yaw=8 + 20 * see, lean=6 * see, pitch=4 - 3 * see + 3 * awe, squash=idle(t) + antic(t, 0.85, 0.03, 0.03) + antic(t, 7.45, 0.07, 0.09) - 0.05 * awe,
+            flicker=1.0 + 0.8 * awe, arm_l=(-40 + 50 * awe, 0), arm_r=hold(t, 4 + 6 * awe))
         pose_shirt(sh, f, wet=1.0, swing=0.25 * wobble(t, 7.5, freq=9, decay=3), toward=0.05)
     return animate(n, state)
 
@@ -464,16 +492,17 @@ def clipf14():
     n, sol, sh, folk = _film("film_14", "f14")
     cam = build_cam(30, fstop=2.2)
     brushwork()
-    PTS = [(-1.25, -3.75, 1.20), (-0.55, -3.98, 0.92), (0.20, -3.95, 0.68), (0.48, -3.55, 0.60)]      # never side-on: his face is on his front
+    # never side-on: his face is on his front. It starts high, looking down on him: from lower the cafe pair sat right behind his head (v2)
+    PTS = [(-1.25, -3.75, 1.95), (-0.55, -3.98, 1.30), (0.20, -3.95, 0.78), (0.48, -3.55, 0.62)]
     build_beams(PTS[-1])
-    TL = [(0.0, "normal"), (8.75, "happy")]
+    TL = [(0.0, "normal"), (9.15, "happy")]                        # her order for an ending beat: he listens, nods, and only then the happy face
 
     def state(t, f):
         u = smooth(t, 0.0, 4.4) * 0.86 + 0.14 * smooth(t, 4.0, 9.9)
         cam(cr(PTS, u), (0.34, -1.38, 0.44))
-        crowd2(folk, START["f14"] + t, f)
+        crowd2(folk, START["f14"] + t, f, away=("s3", "s4"))        # on the way round, the right-hand pair came up against his flame tip
         gl = smooth(t, 1.5, 1.8) * (1 - smooth(t, 2.9, 3.2))        # a glance at the shirt, held
-        nod = bump(t, 8.8, 9.5)
+        nod = bump(t, 8.45, 9.10)
         act(sol, t, f, TL, wet=0.0, blinks=(4.2, 6.6), look=(LISTEN[0] * (1 - gl) + 0.75 * gl, LISTEN[1] * (1 - gl) - 0.15 * gl),
             yaw=8 + 16 * gl, lean=4 * gl, pitch=6 - 6 * gl - 16 * nod, squash=idle(t) - 0.02 + 0.05 * nod, arm_l=(-40, 0), arm_r=hold(t, 2))
         pose_shirt(sh, f, wet=1.0, swing=0.05 * math.sin(TAU * 0.5 * t), toward=0.06)
@@ -486,20 +515,19 @@ def clipf15():
     up: he holds the shirt out into the sun AT HIS SIDE (not over his head). The dark patch shrinks away to nothing
     (1.2-5.4); he bounces on planted feet (JOY, flowers, 5.7)."""
     n, sol, sh, folk = _film("film_15", "f15")
-    cam = build_cam(26, fstop=2.0)
+    cam = build_cam(30, fstop=2.4)
     brushwork()
-    P0, T0 = (1.15, -3.30, 0.24), (0.55, -1.40, 0.50)
-    fg_branch("f15", P0, T0, 26, corner=-1, d=1.2, seed=27, reach=0.40, top=0.74)
+    P0, T0 = (1.55, -3.10, 0.30), (0.58, -1.40, 0.45)             # round on his shirt side, the shirt nearest the lens: f14 ends front-on
     build_beams(P0)
     TL = [(0.0, "normal"), (6.4, "joy")]
 
     def state(t, f):
-        cam(lerp3(P0, (1.05, -3.10, 0.26), smooth(t, 0.0, 9.2)), T0)
+        cam(lerp3(P0, (1.47, -2.98, 0.31), smooth(t, 0.0, 9.2)), T0)       # (from further round, the tree's trunk stood against his left side)
         crowd2(folk, START["f15"] + t, f)
         up = smooth(t, 0.2, 0.9)
         joy = smooth(t, 6.35, 6.6)
         hop = joy * math.sin(TAU * 2.2 * (t - 6.4)) * (1 - smooth(t, 8.2, 8.8))
-        act(sol, t, f, TL, wet=0.0, blinks=(3.0,), look=(0.75 * (1 - joy), -0.05 * (1 - joy) + 0.3 * joy), yaw=14 - 8 * joy, lean=3 * (1 - joy),
+        act(sol, t, f, TL, wet=0.0, blinks=(3.0,), look=(0.80 * (1 - joy), -0.10 * (1 - joy) + 0.3 * joy), yaw=32, lean=4 * (1 - joy),
             pitch=4 + 3 * joy, squash=idle(t) + antic(t, 6.4, 0.05, 0.06) + 0.06 * hop, flicker=1.0 + 0.7 * joy,
             arm_l=(-40 + 45 * joy, 0), arm_r=hold(t, 20 * up, 6 * up))
         pose_shirt(sh, f, wet=1.0 - 0.70 * smooth(t, 1.5, 7.0) - 0.30 * smooth(t, 5.8, 6.3), swing=0.05 * math.sin(TAU * 0.5 * t) + 0.18 * hop, toward=0.06 + 0.06 * up)
@@ -515,17 +543,19 @@ def clipf16():
     feet to put himself between us and the shirt, peeking back."""
     globals()["SUN_AZ"] = -150.0                                  # a reverse angle: the sun is brought round onto his face
     KX, KY = 0.35, -1.94
+    C["road"] = (0.36, 0.35, 0.43)                                # a darker road in this shot: the clean pale shirt hangs in front of it (v2: gray on gray)
     n, sol, sh, folk = _film("film_16", "f16", sol_x=KX, pools=((KX, KY, 0.45, 1.0),))
     shirt_floor(sh, ROAD_Z - 0.10)                                # over the gutter the hem may go down into the puddle
     for o in S["sc"].objects:                                     # the kerb tree up the street stood exactly behind his flame tip
         nm = o.name.split(".")[0]
         if nm in ("ENV_trunk3_c", "ENV_trunk3_foot_c", "ENV_pit3_c", "ENV_pit3_grass_c") or nm.startswith(("ENV_bough3_c", "ENV_canopy3_c_")) \
-                or (nm.startswith("PRP_lamp_") and nm.endswith("_r")):      # ... and so did the lamp post beyond it
+                or nm == "ENV_kerb_line" \
+                or (nm.startswith("PRP_lamp_") and nm.endswith("_r")):      # ... and so did the lamp post beyond it; the worn kerb line ran from the shirt's hem into the puddle like spilt water
             o.hide_render = True
     cam = build_cam(30, fstop=2.2)
     brushwork()
     P0, T0 = (-2.35, -2.32, 0.62), (0.30, -2.14, 0.36)
-    TL = [(0.0, "smug"), (5.50, "shocked"), (8.20, "bashful")]
+    TL = [(0.0, "happy"), (5.50, "shocked"), (8.20, "bashful")]   # plain pleased eyes: she has turned down the smug half-moons before
     S["puddle_hit"] = True
 
     def live(t, f):

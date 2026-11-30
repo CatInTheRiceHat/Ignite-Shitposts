@@ -1048,3 +1048,64 @@ Technical notes from building the full film (Claude, not her words): Sol side-on
 three-quarters); his eyes are lower than a table top (he stands on a crate to look through the ice block); ice went
 solid white under the low sun, so the "clear" block has its own see-through material; a reverse angle needs the sun
 brought round to his face.
+
+## Findings of the independent audit of the full film v2 (reviewers, 2026-11-29; not Elaine's words)
+
+Three reviewers who did not make the film read all 158 sheets (`episodes/wet_shirt/renders/wet-shirt-film-v2-audit.md`).
+Check these on every explanation film:
+
+- [ ] **No two neighbouring shots with the same framing.** Three cuts read as jump cuts: same axis, same background,
+  Sol 15 to 35% bigger or smaller. Across a cut change the angle by about 30° or more, or the size by about half, or both.
+- [ ] **Nobody behind Sol, his shirt or the prop being explained.** Walkers bunch: work out where each is at each
+  second from the shot's own camera. Seated townsfolk are sent away for a shot when they sit on the line behind him.
+- [ ] **Emotion marks are objects in the picture.** The AMAZED chevrons read as arrows among the light rays; the awe
+  star sat on the shirt's collar; thinking dots and "?" fell half out of frame when Sol stood at the edge. In a shot
+  with drawn rays use a face without marks (sparkle eyes); leave room in the frame for the marks of any other face.
+- [ ] **Drawn rays: check them at 24 frames a second, not on sheets only.** Two faces in one plane flicker; a ribbon
+  sampled at evenly spaced points wobbles at its corners while its head moves; a highlight wider than its ray reads as
+  a separate wedge; arrowheads dipping into geometry flick on and off.
+- [ ] **The picture arrives with the word.** "Deeper." over a still cloth, "bounces back" after the arrows had left,
+  "scattering" over closed eyes and no rays, water half a second after "water". Time each ray and each change to the
+  take's own word times.
+- [ ] **When the Narrator says "look at", Sol looks.** A shift of the eyes alone does not read; he turns and leans.
+- [ ] **"Clear" must be clear.** Something seen through the clear block (his eye) keeps its own colour.
+- [ ] **Every word gets its caption.** Whisper can time a word as zero long and the caption never shows; no caption
+  shorter than 0.4 s.
+- [ ] **The prop reads against what is behind it.** A pale shirt on a pale road vanished; a chalkboard's mug doodle sat
+  on the shirt's collar; a worn road line ran from the hem into the puddle like spilt water.
+
+## Wet-shirt film v3: render load and what the third review still found (2026-11-29)
+
+- **Elaine's words:** "can this be the last time please cuz my computer is gonna die" (during the third full
+  render of the 145 s film, about 2.5 hours each with the Mac kept awake). Claude's reading: do not start another
+  full re-render of a film on her Mac without asking; after a review, re-render only the shots that failed, and
+  tell her how long it will take first.
+- **Reviewer findings (not Elaine's words), full table in `episodes/wet_shirt/renders/wet-shirt-film-v3-audit.md`:**
+  - Thinking dots and other marks must be checked in the final camera of every shot: in f11 they landed on a
+    window beside Sol, and in f04 a wall bar ended exactly at the dot and made a music note.
+  - Moving the camera to a new side is not a new angle if Sol then turns to face it (f14 to f15 still read as a
+    jump cut). Check the cut on the two frames either side of it, not on the camera numbers.
+  - A draft still at half size does not show what lines up behind Sol's flame tip or the shirt's collar over a
+    whole shot; look at the first, middle and last frame of each re-framed shot before a long render.
+
+## Length (Elaine, 2026-11-29)
+
+- **Her words:** "in the future let's do like 1 min vidoes max" (said right after watching the 2 min 25 s wet-shirt
+  film, which she called "fab"). Claude's reading: 60 seconds is the ceiling for every new video; it applies from the
+  next video on and does not ask for the wet-shirt film to be shortened. Check a script's planned runtime against
+  it before any voice or render.
+- **Her words, same minute:** "ik austin said a lot of explanation but". Claude's reading: she knows the cap cuts
+  against Austin's request for more explanation, and the cap wins; keep the "why", cover one idea.
+
+## The look (Elaine, 2026-11-29)
+
+- **Her words** on the finished wet-shirt film: "i rly like the comic book style! its looking unique now". Claude's
+  reading: the Spider-Verse upgrade as built in `episodes/wet_shirt/scene3d/street3.py` is the look to keep for the
+  next videos.
+
+## Emotion marks (Elaine, 2026-11-29)
+
+- **Her words**, with a frame where the "?" sat on the window away from Sol: "wait in the future can we make sure the
+  emotion things are close to sol". Claude's reading: for future videos, not a request to re-render this one. Place
+  every mark next to his head as seen by that shot's camera and check it on a still before the render. (The
+  reviewers had flagged the same thing in f04 and f11 of film v3.)

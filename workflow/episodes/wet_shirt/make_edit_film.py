@@ -16,11 +16,11 @@ sys.path.insert(0, str(HERE))
 import check_narration as cn                                              # noqa: E402
 from film_plan import FILM                                                # noqa: E402
 
-OUT = sys.argv[1] if len(sys.argv) > 1 else "wet-shirt-film-v2.mp4"
+OUT = sys.argv[1] if len(sys.argv) > 1 else "wet-shirt-film-v3.mp4"
 MIN_PAUSE = 0.4
 MUSIC = {"file": "Alleycat 4.mp3", "start": 0.0, "gain": 0.09}
 VOICE_DIR = "audio/v12/edit"
-VER = {"s": "v9", "f": "v2"}                                              # clip versions: the opening, the film's own shots
+VER = {"s": "v10", "f": "v3"}                                              # clip versions: the opening, the film's own shots
 # (file in audio/sfx, slice start, slice end, shot, seconds into that shot, volume)
 # Not a sound on every face (Elaine, 2026-11-27): the beats that matter get one, the faces between them are left bare.
 SFX = [
@@ -40,13 +40,12 @@ SFX = [
     ["emo-shyness.mp3", 0.0, 1.0, "f03", 4.85, 0.26],             # caught: the blush
     ["emo-curiosity.mp3", 0.0, 1.0, "f04", 6.50, 0.22],           # same ice. why?
     ["twinkle.mp3", 0.0, 1.0, "f05", 1.90, 0.22],                 # the rays set off
-    ["twinkle.mp3", 0.0, 1.0, "f07", 3.60, 0.22],
+    ["twinkle.mp3", 0.0, 1.0, "f07", 0.30, 0.22],
     ["emo-amazed.mp3", 0.0, 1.0, "f08", 2.90, 0.24],
     ["emo-inspiration.mp3", 0.0, 1.0, "f09a", 1.40, 0.3],         # the idea
-    ["emo-surprise.mp3", 0.0, 1.0, "f11", 1.20, 0.22],
     ["twinkle.mp3", 0.0, 0.85, "f13", 7.45, 0.3],                 # awe
-    ["emo-pleased.mp3", 0.0, 0.85, "f14", 8.75, 0.28],            # the nod
-    ["emo-joy.mp3", 0.0, 1.9, "f15", 5.70, 0.18],                 # dry again
+    ["emo-pleased.mp3", 0.0, 0.45, "f14", 9.15, 0.28],            # after the nod
+    ["emo-joy.mp3", 0.0, 1.9, "f15", 6.35, 0.18],                 # dry again
     ["splash-sit.mp3", 0.0, 1.0, "f16", 4.80, 0.55],              # the dunk
     ["emo-shyness.mp3", 0.0, 1.0, "f16", 8.25, 0.28],             # mortified
 ]
@@ -86,6 +85,8 @@ def phrases(take, text):
     for i in range(len(out) - 1):
         if out[i + 1][0] - out[i][1] < 0.45:
             out[i][1] = out[i + 1][0]
+        # no caption shorter than 0.4 s: Whisper sometimes times a word as zero long ("Sol," never showed in film v2)
+        out[i][1] = round(max(out[i][1], min(out[i][0] + 0.4, out[i + 1][0])), 2)
     return out
 
 

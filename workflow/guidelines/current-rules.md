@@ -135,8 +135,8 @@ making the candle episode, not preferences she stated. The dated history behind 
   importantly". *(my reading)* One idea per shot. Say it, show it, and give the reason behind it before moving on:
   not only "light scatters where two materials meet" but why it does. Use something the viewer already knows as a way
   in (snow is white and ice is clear for the same reason). Let a picture sit long enough to be read, and let the
-  Narrator check in with what Sol just saw before the next step. A longer film is fine if every second is easy to
-  follow; cut gags before cutting explanation.
+  Narrator check in with what Sol just saw before the next step. Cut gags before cutting explanation. (This line used
+  to say a longer film is fine; on 2026-11-29 she capped videos at one minute, so make room by covering fewer ideas.)
 - **A friendly opening before the trouble.** Her opening for the wet-shirt episode: "woah sol nice shirt and then
   he gets sprayed with water by a car and then we do like the explanation thing". *(my reading)* The Narrator can
   open by greeting Sol or remarking on what he has or is doing, a calm beat, and then the thing that needs
@@ -164,6 +164,12 @@ making the candle episode, not preferences she stated. The dated history behind 
 - **Each script also says how the clips are filmed** (set, camera, action, timing per clip), in one
   document she can read through: "storyboarding and scripting ... that includes how the clips will be
   filmed".
+- **One minute at most.** Elaine, 2026-11-29, after the 2 min 25 s wet-shirt film: "in the future let's do like 1 min
+  vidoes max". *(my reading)* Every new video is 60 seconds or less, about 130 spoken words at Arthur's pace with
+  the pauses; pick one idea and explain it properly inside that, cutting scope before cutting the "why". This also
+  keeps a render to well under an hour on her Mac. The lines below are the earlier targets and still fit under it.
+  She added: "ik austin said a lot of explanation but" (Austin is the commenter behind "Slow down, explain more"
+  above). *(my reading)* The one-minute cap wins where the two pull apart: still say the why, but for one idea.
 - About 30 to 40 seconds, vertical 9:16. *(my reading)* Up to about 50 seconds and about 105 words when the fuller science
   she asked for on 2026-11-27 needs it (the first try at squeezing it into 45 gave run-on lines with the commas taken
   out); say the runtime in the script's header.
@@ -227,6 +233,16 @@ making the candle episode, not preferences she stated. The dated history behind 
     - **Props and camera:** cloth has "soft sculpted folds (not a flat cardboard cutout)", vehicles have rounded
       edges; "a slight dynamic Dutch tilt" on a shocked reaction, "subtle foreground parallax during camera moves".
     *(my reading)* The code for all of this is `episodes/wet_shirt/scene3d/street3.py`; reuse it for the next set.
+    - **Emotion marks sit close to Sol.** Elaine, 2026-11-29, with a frame of the wet-shirt film where the "?" floated
+      on the window well above and to the right of him: "in the future can we make sure the emotion things are close to
+      sol". *(my reading)* Every mark (question mark, thinking dots, bulb, stars, flowers, blush lines) is placed right
+      beside his head or flame tip, about a quarter of his width away at most, as seen through that shot's camera, not
+      at a fixed spot in the scene. Check each mark on a still from the real camera before rendering; the marks went
+      wrong when shots were re-framed (f04, f11) because they are set in the rig's space, not the picture's.
+    - **She likes the result; keep it.** Elaine, 2026-11-29, after watching the finished wet-shirt film: "ooh this is
+      fab", then "i rly like the comic book style! its looking unique now". *(my reading)* "Comic book style" is this
+      block as built: halftone dots in deep indigo shadows, golden light, bold 2D splash shapes, the impact frame and
+      the drawn marks around Sol. Use the same look for the next videos; do not drift back toward pale or painted.
     - **Background Sols use the approved Sol model itself** (her note on that cut, the same day: "for the walking
       bystandards can we use the same sol model cuz its rendering weird"). No simplified stand-in bodies for citizens:
       the real model, resized and a shade softer.
@@ -406,6 +422,13 @@ making the candle episode, not preferences she stated. The dated history behind 
 - **No "Got it?" endings.** "in the future lets get rid of like the 'got its.'" (2026-11-27). From the next
   script on, the Narrator does not end by checking in with Sol ("Got it?", "See?", "Make sense?"). End on the
   last piece of the answer and Sol's reaction to it.
+
+- *(working practice, from the independent audit of the wet-shirt film v2, 2026-11-29)* **Cuts and backgrounds.** No
+  two neighbouring shots with the same framing: change the angle by about 30 degrees or the size by about half.
+  Nobody and nothing distracting on the line behind Sol, his prop or the thing being explained: place walkers by the
+  second from each shot's own camera, and send a seated pair away for a shot if they sit behind him. Emotion marks
+  need room in the frame and must not be mistaken for the explanation's arrows. The full list is in
+  `checklist.md` ("Findings of the independent audit of the full film v2").
 
 ## 5. Props and physics
 

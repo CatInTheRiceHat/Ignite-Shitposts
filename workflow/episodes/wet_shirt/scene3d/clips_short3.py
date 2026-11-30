@@ -44,6 +44,9 @@ def _short(name, n, free_shirt=False, sol_x=SX, walk=False, pools=None):
     for o in list(S["sc"].objects):                               # no chair beside it: the tree stands where the chair would
         if o.name.split(".")[0].startswith(("RIG_chair", "PRP_chair")):
             bpy.data.objects.remove(o)
+    for o in list(S["sc"].objects):                               # no chalkboard by the door: whatever the angle, it ended up behind the shirt's collar (audit of film v2)
+        if o.name.split(".")[0].startswith(("RIG_sign", "PRP_sign", "PRP_chalk")):
+            o.hide_render = True
     dress_table()                                                 # the block is clear ice; a crate stands behind the table
     upgrade_street(walk, pools)                                              # golden-hour light, trees, the leaf gobo, ivy, window boxes, pots
     C["shirt"] = (0.74, 0.745, 0.76)                              # a lighter gray: it has to read against the gray road, and the wet patch against it
@@ -76,10 +79,14 @@ def crowd(folk, tf, f=None):
     """The street's own life at film time tf: walkers both ways, pairs chatting at the cafe tables, heads turning to
     the splash (5.85) and drifting back to their talk (from 9.5). Everyone is turned three-quarters to the lens (as Sol
     is when he walks): side-on, the Sol model shows no face and reads as a plain dark egg (audit of v5)."""
-    pose_folk(folk["w1"], tf, loc=(-5.0 + 0.62 * tf, 0.55, 0), yaw=52, bob=1.0, blink_at_=(2.0, 7.3, 11.2), f=f)
-    pose_folk(folk["w2"], tf, loc=(4.4 - 0.55 * tf, 1.05, 0), yaw=-52, bob=1.0, blink_at_=(1.1, 6.0, 10.4), f=f)
-    pose_folk(folk["w3"], tf, loc=(6.4 - 0.70 * tf, 0.36, 0), yaw=-50, bob=1.0, blink_at_=(3.0, 8.8), f=f)
-    pose_folk(folk["w4"], tf, loc=(-2.6 + 0.50 * tf, 1.35, 0), yaw=54, bob=1.0, blink_at_=(0.6, 5.1, 13.0), f=f)
+    # The walkers pass Sol during the two wide shots (0-6 s) and are away up and down the street by the close shots:
+    # in film v2 three of them met right behind the shirt at 8.2 s, one face exactly at its collar.
+    # One comes the other way and passes behind him early in s1 (w3), one later and further back (w2); one he overtakes
+    # walks on ahead by the wall (w4); the fourth is already up the street (w1).
+    pose_folk(folk["w1"], tf, loc=(0.6 + 0.62 * tf, 0.55, 0), yaw=52, bob=1.0, blink_at_=(2.0, 7.3, 11.2), f=f)
+    pose_folk(folk["w2"], tf, loc=(1.1 - 0.55 * tf, 1.05, 0), yaw=-52, bob=1.0, blink_at_=(1.1, 6.0, 10.4), f=f)
+    pose_folk(folk["w3"], tf, loc=(-0.9 - 0.70 * tf, 0.36, 0), yaw=-50, bob=1.0, blink_at_=(3.0, 8.8), f=f)
+    pose_folk(folk["w4"], tf, loc=(-1.3 + 0.50 * tf, 1.35, 0), yaw=54, bob=1.0, blink_at_=(0.6, 5.1, 13.0), f=f)
     turn = smooth(tf, 5.85, 6.15) * (1 - smooth(tf, 9.5, 10.6))
     for nm, base, ph in (("s1", 40, 0.0), ("s2", -40, 1.7), ("s3", 40, 0.9), ("s4", -40, 2.6)):
         talk = math.sin(TAU * 0.6 * tf + ph)
@@ -239,7 +246,7 @@ def clips3():
             arm_l=(-10 + 85 * back, 0), arm_r=hold(t, 16 * back))
         S["shirt_at"] = shirt_point(sh)
         knock = wobble(t, 0.20, freq=10, decay=2.2)
-        pose_shirt(sh, f, wet=smooth(t, 0.20, 0.65), swing=0.07 * math.sin(TAU * 0.6 * t) + 0.32 * wobble(t, 0.28, freq=8, decay=2.0),
+        pose_shirt(sh, f, wet=1.0 if f >= F_HIT else 0.0, swing=0.07 * math.sin(TAU * 0.6 * t) + 0.32 * wobble(t, 0.28, freq=8, decay=2.0),
                    toward=0.06 - 0.8 * knock, tilt=5 * wobble(t, 0.2, freq=9, decay=2.2))
     return animate(n, state)
 
@@ -300,8 +307,8 @@ def clips5():
         o = sphere(f"FX_flung{i}", "spray", (0, 0, -6), (sz, sz, sz * 1.4))
         o.visible_shadow = False
         track(o, "location")
-        a = rnd.uniform(0, TAU)
-        flung.append((o, 0.88 + 0.5 * rnd.random(), (SX + 0.35 * math.cos(a) + (0.3 if i % 3 == 0 else 0), SOL[1] - 0.15, rnd.uniform(0.3, 0.8)),
+        a = rnd.uniform(-0.75, 0.75) + (math.pi if i % 2 else 0.0)    # off to his sides, never from in front of his face (audit of film v2)
+        flung.append((o, 0.88 + 0.5 * rnd.random(), (SX + 0.44 * math.cos(a) + (0.3 if i % 3 == 0 and math.cos(a) > 0 else 0), SOL[1] - 0.15, rnd.uniform(0.3, 0.8)),
                       (1.6 * math.cos(a), -rnd.uniform(0.2, 0.9), rnd.uniform(1.2, 2.6))))
     cam = build_cam(26, fstop=2.0)
     brushwork()
