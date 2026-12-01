@@ -275,6 +275,7 @@ def build_tower_dress():
 
 
 # ================================================================ round the tower
+RIVER = []
 LAND = []                                                         # (cx, cy, cz, rx, ry, rz): every rounded rise of ground, for ground_z()
 
 
@@ -412,10 +413,10 @@ def cottage(tag, x, y, yaw, s, wall, roofkey):
 def build_land():
     rnd = random.Random(23)
     # rolling ground: wide low rises in other greens
-    rises = (("meadow_l", -44, 36, 34, 26, 6.0), ("meadow_d", 46, 52, 40, 24, 5.0), ("meadow_y", -70, 84, 36, 22, 9.0), ("meadow_l", 80, 96, 44, 26, 8.0),
-             ("meadow_d", -24, 66, 22, 16, 3.5), ("meadow_y", 26, 28, 20, 14, 3.0), ("meadow_l", -96, 34, 30, 30, 7.0), ("meadow_d", 104, 40, 30, 34, 7.0),
-             ("meadow_l", -30, -40, 30, 22, 4.0), ("meadow_y", 40, -36, 34, 20, 4.5), ("meadow_d", -70, -20, 28, 26, 6.0), ("meadow_l", 76, -8, 30, 24, 6.0),
-             ("meadow_y", 0, 96, 30, 16, 4.0))
+    rises = (("meadow_l", -68, 34, 28, 24, 6.0), ("meadow_d", 46, 52, 40, 24, 5.0), ("meadow_y", -76, 84, 32, 22, 9.0), ("meadow_l", 80, 96, 44, 26, 8.0),
+             ("meadow_y", 26, 28, 20, 14, 3.0), ("meadow_l", -104, 30, 30, 30, 7.0), ("meadow_d", 104, 40, 30, 34, 7.0),
+             ("meadow_l", -66, -48, 26, 22, 4.0), ("meadow_y", 40, -36, 34, 20, 4.5), ("meadow_d", -74, -14, 26, 24, 6.0), ("meadow_l", 76, -8, 30, 24, 6.0),
+             ("meadow_y", 8, 96, 26, 14, 4.0))                    # none of them under the river
     for i, (key, x, y, rx, ry, hgt) in enumerate(rises):
         sphere(f"ENV_rise{i}", key, (x, y, G - hgt), (rx, ry, 2 * hgt)).visible_shadow = False
         LAND.append((x, y, G - hgt, rx, ry, 2 * hgt))
@@ -443,24 +444,26 @@ def build_land():
     for key, (verts, faces) in bags.items():
         raw_mesh("ENV_fields_" + key, verts, faces, key, smooth=False).visible_shadow = False
     # the river, down from the mountains and past the tower on the west; the path, from the door to the village
-    river = [(-150, 168), (-120, 140), (-96, 112), (-60, 88), (-44, 62), (-22, 44), (-19, 22), (-24, 4), (-34, -16), (-30, -40), (-44, -70), (-40, -110)]
-    ribbon("ENV_river", "river", river, 5.0, 9.0, n=110, z=0.12)
-    ribbon("ENV_river_light", "river_l", river, 1.2, 2.2, n=110, z=0.18)
-    ribbon("ENV_path", "path", [(-3.4, -3.6), (-9, -7), (-15, -3), (-21, 8), (-21, 20), (-30, 30), (-42, 36), (-52, 44)], 1.8, 2.2, n=60, z=0.14)
+    river = [(-16, 172), (-34, 142), (-28, 114), (-40, 90), (-34, 66), (-41, 46), (-36, 26), (-42, 8), (-46, -12), (-44, -36), (-40, -66), (-46, -110)]   # well west of the tower: close by, it read as a blue ramp
+    RIVER[:] = river
+    ribbon("ENV_river", "river", river, 3.6, 6.0, n=110, z=0.12)
+    ribbon("ENV_river_light", "river_l", river, 0.7, 1.2, n=110, z=0.18)
+    ribbon("ENV_path", "path", [(-3.4, -3.6), (-9, -7), (-15, -3), (-22, 6), (-30, 14), (-39, 17), (-47, 22), (-54, 30)], 1.8, 2.2, n=60, z=0.14)
     ribbon("ENV_path_e", "path", [(3.6, -3.4), (10, -2), (18, 6), (28, 14), (40, 18), (56, 20)], 1.8, 2.0, n=50, z=0.14)
     # the bridge where the path meets the river
     bz = G + 0.2
-    box("ENV_bridge", "stone_l", (-21.0, 14.0, bz + 0.35), (3.0, 10.5, 0.7), rot=(0, 0, D(3)))
+    ba = D(-24)
+    box("ENV_bridge", "stone_l", (-39.0, 17.0, bz + 0.35), (9.5, 3.0, 0.7), rot=(0, 0, ba))
     for s in (-1, 1):
-        box(f"ENV_bridge_rail{s}", "stone", (-21.0 + s * 1.45, 14.0, bz + 1.05), (0.3, 10.5, 0.7), rot=(0, 0, D(3)))
+        box(f"ENV_bridge_rail{s}", "stone", (-39.0 - s * 1.45 * math.sin(ba), 17.0 + s * 1.45 * math.cos(ba), bz + 1.05), (9.5, 0.3, 0.7), rot=(0, 0, ba))
     # the village, west of the river, and a few houses out east
-    for tag, x, y, yaw, s, wall, roofkey in (("a", -40, 34, 12, 1.0, "cot_w1", "cot_r2"), ("b", -50, 42, -8, 1.15, "cot_w2", "cot_r1"), ("c", -58, 34, 20, 0.95, "cot_w1", "cot_r3"),
-                                            ("d", -46, 52, 4, 1.0, "cot_w3", "cot_r2"), ("e", -66, 46, -14, 1.2, "cot_w1", "cot_r1"), ("f", -34, 46, 28, 0.9, "cot_w2", "cot_r3"),
+    for tag, x, y, yaw, s, wall, roofkey in (("a", -49, 29, 12, 1.0, "cot_w1", "cot_r2"), ("b", -50, 42, -8, 1.15, "cot_w2", "cot_r1"), ("c", -58, 34, 20, 0.95, "cot_w1", "cot_r3"),
+                                            ("d", -46, 52, 4, 1.0, "cot_w3", "cot_r2"), ("e", -66, 46, -14, 1.2, "cot_w1", "cot_r1"), ("f", -57, 57, 28, 0.9, "cot_w2", "cot_r3"),
                                             ("g", -74, 58, 6, 1.0, "cot_w1", "cot_r2"), ("h", 42, 24, -16, 1.1, "cot_w1", "cot_r1"), ("i", 54, 30, 10, 1.0, "cot_w2", "cot_r2"),
                                             ("j", 48, 40, -4, 1.15, "cot_w3", "cot_r3"), ("k", 64, 22, 18, 0.95, "cot_w1", "cot_r2"), ("l", 24, 34, 8, 0.9, "cot_w2", "cot_r1")):
         cottage(tag, x, y, yaw, s, wall, roofkey)
     # the windmill on the rise in the north-west: its sails turn
-    mx, my = -70.0, 84.0
+    mx, my = -76.0, 84.0
     mz = ground_z(mx, my) - 0.3
     cone("ENV_mill", "cot_w1", (mx, my, mz), 3.0, 1.9, 11.0)
     cone("ENV_mill_cap", "cot_r2", (mx, my, mz + 11.0), 2.5, 0.05, 3.0)
@@ -479,6 +482,8 @@ def build_land():
             x, y = cx + rnd.gauss(0, sx), cy + rnd.gauss(0, sy)
             if math.hypot(x, y) < 13 or (abs(x) < 9 and 0 < y < 36):   # not against the tower, not in the north window's view just behind it
                 continue
+            if any(math.hypot(x - lerp(a[0], b[0], u), y - lerp(a[1], b[1], u)) < 7.0 for a, b in zip(RIVER, RIVER[1:]) for u in (0.0, 0.25, 0.5, 0.75)):
+                continue                                          # nor standing in the river
             h = rnd.uniform(h0, h1)
             pines.append((x, y, h, h * rnd.uniform(0.26, 0.36)))
     for x in range(-230, 231, 20):
@@ -513,7 +518,7 @@ def build_land():
     blobs_mesh("ENV_pumpkin_leaves", "leaf_m", [((x + dx, y + dy, G + 0.25), (0.7, 0.6, 0.22)) for x, y in ((-8.4, -5.6), (-7.0, -7.6), (-10.0, -8.4), (6.8, -6.2), (5.8, -8.2))
                                                 for dx, dy in ((0.6, 0.5), (-0.7, 0.3), (0.1, -0.8))], sub=1)
     blobs_mesh("ENV_rocks", "rock", [((x, y, ground_z(x, y) + r * 0.3), (r, r * 0.8, r * 0.6)) for x, y, r in
-                                     ((-16.0, 24.0, 1.3), (-27.5, 2.0, 1.6), (-20.5, -4.0, 1.0), (-38.0, -18.0, 1.8), (-26.0, 46.0, 1.4), (-14.5, 40.0, 1.0))], sub=1, lumpy=0.2, seed=5)
+                                     ((-33.0, 30.0, 1.3), (-45.5, 9.0, 1.6), (-42.5, -8.0, 1.0), (-38.0, 60.0, 1.8), (-30.0, 70.0, 1.4), (-44.5, 44.0, 1.0), (-36.5, 24.0, 0.7), (-40.2, 6.0, 0.6))], sub=1, lumpy=0.2, seed=5)
     wool, heads = [], []
     for x, y in ((52, 56), (56, 52), (60, 58), (64, 51), (49, 50), (58, 63), (67, 57), (-84, 40), (-88, 46), (-80, 46)):
         z = ground_z(x, y)
@@ -542,6 +547,6 @@ def dress_outside():
     top.rotation_euler = (D(28), 0, D(SUN_AZ + 90))
     only = bpy.data.collections.new("LL_outside_trees")
     for o in sc.objects:
-        if o.type == 'MESH' and o.name.startswith(("ENV_canopy3_t", "ENV_canopy3_o", "ENV_far_trunk", "ENV_otrunk", "ENV_pumpkin", "ENV_meadow_fl", "ENV_meadow_yellow")):
+        if o.type == 'MESH' and o.name.startswith(("ENV_canopy3_t", "ENV_canopy3_o", "ENV_canopy3_s", "ENV_far_trunk", "ENV_otrunk", "ENV_pumpkin", "ENV_meadow_fl", "ENV_meadow_yellow")):
             only.objects.link(o)
     top.light_linking.receiver_collection = only

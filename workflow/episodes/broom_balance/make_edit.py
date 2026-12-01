@@ -2,14 +2,17 @@
 """Write edit.json for FILM V2 of "Why Is A Broom Easier To Balance Upside Down?" from film_plan.py, after joining the
 rendered pieces into the groups the edit cuts between.   (run with workflow/.venv/bin/python; film v1's: make_edit_v1.py)
 
-Usage: make_edit.py [out-name.mp4] [clip version]     then:  python ../../scripts/episode_edit.py episodes/broom_balance
+Usage: make_edit.py [out-name.mp4] [clip version] [base version]     then:  python ../../scripts/episode_edit.py episodes/broom_balance
+A piece that was not rendered again in [clip version] is taken from [base version] (default v2), so a cut can be made
+after re-rendering only some pieces (film v3, 2026-12-01: only c01). The groups and the hook are always made new.
 
 What it does:
   1. Joins each group's pieces (clips3d/<piece>-3d-<ver>.mp4) into clips3d/<group>-3d-<ver>.mp4. A Narrator line can run
      across the cuts inside a group; no sound runs across a cut between groups.
-  2. Lays the hook over the first group: "What if you balanced a broom upside down?" at the top, white serif, soft
-     shadow, no outline (anime energy layer, section 6). It goes on here, after Blender's brush pass, so the brush
-     filter never touches it. HOOK_UNTIL = how long it stays.
+  2. Lays the hook over the first group: "What if you balanced a broom upside down?" at the top, in the captions' own
+     look: Rammetto One, white, orange outline (Elaine, 2026-12-01: "can we make it rammento font with that orange
+     border so basically the same as the captions"; films v1 and v2 had it in a white serif with a soft shadow). It
+     goes on here, after Blender's brush pass, so the brush filter never touches it. HOOK_UNTIL = how long it stays.
   3. Writes edit.json: Bram's takes (audio/bram/edit), caption times from each take's own word times, this film's
      sounds (audio/sfx2), the music.
 It stops if two lines are closer than MIN_PAUSE (0.25 s: Elaine, 2026-11-30), if a line or a sound would end less
@@ -25,12 +28,14 @@ from film_plan import GROUPS, DUR, GDUR, FPS, LINE, WORDS, T_EX01, T_B04, T_D05 
 from PIL import Image, ImageDraw, ImageFont, ImageFilter                   # noqa: E402
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "broom-film-v2.mp4"
-VER = sys.argv[2] if len(sys.argv) > 2 else "v2"
+VER = sys.argv[2] if len(sys.argv) > 2 and not sys.argv[2].startswith("--") else "v2"
+BASE = sys.argv[3] if len(sys.argv) > 3 and not sys.argv[3].startswith("--") else "v2"
 MIN_PAUSE = 0.25
 MUSIC = {"file": "Wicked Plan.mp3", "start": 0.38, "gain": 0.075}
 VOICE_DIR, SFX_DIR, CLIPS = "audio/bram/edit", "audio/sfx2", HERE / "clips3d"
 HOOK = ["What if you balanced", "a broom upside down?"]
-HOOK_FONT = "/System/Library/Fonts/Supplemental/Georgia Bold.ttf"
+HOOK_FONT = str(HERE.parents[1] / "assets" / "fonts" / "RammettoOne-Regular.ttf")     # the captions' font (scripts/episode_edit.py)
+HOOK_SIZE, HOOK_STROKE, HOOK_FILL, HOOK_EDGE = 66, 8, "#FFFFFF", "#F07B2A"          # captions: 105 px with a 12 px outline. Rammetto is wide: two full lines fit the frame at 66 px, outline in proportion
 HOOK_UNTIL = GDUR["g01"]                                                    # seconds; it is on for the whole first group
 SQ1, SQ2 = ("squeaks-tiny.mp3", 1.08, 1.19), ("squeaks-tiny.mp3", 1.64, 1.76)
 K1, C02, C03, K2, C10, K3 = DUR["k1"], DUR["c02"], DUR["c03"], DUR["k2"], DUR["c10"], DUR["k3"]
@@ -79,18 +84,18 @@ def dur(p):
 
 
 def hook_png(path, w=1080, h=1920):
-    """The hook, white Georgia Bold with a soft shadow, two lines centred near the top (clear of the platform's own bar)."""
-    font = ImageFont.truetype(HOOK_FONT, 70)
-    sh = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    d = ImageDraw.Draw(sh)
-    y0, step = 232, 90
+    """The hook in the captions' look (Rammetto One, white, orange outline), two lines centred near the top, clear of
+    the platform's own bar."""
+    font = ImageFont.truetype(HOOK_FONT, HOOK_SIZE)
+    wide = max(font.getlength(line) for line in HOOK) + 2 * HOOK_STROKE
+    if wide > w - 60:
+        sys.exit(f"the hook is {wide:.0f} px wide; the frame is {w}")
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    y0, step = 238, 94
     for i, line in enumerate(HOOK):
-        d.text((w // 2, y0 + i * step + 5), line, font=font, fill=(20, 10, 40, 190), anchor="mm")
-    sh = sh.filter(ImageFilter.GaussianBlur(9))
-    d = ImageDraw.Draw(sh)
-    for i, line in enumerate(HOOK):
-        d.text((w // 2, y0 + i * step), line, font=font, fill=(255, 255, 255, 255), anchor="mm")
-    sh.save(path)
+        d.text((w // 2, y0 + i * step), line, font=font, fill=HOOK_FILL, anchor="mm", stroke_width=HOOK_STROKE, stroke_fill=HOOK_EDGE)
+    im.save(path)
 
 
 def build_groups():
@@ -98,6 +103,7 @@ def build_groups():
     for g, pieces, _ in GROUPS:
         out = CLIPS / f"{g}-3d-{VER}.mp4"
         srcs = [CLIPS / f"{p}-3d-{VER}.mp4" for p in pieces]
+        srcs = [s if s.exists() else CLIPS / s.name.replace(f"-3d-{VER}.mp4", f"-3d-{BASE}.mp4") for s in srcs]
         missing = [s.name for s in srcs if not s.exists()]
         if missing:
             sys.exit(f"not rendered yet: {missing}")
@@ -116,7 +122,7 @@ def build_groups():
         else:
             fc += ";[vc]null[vo]"
         subprocess.run(cmd + ["-filter_complex", fc, "-map", "[vo]", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "12", str(out)], check=True)
-        print(f"joined {g}: {' + '.join(pieces)} = {dur(out):.2f} s (planned {GDUR[g]:.2f})")
+        print(f"joined {g}: {' + '.join(s.stem.replace('-3d-', ' ') for s in srcs)} = {dur(out):.2f} s (planned {GDUR[g]:.2f})")
 
 
 def heard_words(take):

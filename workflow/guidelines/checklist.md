@@ -1166,8 +1166,9 @@ Check these on every explanation film:
   one held in an extreme close-up for 8 to 12 frames?
 - [ ] Snap-to cards: impact burst used once or twice at most; glow card sparkles and hearts flat 2D while Sol's own
   sparkles are 3D; spotlight shadows plum-indigo, not black; Sol toon-shaded with his rim light on every card?
-- [ ] Is there a short "What if ___?" hook at the top in a white serif with a soft shadow and no outline? If there is
-  a counter on the left, does it tick up to an absurdly big last number?
+- [ ] Is there a short "What if ___?" hook at the top, in the captions' look (Rammetto One, white, orange outline;
+  her change of 2026-12-01, it was a white serif before)? If there is a counter on the left, does it tick up to an
+  absurdly big last number?
 - [ ] Was all text added after the Kuwahara pass, and is it clear of the captions and of Sol's face?
 - [ ] Is the Narrator calm and deadpan through every hype beat?
 - [ ] No outlines, no mouth, no 3D motion blur, no AI video pass, no pure black shadows?
@@ -1181,7 +1182,8 @@ Open, asked 2026-11-30, with the answer being worked to until she replies (detai
 3. Shock eyes "with tiny pupils" and smug eyes "closed in upward curves": new eye shapes, or the ones in the eyes
    model (plain rings; her "half eye turned 180")? Working answer: the model's shapes.
 4. Do the spoken-word captions stay Rammetto One with the orange outline while the hook and counter are serif?
-   Working answer: yes.
+   ANSWERED for the hook, 2026-12-01: the hook is in the captions' look too ("basically the same as the captions").
+   Still open for the counter; ask when a film first has one.
 
 ## Redo of the broom ("hat") film: backgrounds and the floating broom (Elaine, 2026-11-30)
 
@@ -1292,6 +1294,14 @@ page and were added (her words, with the rule on the rules page):
 - [ ] Does he ever jump from one place to another between two poses? Each move in a chain must have arrived before
   the next one starts (plan with `move_time()`).
 
+## What goes to GitHub (Elaine, 2026-12-01)
+
+- **Her words:** "can we change the github thing so like now it only records like theguideline or like main files
+  needed unless i need to push th other ones?" Claude's reading: lasting. Set up in the root `.gitignore` (the list
+  of what is recorded is at its end); the rule is in current-rules.md, section 7.
+- [ ] Before a commit: does it hold only main files (guidelines, instructions, config, scripts, shared assets and
+  kit), plus whatever she asked to push this time? No episode folder added without her asking, and never an export.
+
 ## Broom film v2, final-cut audit (reviewer findings, 2026-12-01; not Elaine's words)
 
 - [ ] Any hard shadow edge across Sol's face or belly (the edge of a sun patch, a leaf shadow)? Look at a full-size
@@ -1302,3 +1312,29 @@ page and were added (her words, with the rule on the rules page):
 - [ ] Is a background Sol standing right behind the hero's arm or hat?
 - [ ] Does any caption sit on the one thing the shot is about (the broom's foot on his arm)?
 - [ ] Was the draft rendered and reviewed again after the last fix, before the full render?
+
+## Broom film v2, first shot and title (Elaine, 2026-12-01)
+
+- **Her words, on the opening shot (the tower from outside):** "the first shot stil looks super bland lets add more
+  stuff around like vines on the tower and shi ... this is too bland and its weird loooking", and "for the background
+  can we add like actual shit like mountains, trees, like things to cover all the blank space".
+- **Her words, on the hook:** "i rly like the title but can we make it rammento font with that orange border so
+  basically the same as the captions".
+- Claude's reading: both lasting. The rules are in current-rules.md, sections 3 ("No blank space, outside as well as
+  inside") and 6 (the hook).
+- [ ] First frame of the film, as a still: is every part of it filled with something (a dressed building, land with
+  mountains, trees, houses, water; clouds in the sky), with no large patch of one flat colour?
+- [ ] Is the building itself dressed (vines, flowers, lit windows, things on the roof), not a bare shape?
+- [ ] Is the hook in Rammetto One, white, with the orange outline, and inside the frame's width?
+- [ ] *(working practice)* Does the dressing added outside leave the light inside as it was (no new shadows through
+  the windows, nothing hanging in a window's opening)?
+- [ ] *(working practice)* If only the first piece was re-rendered with a new outside, do the later shots' windows
+  still show the old view? Say so when showing the cut.
+
+## Uploading: no caption check (Elaine, 2026-12-01)
+
+- **Her words:** "wait can we change rule now that i dont look at caption i just immediately accept". Claude's
+  reading: lasting; it drops only the step of showing her the caption (current-rules.md, section 10).
+- [ ] Did she ask for this upload? Then post with the sheet's Description as the caption without waiting, and tell
+  her afterwards with the link.
+- [ ] Checked first that it is not already posted, and read the post back afterwards?

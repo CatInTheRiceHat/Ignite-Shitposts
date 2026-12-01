@@ -67,3 +67,39 @@ workflow/episodes/wet_shirt/refs/
 
 # Downloaded CC0 materials and sky (workflow/assets/pbr/fetch_pbr.py gets them again)
 workflow/assets/pbr/*/
+
+# ---------------------------------------------------------------------------------------------------------------
+# Only the main files are recorded (Elaine, 2026-12-01: "can we change the github thing so like now it only records
+# like theguideline or like main files needed unless i need to push th other ones?").
+# Recorded by default: the instruction pages, guidelines, config, scripts, templates, tests, the shared assets (Sol,
+# his moves, fonts, sounds) and the shared scene kit. Everything else that is NEW stays on this Mac: episode folders,
+# and anything not listed here. To record one of the others when she asks:  git add -f <path>
+# Files that were already recorded before this rule stay recorded (git keeps following them).
+# Keep this block at the END of the file, and keep the export rules above: they still apply inside the allowed folders.
+/*
+!/.gitignore
+!/CLAUDE.md
+!/AGENTS.md
+!/README.md
+!/.claude/
+/.claude/*
+!/.claude/hooks/
+!/.claude/settings.json
+!/workflow/
+/workflow/*
+!/workflow/.gitignore
+!/workflow/*.md
+!/workflow/guidelines/
+!/workflow/config/
+!/workflow/scripts/
+!/workflow/templates/
+!/workflow/tests/
+!/workflow/assets/
+!/workflow/episodes/
+# Episodes: nothing new inside an episode folder is recorded ...
+/workflow/episodes/*/*
+# ... but the scene kit every 3D film and Sol's moves load (rig.py, base.py, street3.py), and not its render logs.
+!/workflow/episodes/wet_shirt/scene3d/
+/workflow/episodes/wet_shirt/scene3d/*
+!/workflow/episodes/wet_shirt/scene3d/*.py
+!/workflow/episodes/wet_shirt/scene3d/*.sh

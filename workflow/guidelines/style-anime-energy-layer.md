@@ -62,6 +62,9 @@ On every card, Sol keeps his toon shading and rim light, so he still looks like 
 ## 6. On-screen text
 
 - **Hook at the top:** a short "What if ___?" question in a clean white serif with a soft shadow (no outline).
+  [Changed by Elaine on 2026-12-01, after seeing it in the broom film v2: "i rly like the title but can we make it
+  rammento font with that orange border so basically the same as the captions". The hook is now Rammetto One, white,
+  with the captions' orange outline. She has not said whether the counter changes as well.]
 - **Optional running counter** on the left: a small serif label with a bigger number under it, ticking up as things get worse, for example "Tabs Open", "Hours Until Deadline" or "Sols in the Group Project". The last number should be absurdly big. This is the hook that keeps people watching to the end.
 - Add all text **after** the Kuwahara pass (composite it last or add it in the edit), so the brush filter never touches it. This follows the text protection rule.
 
@@ -136,8 +139,9 @@ On every card, Sol keeps his toon shading and rim light, so he still looks like 
 - Several shots in one rendered piece: the camera cuts inside the piece (`CUTS` in `film_plan.py`), and pieces are
   joined into groups for the edit (`make_edit.py`), so a Narrator line can run across the fast cuts while no sound
   crosses a cut between groups.
-- The hook: `make_edit.py` lays it over the first group after the render. *(my choice, hers to change)* Georgia Bold,
-  white, 70 px at 1080 wide, two centred lines near the top with a soft blurred shadow, on for the opening group only
-  (about 4.6 s) so it never covers the prop later.
+- The hook: `make_edit.py` lays it over the first group after the render, two centred lines near the top, on for the
+  opening group only (about 4.6 s) so it never covers the prop later. Films v1 and v2 had it in Georgia Bold, white,
+  70 px, with a soft blurred shadow *(my choice)*; from film v3 it is Rammetto One, white, 66 px with an 8 px orange
+  outline (her change, above).
 
 **Still not built:** the whip-pan streak smear, the running counter.

@@ -14,6 +14,17 @@ Status 2026-12-01: FILM V2 CUT. renders/broom-film-v2.mp4 (50.92 s, full quality
   RENDERED (c01, c05, c07, c08, k1, c11; about 30 minutes): scene3d/clips.py, tower.py and tower_life.py are now ahead
   of the rendered cut. The code that made broom-film-v2.mp4 is kept as scene3d/*_v2_rendered.py. Also saved as
   completed/"Why Is A Broom Easier To Balance Upside Down? (v2).mp4" (the first film there is untouched).
+Status 2026-12-01 (later): FILM V3 CUT, after Elaine saw v2 ("ooh this fire ok the first shot stil looks super bland
+  lets add more stuff around like vines on the tower ... this is too bland and its weird loooking ... i rly like the
+  title but can we make it rammento font with that orange border so basically the same as the captions ... for the
+  background can we add like actual shit like mountains, trees, like things to cover all the blank space").
+  Done: scene3d/tower_outside.py dresses the outside of the tower and the land round it (OUTSIDE=0 is the v2 look);
+  the fly-in starts a little further out; the hook is Rammetto One, white, orange outline (make_edit.py). ONLY c01 was
+  rendered again (clips3d/c01-3d-v3.mp4; it also has the fix for the shadow line across his face); every other piece in
+  the v3 cut is the v2 render (make_edit.py takes a piece from v2 when there is no v3 of it). So the windows in the
+  later shots still show the OLD view outside, and the other five fixed pieces (c05, c07, c08, k1, c11) are still not
+  rendered. v2's edit is kept as edit_v2.json. Still WAITING FOR ELAINE on the reaction lines, the meme clips and the
+  re-render of the rest. Nothing here is approved.
 What changed from script V2 (kept whole as script_v2_neon.txt; film v1 is renders/broom-film-v1b.mp4):
   - Narrator: Bram, not Arthur ("can we change arthur to bram now"). Same eight lines, word for word. Line 04 is
     written "Good heavens Sol." without capitals or its comma: the anime layer asks for a calm, deadpan Narrator

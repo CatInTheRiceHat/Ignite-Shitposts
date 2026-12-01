@@ -374,6 +374,19 @@ making the candle episode, not preferences she stated. The dated history behind 
   nothing in it moves, restage or dress it. The older limits still hold: the movement stays off the line behind Sol's
   face, his prop and the thing being explained (section 4, "Cuts and backgrounds"), it is softer and slower than he
   is, and the science close-ups stay easy to read.
+- **No blank space, outside as well as inside.** Elaine, 2026-12-01, on the first shot of the broom film v2 (the
+  tower seen from outside, on the way in through its window): "the first shot stil looks super bland lets add more
+  stuff around like vines on the tower and shi ... this is too bland and its weird loooking", and "for the
+  background can we add like actual shit like mountains, trees, like things to cover all the blank space".
+  *(my reading)* The opening shot of a place is judged like any other shot, and harder, because it is the first thing
+  seen. The building is dressed (vines and flowers up the walls, lit windows, a roof with things on it), the land
+  round it is a real place (mountains on the horizon, woods, a village, a river, fields, a path), and no large patch
+  of one flat colour is left in the frame: not bare ground, not empty sky, not a bare wall. Look at the first frame
+  as a still before rendering and name what fills each part of it. First built in the broom film v3:
+  `episodes/broom_balance/scene3d/tower_outside.py`. *(working practice from building it)* Dressing added outside
+  throws no shadows and stays out of the window openings, so the light inside does not change. Seen from above under a
+  low sun, toon-shaded tree tops fall into the shadow step and go navy: give them their own high, shadowless sun
+  (light linking). A river close to the camera on flat-coloured ground reads as a ramp: keep it thin and far off.
 - **"make it stimulating ... and cute".** Add small delightful extras where they fit the scene. Her
   example: "floating sols in the background with space helmets ... during the space sequence".
 - **Space helmets leave his legs out.** Floating Sols "need to have their legs hanging out so theyre
@@ -653,13 +666,18 @@ Props must behave like real objects. Each rule below came from a clip she sent b
   the same frame; trim the audio to the video length.
 - **Captions:** Rammetto One, 105 px at 1080p, white with a 12 px orange (#F07B2A) outline.
 - **A hook and a counter on screen** (the anime energy layer, Elaine, 2026-11-30;
-  `guidelines/style-anime-energy-layer.md`, section 6). At the top, a short "What if ___?" question "in a clean white
-  serif with a soft shadow (no outline)". Optionally, on the left, a running counter: "a small serif label with a
+  `guidelines/style-anime-energy-layer.md`, section 6). At the top, a short "What if ___?" question. **Its look
+  changed on 2026-12-01:** seeing it in the broom film v2 she said "i rly like the title but can we make it rammento
+  font with that orange border so basically the same as the captions". So the hook is Rammetto One, white, with the
+  orange #F07B2A outline, like the captions; this replaces her sheet's "clean white serif with a soft shadow (no
+  outline)" for the hook. *(my reading)* Rammetto is wide, so a two-line hook is smaller than the captions (66 px
+  with an 8 px outline at 1080 wide in the broom film; captions are 105 and 12); the font, colours and proportions
+  are the captions'. She has not said whether the counter changes too: ask when a film first has one. Optionally, on the left, a running counter: "a small serif label with a
   bigger number under it, ticking up as things get worse" ("Tabs Open", "Hours Until Deadline", "Sols in the Group
   Project"); "the last number should be absurdly big. This is the hook that keeps people watching to the end." All
   text goes on after the Kuwahara pass (composited last, or added in the edit). *(my reading)* The spoken-word
-  captions above keep their font and orange outline; the serif is for the hook and the counter only, and neither may
-  sit on the caption band or on Sol's face. No serif font has been chosen yet.
+  captions above keep their font and orange outline; neither the hook nor the counter may sit on the caption band or
+  on Sol's face.
 
 ## 7. How she wants the work done
 
@@ -685,6 +703,14 @@ Props must behave like real objects. Each rule below came from a clip she sent b
 - **When she sends a clip back, regenerate that clip** with the fix in the skeleton and the prompt:
   "regenerate the clip but without the mouth in the prompt and the 3d preview".
 - **Keep everything.** Version new files; never overwrite earlier takes, cuts or the approved Sol.
+- **GitHub records only the main files.** "can we change the github thing so like now it only records like
+  theguideline or like main files needed unless i need to push th other ones?" (2026-12-01). The root `.gitignore`
+  now lists what is recorded: the instruction pages, these guidelines, `config/`, `scripts/`, `templates/`, `tests/`,
+  `assets/` (Sol, his moves, fonts, sounds) and the shared scene kit (`episodes/wet_shirt/scene3d/*.py`). Anything
+  else that is new stays on her Mac: a new episode's folder, its script, plan and scene files included. *(working
+  practice)* Record one of the others only when she asks, with `git add -f <path>`, and never an export (video,
+  audio, renders, frames: they stay private whatever she asks for in passing; check with her first). Files that
+  were on GitHub before this rule are still followed by git until she says to take them off.
 - **Never record an approval she did not give.** Two things are approved: the 3D Sol model (2026-11-25) and the
   separate-eyes version of it with its expressions and emotion bounce (2026-11-26). No clip or cut is. About candle cut v6
   she said "the rest is good" after asking for one last change; no clip or cut is formally approved.
@@ -1133,10 +1159,14 @@ Elaine, 2026-11-26.
   `status`) before making the video public. Instagram: `INSTAGRAM_POST_IG_USER_MEDIA` (`video_file`,
   `media_type` REELS, caption = the same description) then `INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH`. Build the
   payload in Python so the caption is not wrapped in quotes. Instagram captions cannot be changed through
-  the connector after posting. Posting publicly needs her go-ahead. Then set Status "Done" (rule above).
-- **Show her the caption before posting.** "wait before u post ... can i take a look at caption" (Elaine, 2026-11-26,
-  the ad's Instagram Reel). Write the caption, show it to her, and post only after she says so. The sheet's
-  Description cell is the caption.
+  the connector after posting. Her asking for the upload is the go-ahead for Instagram (rule below); making a YouTube
+  video public still needs her word. Then set Status "Done" (rule above).
+- **No caption check any more** (Elaine, 2026-12-01, when shown the broom film's caption and asked for a go: "wait
+  can we change rule now that i dont look at caption i just immediately accept"). When she asks for an upload, post
+  straight away with the sheet's Description cell as the caption, then tell her what went up, with the link. This
+  replaces the rule of 2026-11-26 ("wait before u post ... can i take a look at caption"), under which every caption
+  was shown first. *(my reading)* Only the caption step is dropped: she still has to ask for the upload, and
+  YouTube's private-first step above stays until she says otherwise.
 - **Use her Music cell if it is filled in**; otherwise pick a song from `assets/music/` and write it back.
 - **Do not reuse a song.** "can we change the music as well thats why the spreadsheet exists" (2026-11-26, when the
   stress ad came with the coffee episode's song). *(my reading of it)* Before picking, read the Music column of both

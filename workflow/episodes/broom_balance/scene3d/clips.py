@@ -96,7 +96,7 @@ def clipc01():
     cam = build_cam(22, fstop=2.4)
     cd = lens_track()
     brushwork()
-    PTS = [(2.7, -19.5, 8.4), (0.78, -7.3, 3.25), (0.12, -3.60, 1.55), (0.02, -2.80, 1.08), (0.06, -2.45, 0.86)]   # film v3: it starts further out (was 1.5, -13, 6), so the land round the tower is in the opening frames
+    PTS = [(2.2, -16.5, 7.4), (0.78, -7.3, 3.25), (0.12, -3.60, 1.55), (0.02, -2.80, 1.08), (0.06, -2.45, 0.86)]   # film v3: it starts a little further out (was 1.5, -13, 6), so the land round the tower is in the opening frames
     L0, CUT = LINE["c01"], cut_t("c01", 1)
     T_EX = T_EX01                                                 # film_plan.py: "broom?" has landed
     T_HERO = CUT + 0.77
