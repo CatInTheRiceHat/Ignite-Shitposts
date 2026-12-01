@@ -12,6 +12,7 @@ Usage (run with workflow/.venv/bin/python):
   check_narration.py --words take.wav                                     print each word with its start and end time
 It prints PASS/FAIL per file and exits 1 on any FAIL. A FAIL means the words differ: listen before using the take.
 Whisper mishears now and then, so read the transcript it prints rather than trusting PASS/FAIL blindly.
+Tone tags in square brackets ("[sarcastic] Oh yeah.") are dropped from the expected text before comparing.
 """
 import argparse, json, pathlib, re, subprocess, sys
 import numpy as np
@@ -39,6 +40,7 @@ def words(path):
 
 
 def norm(text):
+    text = re.sub(r"\[[^\]]*\]", " ", text)          # a tone tag such as [sarcastic] is sent to the voice but never spoken (Elaine, 2026-12-01)
     return re.sub(r"[^a-z0-9' ]", " ", text.lower().replace("’", "'")).split()
 
 

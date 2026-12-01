@@ -78,13 +78,13 @@ successful decode do not themselves establish visual correctness.
    `render <episode> --draft` exports actual downloaded media with provisional
    timing to a clearly named draft MP4; it still requires every clip and take.
 
-Arthur's exact preset ID and Sol's exact custom element ID are verified in
+The Narrator's exact preset ID (Bram from 2026-11-30, Arthur before) and Sol's exact custom element ID are verified in
 `config/voices.json`. No Cub substitution or accelerated speech is used in
 new skits. The `generate ... --shot A-B` command below is specifically the
 preserved calculus Flow integration; skit generation uses Codex's Higgsfield
 connection.
 
-New two-voice skits use **Arthur** as the off-screen Narrator and the user's
+New two-voice skits use **Bram** (Arthur until 2026-11-30) as the off-screen Narrator and the user's
 **Higgsfield custom voice Sol** for Sol. The [shared voice cast](config/voices.json)
 stores the exact custom voice ID and `voice_type: element`. Use that saved
 pair for Sol's dialogue. Keep speech at the provider's normal rate and 1x

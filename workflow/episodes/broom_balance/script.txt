@@ -1,0 +1,217 @@
+BROOM BALANCE. SCRIPT V3 (FILM V2), shot plan rewritten by Claude (Fable), 2026-11-30. Narration unchanged.
+
+Status 2026-11-30: REDO ASKED FOR BY ELAINE. "can we redo the hat short"; "the broom is also like floating on sol's hand
+  which doesnt make sense"; "shit is super boring when the background doesnt have stuff going on"; "please just
+  regenerate the video but with the new 2.5 guidelines". Read as: the same film (topic, tower, hat, the eight lines she
+  gave the go for on 2026-11-29), made again under the 2.5D sheet and the anime energy layer she pasted the same
+  evening. NOT APPROVED: no cut of this film is.
+Status 2026-12-01: FILM V2 CUT. renders/broom-film-v2.mp4 (50.92 s, full quality, all 14 pieces rendered once). Two
+  half-size drafts came first (d3 audited by three reviewers, d4 after the fixes); the finished cut's own audit is
+  renders/broom-film-v2-audit.md. Still with the eight lines recorded on 2026-11-30. WAITING FOR ELAINE on (a) the
+  reaction lines rewritten in the baffled-friend voice (shown to her, no go yet, nothing recorded) and (b) the meme
+  sound clips. If she approves new lines, only c01, c04 and c05 are re-timed and re-rendered.
+  The cut's audit (three reviewers): 38 of 56 sheets PASS. Six pieces have fixes WRITTEN AND CHECKED ON STILLS BUT NOT
+  RENDERED (c01, c05, c07, c08, k1, c11; about 30 minutes): scene3d/clips.py, tower.py and tower_life.py are now ahead
+  of the rendered cut. The code that made broom-film-v2.mp4 is kept as scene3d/*_v2_rendered.py. Also saved as
+  completed/"Why Is A Broom Easier To Balance Upside Down? (v2).mp4" (the first film there is untouched).
+What changed from script V2 (kept whole as script_v2_neon.txt; film v1 is renders/broom-film-v1b.mp4):
+  - Narrator: Bram, not Arthur ("can we change arthur to bram now"). Same eight lines, word for word. Line 04 is
+    written "Good heavens Sol." without capitals or its comma: the anime layer asks for a calm, deadpan Narrator
+    while the picture goes big, and she asked for short lines with no commas ("try putting the short voicelines without
+    commas"; her example wording was withdrawn as not age-appropriate). His takes are 32.6 s in all; he reads about 3 words a second.
+  - Gap between back-to-back lines: 0.25 s ("can we chop that to 0.25"). Longer silences are only where the picture
+    has a beat of its own (the crash, the flip, the second broom landing, the nods).
+  - 24 shots, not 10: cozy shots of 2 to 3 s, hype shots of about 1 to 1.5 s, cut on the impact frame.
+  - Three hype beats, each bigger and dumber than the last, each on a snap-to graphic card:
+      1. SPOTLIGHT (s03-s04): a dramatic entrance for something dumb. He tosses the broom head-down onto his arm.
+      2. IMPACT BURST (s07): the crash. Two white frames, blue speed lines, ring eyes filling the frame.
+      3. GLOW CARD (s22): he thinks he has won. Golden rays, sparkles, hearts. Then the broom leaves (s23-s24).
+    About 12 of the 51 seconds are hype; the science (s11 to s20) stays in the cozy tower with a steady camera.
+  - The hook on screen for the opening 4.6 s: "What if you balanced a broom upside down?" (white serif, soft
+    shadow, top of frame; added after the brush pass). No counter: nothing in this story counts up.
+  - The broom stands ON his arm: wherever it is balanced, its foot is pressed into the real top of his arm nub,
+    the arm held out and a little forward so the nub is seen under it; s11 is a medium shot of exactly that. The
+    conclusion (s18 to s20) is now said with the broom balanced on his arm, not planted on the floor beside him.
+  - The tower is alive: a second arched window in the north wall behind him (evening sky, clouds drifting, birds
+    crossing, tree tops swaying, a pale moon, a far lit tower), leaf shadows moving in the sunbeam, jar lanterns
+    swinging from the ceiling, fireflies, steam off the cauldron, a bookcase of coloured books, a third tiny Sol
+    sweeping. The two tiny Sols from v1 are still stirring and reading.
+  - Music (as v1): "Wicked Plan" from assets/music/.
+Total 50.92 s, 97 spoken words. One minute at most: yes.
+
+==============================================================================
+WHY IS A BROOM EASIER TO BALANCE UPSIDE DOWN?  (NARRATOR ONLY, INTERACTIVE)
+------------------------------------------------------------------------------
+DIALOGUE AND WHAT SOL DOES (read this first)
+------------------------------------------------------------------------------
+HOOK ON SCREEN (0 to 4.6 s): What if you balanced a broom upside down?
+
+s01  The camera flies in from high outside the tower, through the open south window, down onto Sol on the rug,
+       proud in his witch hat (SMUG). Behind him the north window: sky, clouds, birds.
+     Narrator: "Does that hat come with a broom?"
+       He looks up at the voice, rolls his eyes up at his own brim on "hat", lights up on "broom?" (EXCITED).
+s02  Low, from the floor: he scurries to the broom leaning on the workbench and plants himself in front of it,
+       arms up (DETERMINED).
+s03  SPOTLIGHT. The room is gone: dark plum, one warm cone of light. Low hero shot. He holds dead still beside
+       the broom, dips, and tosses it up; it lands standing head-DOWN on the tip of his out-held arm and he snaps
+       into a hero pose, leaning into the lens (SMUG).
+s04  His eyes fill the frame (DETERMINED). They slide toward the broom as it starts to quiver (NERVOUS).
+s05  The tower again, over his shoulder, up the bare handle quivering against the beam and the jars. It lurches.
+s06  Riding the handle's tip down into the stack of books. The last frame is the one flat impact frame.
+s07  IMPACT BURST. Two white frames; flat blue, white speed lines. Sol SHOCKED, stretched tall, arms flung up, the
+       camera shaking; then a snap onto his ring eyes, held.
+s08  The tower, quiet. From under the workbench: the broom and a book on the planks, the last book sliding off and
+       thumping down in a puff of dust. Sol frozen.
+     Narrator: "Good heavens Sol."   (flat; written without its comma so Bram says it in one breath)
+       The indigo drops off him on a bounce and he peeks at the mess (BASHFUL).
+s09  Medium on Sol, the north window behind him. He looks up and listens.
+     Narrator: "Try putting the heavy end up."
+       On "end" his face sets (DETERMINED).
+s10  Low, from beside the window, the camera travelling with him: he scurries round to the straw end, gets his arm
+       under the bundle and heaves; the broom rides up on his arm, leaves the planks off the top of the heave, and
+       comes down standing on the tip of his out-held arm, heavy end up.
+s11  Medium, a little low: Sol, his out-held arm, and the foot of the broom standing on it (sparkle eyes).
+     Narrator: "Balancing is just catching: it starts to lean and you slide back under it before it falls."
+s12  Elaine's shot: riding the top of the broom, looking straight down at him (AWE). On "it starts to lean" the top
+       drifts away over the rug and he is left off to one side; on "you slide back under it" he scurries back under us.
+s13  Low and close, from the side his broom arm is on: his feet scurrying under a second, smaller lean on "before
+       it falls." (HAPPY). The bookcase and the sweeping tiny Sol are behind him.
+s14  Medium on Sol, facing us, an arm out each way and a broom standing on the planks against the tip of each: head
+       UP on screen left, head DOWN on screen right. He looks at one, then the other, then up.
+     Narrator: "Gravity pulls just as hard on both, but a low weight falls a short way and tips fast."
+s15  Wide, low and steady. On "but" he drops both arms and scurries back and to the left, clear of both. In slow
+       motion the head-down broom is flat on the planks while the head-up one is only half way over; it lands a
+       second later, in front of it. A short gold arc for the low
+       head, a long one for the high head.
+s16  Over his shoulder, up the tall handle to the head against the beam and the jars: it drifts across the ceiling,
+       a long gold arc drawn after it.
+     Narrator: "Up high, it swings a longer arc so it tips slowly."
+s17  Front three-quarter, low. The idea lands with a small snap zoom (IDEA, the bulb); he slides under the lean
+       without hurry (JOY, flowers).
+s18  Eye level, medium close, easing in; the broom stands on his out-held arm. He looks up and listens, with one
+       glance up the broom on "heavy end on top".
+     Narrator: "A broom balances best with the heavy end on top because a high weight tips slowly so you can catch it."
+s19  Low, from the floor, looking up the whole broom to its head drifting slowly against the jars ("because a high
+       weight tips slowly").
+s20  Front medium. "so you can catch it": one easy step and he is back under it. When the line is over he nods
+       twice, and only then the pleased face (HAPPY).
+s21  From the window, looking in: Sol in the evening light, the broom on his arm, the north window behind him.
+     Narrator: "Next time you balance one, keep the heavy end up so it stays put."
+       He listens, looks up the broom on "heavy end up", and starts to look very pleased with himself.
+s22  GLOW CARD on "so it stays put": golden rays, sparkles and hearts drifting up. Low hero shot. He holds, then snaps
+       chin-up into it (SMUG, his star). On "put" the broom begins to shiver on his arm.
+s23  The tower, wide, from the bench side: Sol on the left, the north window on the right. The broom lifts off his arm
+       in a ring of gold sparkles, tips over and flies side-on to us out of that window (STARTLED, a gold "!").
+s24  Cut to his ring eyes filling the frame, with a snap zoom and a shake. He holds, arm still out; then his eyes go slowly up to the voice
+       that said it would stay put. The Narrator says nothing. Cut on him; no black.
+
+------------------------------------------------------------------------------
+SHOTS AND TIMES (from film_plan.py; film seconds)
+------------------------------------------------------------------------------
+   0.00- 3.25  (3.25 s)  c01  s01 fly-in through the south window, down onto Sol
+   3.25- 4.58  (1.33 s)  c01  s02 low two-shot: Sol and the broom on the bench
+   4.58- 5.83  (1.25 s)  k1   s03 SPOTLIGHT card: low hero shot, he tosses the broom head-down onto his arm
+   5.83- 7.00  (1.17 s)  k1   s04 extreme close-up of his eyes
+   7.00- 8.50  (1.50 s)  c02  s05 over his shoulder, up the wobbling handle
+   8.50- 9.00  (0.50 s)  c03  s06 riding the handle's tip into the books; last frame is the impact frame
+   9.00- 9.67  (0.67 s)  k2   s07 IMPACT BURST card: 2 white frames, then Sol shocked on blue speed lines
+   9.67-10.42  (0.75 s)  k2   s07b snap to his ring eyes, held
+  10.42-13.62  (3.21 s)  c04  s08 from under the workbench: the mess, Sol frozen
+  13.62-15.12  (1.50 s)  c05  s09 medium on Sol listening
+  15.12-17.92  (2.79 s)  c05  s10 low: he gets under the broom and heaves it up, then hops it onto his arm
+  17.92-20.17  (2.25 s)  c06  s11 medium: the broom's foot on his arm
+  20.17-22.75  (2.58 s)  c06  s12 riding the top of the broom, looking down at him
+  22.75-24.17  (1.42 s)  c06  s13 low from the side: his feet scurry
+  24.17-26.83  (2.67 s)  c07  s14 medium: Sol between the two brooms
+  26.83-31.17  (4.33 s)  c07  s15 wide and steady: both let go, slow motion, gold arcs
+  31.17-33.75  (2.58 s)  c08  s16 over his shoulder, up the handle: the long arc
+  33.75-35.58  (1.83 s)  c08  s17 front three-quarter: the idea, then joy
+  35.58-38.88  (3.29 s)  c09  s18 medium close, easing in: he listens
+  38.88-40.88  (2.00 s)  c09  s19 low, looking up the broom
+  40.88-43.96  (3.08 s)  c09  s20 front medium: the catch, two nods, happy
+  43.96-46.92  (2.96 s)  c10  s21 from the window: proud, the broom on his arm
+  46.92-48.50  (1.58 s)  k3   s22 GLOW card: low hero shot, smug, sparkles and hearts
+  48.50-49.33  (0.83 s)  c11  s23 the broom lifts off and flies past us out of the window
+  49.33-50.92  (1.58 s)  c11  s24 snap zoom to his ring eyes, held; the end
+
+Narrator lines (film seconds, from make_edit.py --plan):
+   1.05- 2.90  "Does that hat come with a broom?"
+  11.22-12.98  "Good heavens Sol."
+  13.93-15.92  "Try putting the heavy end up."
+  17.94-23.91  "Balancing is just catching: it starts to lean and you slide back under it before it falls."
+  24.19-30.30  "Gravity pulls just as hard on both, but a low weight falls a short way and tips fast."
+  31.19-35.26  "Up high, it swings a longer arc so it tips slowly."
+  35.60-42.10  "A broom balances best with the heavy end on top because a high weight tips slowly so you can catch it."
+  43.98-48.25  "Next time you balance one, keep the heavy end up so it stays put."
+
+------------------------------------------------------------------------------
+HOW IT IS FILMED
+------------------------------------------------------------------------------
+Look: pure Blender EEVEE, 24 fps, 1080x1920, no AI video pass. Toon shading (Shader to RGB, stepped ramp), zero
+  outlines, the comic-book finish she confirmed on 2026-11-29 (deep indigo shadows with halftone dots, golden light),
+  Kuwahara brush pass and paper grain, no 3D motion blur. A warm rim on Sol in every shot, cards included.
+Motion: Sol and the props he handles on twos; cameras, lens changes, the falling brooms and anything the camera
+  rides on ones. Hold-then-snap on the hype beats (s03, s22); squash and stretch harder there than in the tower.
+Cards (scene3d/tower_life.py, stage_card): each is its own small scene with no tower in it, Sol lit as in the
+  film. SPOTLIGHT: dark plum (never black), a warm cone, its pool on the floor. IMPACT BURST: flat sky blue, white
+  speed lines redrawn every second frame, a white sheet over the lens for frames 1 and 2. GLOW: golden gradient,
+  slow rays, flat sparkles and hearts drifting up; his own star stays 3D.
+Camera: fly-in (s01); low hero shots (s02, s03, s22); extreme close-ups of his eyes at 100 mm (s04, s07, s24); over
+  the shoulder (s05, s16); riding the handle's tip (s06); from under the workbench (s08); riding the broom's top
+  (s12); low angles from the floor (s13, s19); snap zooms (s04, s07, s17, s24); impact shake (s03, s07, s24).
+  No two neighbouring shots share a framing.
+Set (scene3d/tower.py + tower_life.py): the round top room of a witch's tower. South: the tall arched window with
+  the low sun in it. North: the second arched window, behind Sol whenever he is filmed from the front. Round rug in
+  the middle; workbench and book stack east; cauldron north-east with tiny Sol A stirring; shelf of bottles and the
+  stair north-west with tiny Sol B reading; bookcase west with tiny Sol C sweeping; jar lanterns hung from the
+  ceiling; paper stars and herbs tied to the beam. No words, letters, numbers or runes anywhere.
+Sol: the approved 3D model, mouthless, matte felt; one plum witch hat with a floppy tip; nothing else worn. Marks sit
+  beside his head and inside the frame, checked on stills from each shot's own camera.
+The broom: one besom, the same model in every shot, 1.92 m; two identical copies in s14 and s15.
+
+------------------------------------------------------------------------------
+FOR THE AUDIT: PLANNED CUTS, SNAPS, FLASHES AND HOLDS (not glitches)
+------------------------------------------------------------------------------
+Every line of SHOTS AND TIMES above is a planned cut. Also planned:
+  s03  a dead hold of 8 frames, then the toss; a short camera shake when the broom lands (about 6 frames)
+  s04  snap zoom over the first 3 frames of the shot
+  s06  the last frame is a flat three-tone impact frame
+  s07  frames 1 and 2 are white; camera shake for about 7 frames; the speed lines change every 2 frames; at 0.67 s
+       a snap zoom onto his eyes, then a hold of about 18 frames with only the lines moving
+  s15  both brooms fall in slow motion on ones while Sol stays on twos
+  s17  snap zoom of about 4 frames as the bulb appears
+  s22  a hold of 6 frames, then the pose snaps in; from "put" the broom shivers fast
+  s24  a cut to a close-up with a snap zoom over 3 frames and a shake, then a long hold on his eyes (about 35 frames);
+       the film ends there
+
+------------------------------------------------------------------------------
+ACCURACY
+------------------------------------------------------------------------------
+Real physics: balancing a broom is stabilizing an inverted pendulum by sliding the support point back under
+  its centre of mass before it leans too far. Gravity's turning torque on a mass at distance L from the pivot
+  grows with L (tau = m*g*L*sin(theta)), while rotational inertia grows with L squared (I = m*L^2), so
+  angular acceleration alpha = (g/L)*sin(theta) drops as L rises and characteristic tipping time grows with
+  sqrt(L). Put plainly, gravity pulls just as hard either way, but a higher weight must swing through a longer
+  arc to tilt by the same angle, so it tips more slowly and leaves more reaction time to catch it.
+What is simplified: the script explains the effect through arc length and tipping speed rather than naming
+  torque and moment of inertia. For a real broom, the difference in tipping time between head-down and head-up
+  is modest—roughly 1.3 to 1.5 times as long—because the long wooden handle carries substantial mass of its
+  own (a short pencil compared with a full broom is the big version of the same principle), yet that modest
+  difference is still very easy to feel in your hand. Because a real broom falls in under a second either way,
+  shot s15 shows both brooms in uniform slow motion (slowed by the same factor, with head-up taking 1.4x as
+  long as head-down) so the race and both arcs read cleanly.
+What is uncertain: exact fall times in s15 depend on the modelled handle-to-head mass ratio and initial
+  ~4-deg tilt angle; key or simulate both drops at the same slow-motion scale with head-up at ~1.35x to 1.45x
+  head-down (built: 1.40x), and shot lengths follow Bram's recorded takes.
+
+------------------------------------------------------------------------------
+YOUTUBE / INSTAGRAM METADATA
+------------------------------------------------------------------------------
+TITLE:
+Why Is A Broom Easier To Balance Upside Down?
+
+DESCRIPTION:
+Why is a broom easier to balance upside down? Sol and the Narrator find out: balancing a broom is really just catching it over and over as it starts to lean. Gravity pulls on the broom just as hard either way, but when the heavy straw head sits down low it only has a short arc to fall, so it tips over before you can react. Put the heavy end on top and that same weight has to swing through a much longer arc, so the broom tips slowly and gives you time to slide back under it. Of course, getting a witch's broom to stay put in a witch's tower is another problem altogether.
+
+HASHTAGS:
+#broom #balance #witchtower #centerofmass #physicsfun

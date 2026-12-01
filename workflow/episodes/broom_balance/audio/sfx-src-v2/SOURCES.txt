@@ -1,0 +1,13 @@
+Epidemic Sound, through Higgsfield's sound search, downloaded 2026-11-30 for FILM V2 only (the catalogue's rule: one
+download covers one track in one video, so the six from film v1 were downloaded again; v1's files are not reused).
+spotlight-on.mp3       Mechanical, Switch, Designed, Big Metal Switch, Lever, Spotlight, Reverberant    epidemic_sound:0287b3d1-94cd-4bf1-a8db-cecc45c899d8
+anime-hit.mp3          Cartoon, Impact, Anime Punch, Powerful, Hit, Fight, Meme Redesign                epidemic_sound:4f0f383e-14d6-4f62-861e-623ba4ff9775
+shing.mp3              Magic, Shimmer, Shing, Ringing Chime                                             epidemic_sound:bf81899c-45a9-4b6f-a006-11c32d2040fd
+stick-drop.mp3         Wood, Impact, Cane, Stick, Drop                                                  epidemic_sound:6da7fa6e-95fc-472d-b833-db0a2f8afae8
+books-fall.mp3         Objects, Book, Books, Fall On Floor 01                                           epidemic_sound:f9d72832-cd25-4abb-8b72-5b0cd79ffc02
+stick-swish.mp3        Swooshes, Swish, Stick, Fast Swipe Through Air 01                                epidemic_sound:0777d9b6-0728-4c50-ba5f-a2eb8028a9ae
+magic-shimmer.mp3      Magic, Shimmer, Spell, Cast, Transform, Shimmer, Sparkle, Twinkle 01             epidemic_sound:9d4fdc7c-3985-4c7e-bc53-09baf1f4ee3b
+cauldron-bubbling.mp3  Water, Bubbles, Liquid, Cauldron, Bubbling 01                                    epidemic_sound:ffcf3363-d2ec-49f0-bf30-dece543a22bc
+wind-soft.mp3          Swooshes, Whoosh, Wind, Soft 04                                                  epidemic_sound:120a5c8d-8eb8-47bf-a777-972af2758385
+sfx2/ holds these cut to their events and peak-matched to -3 dB (make_sfx_v2.sh), with the emotion sounds, boing,
+twinkle and squeaks copied from sfx/ (those are the project's own, from assets/emotion sounds and the candle film).

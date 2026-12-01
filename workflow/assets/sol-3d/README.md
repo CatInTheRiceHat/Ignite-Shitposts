@@ -34,6 +34,12 @@ Rebuild: `python3 prepare_sol.py`, then run `build_sol_model.py` in Blender (onc
 `LIMBS = False` for the logo), then `python3 compare.py`. The guideline that tells people to use him is
 `../../guidelines/sol-3d-model.md`.
 
+## moves/
+
+Sol's set moves (2026-11-30, approved by Elaine 2026-12-01): `walk`, `run`, `scurry`, `sneak`, `strut`,
+`trudge`, `skip`, to use in a clip instead of a hand-written waddle. `moves/README.md` has the calls;
+`guidelines/sol-3d-model.md`, "Set moves", is the reference page.
+
 ## poses/
 
 Painted reference frames of poses Elaine has approved for Sol. `hands-on-hips-approved-2026-11-28.png`: his nubs tucked

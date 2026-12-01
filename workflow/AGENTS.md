@@ -6,7 +6,9 @@ These requirements record the user's current production instructions.
 for and the step-by-step way an episode is made. Where an older line in this file disagrees with it
 (on-twos, paired stills, Sol's voice), that page wins.
 
-Current episode: **How Fire Was Discovered**, episodes/fire_discovery/.
+Latest finished episode (2026-11-30): **Why Is A Broom Easier To Balance Upside Down?**, episodes/broom_balance/
+(new topics come from the tracker sheet; `guidelines/current-rules.md`, section 10). Earlier:
+**How Fire Was Discovered**, episodes/fire_discovery/.
 The earlier escalator draft remains preserved; shared Sol/gouache rules carry
 forward, while its scene layout and mechanical props do not.
 
@@ -114,8 +116,16 @@ collisions before replacing a completed copy.
 
 Follow `guidelines/style-2.5d-slice-of-life.md` for new work: Elaine's production guidelines for 2.5D slice-of-life
 shorts (replaced by a fuller sheet later on 2026-11-28). In short: pure Blender in EEVEE, never Cycles, and no AI
-video-to-video; AI images only as flat hand-painted textures; toon shading, tinted shadows, warm ink outlines, a rim
+video-to-video; AI images only as flat hand-painted textures; toon shading, tinted shadows, no outlines (her correction the same day: "i dont like the lineart"), a rim
 light on Sol, a subtle Kuwahara pass that never touches readable text, paper grain; Sol and his props on twos on a
 24 fps timeline with a smooth camera; Sol strictly mouthless. Review every rendered clip and finished cut with
 `guidelines/continuity-audit-12fps.md` (sheets from `scripts/audit_sheets.py`); do not approve a shot from single
 frames. Both pages are Elaine's text; `guidelines/current-rules.md` sections 1, 3, 4 and 7 say how they are applied.
+
+**Anime energy layer (2026-11-30):** also follow `guidelines/style-anime-energy-layer.md`, Elaine's add-on to that
+sheet (the 2.5D sheet wins where they disagree). Cozy stays the default, about 70% of a film; on the comedic beats it
+goes anime for a second or two: shots of 1 to 1.5 seconds cut on the impact frame, low-angle hero shots, extreme
+close-ups, snap zooms, impact shake, hold-then-snap acting, snap-to graphic backgrounds (impact burst, glow card,
+spotlight), a "What if ___?" hook and an optional counter added after the brush pass, and a calm, deadpan Narrator.
+All in Blender EEVEE. `guidelines/current-rules.md` sections 2, 3, 4 and 6 say how it is applied and what is still
+to check with her.

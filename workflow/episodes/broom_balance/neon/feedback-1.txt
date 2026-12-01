@@ -1,0 +1,90 @@
+V1 has the right story, the right length and a good ending (the broom leaving on "stays put" stays). Rewrite it as
+SCRIPT V2 with the changes below. Do not use tools, do not ask questions, answer in ONE message with the whole
+document in the same compact format (CLIP blocks of at most eight lines). Keep the total at 58 s or less and state it.
+
+1. CAMERA: A NEW NOTE FROM ELAINE, word for word, written while you were on V1:
+     "is there a way we can encorporate more dynamic angles like maybe u can do like a pov of the top of the broom
+      when sol is trying to balance the broom end up and stuff as well as over shoulder angles theres a lot u can do
+      with animation"
+   V1's cameras are all outside observers (low three-quarter, high three-quarter, orbit, medium). Re-plan them so the
+   camera sits ON things and looks from where they are. V2 must have:
+   a. THE BROOM-TOP VIEW while Sol balances it heavy end up (her own example). The camera rides the top of the broom,
+      just beside the straw head, looking down the handle at Sol far below on the rug: his hat, his face turned up at
+      us, his little feet scurrying. The room sways slowly round the frame as the broom leans, he drifts off centre,
+      and he slides back to the middle under us. This is the best picture in the film for "it starts to lean, and
+      you slide back under it", so put that line on it. So that we see his face and not only a hat brim: he leans
+      back and looks straight up the handle, the hat is tilted back, the camera sits a little to the front of the
+      handle with a wide lens. His marks stay right beside his head as seen from up there.
+   b. AT LEAST ONE OVER-THE-SHOULDER SHOT: from just behind Sol and his hat brim, looking up the handle at the top
+      of the broom wobbling against the ceiling beam, the paper stars and the bright window. Good places: the
+      head-down attempt just before it whips over (we look up a bare handle that is suddenly gone sideways), or the
+      long-arc line, with the gold arc drawn across the ceiling above him. Since his face is hidden from behind,
+      either keep such a shot short or come round to his face inside the same shot.
+   c. ONE SHOT THAT RIDES THE BROOM AS IT GOES. Choose where it helps most: riding the handle tip as it whips down
+      into the books (a whip of half a second ending on the impact flash, then cut to his face), and/or the very
+      end from the flying broom's own view, pulling away out of the arched window and looking back at Sol left
+      behind in the tower. If you use the flying view, the film still ends with Sol's reaction readable: see him
+      STARTLED from the front first, or keep him large enough in the window, and never end on a speck.
+   d. Look for one more view only animation can do if it earns its place (from under the workbench as the books
+      land, along the handle like a gun-sight, through the round glass of a potion bottle). Do not add it just to
+      have it.
+   Rules that still hold: no two neighbouring shots with the same framing; travel at the start or end of a shot and
+   settle while something is read; the science close-up is slow and steady; no straight-overhead shot of a Sol whose
+   face we then cannot see; the camera goes through the open window, never through a wall or a prop. In a shot where
+   the camera rides the broom, say so in the Camera line ("camera parented to the broom top") so the broom's sway is
+   keyed smooth with the camera in that shot while Sol stays on twos. You may go to 9 or 10 shots to fit these in, by
+   splitting clip 02 (attempt and whip / frozen reaction and outburst) or trimming clips 06 to 08. The cap does not
+   move.
+
+2. THE LINES. Three of them are clipped or say the wrong thing. Use these or better, as full spoken sentences with
+   their "the" and "a" left in:
+   - V1: "Balancing is just catching, because it leans and you slide back under it." "Because" is wrong there: the
+     second half is what catching IS, not the reason. Use: "Balancing is really just catching, Sol: it starts to
+     lean, and you slide back under it before it falls." (The colon is a pause for the voice.)
+   - V1: "Brooms balance best heavy end up because a high weight tips slowly, so you can catch them." Use: "A broom
+     balances best with the heavy end on top, because a high weight tips slowly and that gives you time to catch
+     it." This is the definite conclusion; it may run 21 words.
+   - V1: "Gravity pulls both brooms equally, but a low weight drops a short way and tips fast." Fine in meaning;
+     say it the way a person would: "Gravity pulls just as hard on both, but a weight down low only has a short
+     way to fall, so it tips over fast."
+   - The long-arc line and the closing line are good. Keep "GOOD HEAVENS, Sol!" as the one outburst and "Try
+     putting the heavy end up." after it.
+   - The opening: "Look at that witch hat, Sol!" is flat for this Narrator. One fond, straight-faced remark on the
+     hat, and it should lead into the broom, so that the head-down attempt is Sol answering him (for example the
+     Narrator wonders whether a hat like that comes with a broom, and Sol proudly shows that it does and what he
+     can do with it). Six to ten words.
+
+3. THE CLOSE-UP (clip 05) HAS THREE PROBLEMS.
+   a. Timing against the words. In V1 both brooms are let go at 0.60 s and the low one is down by 1.55 s, while the
+      Narrator is still saying "Gravity pulls both brooms equally"; "tips fast" is heard five seconds after it
+      happened. A line is said when the thing it is about is on screen: hold both brooms still through "Gravity
+      pulls just as hard on both", let them go on "but", and have the head-down broom land as he says "tips over
+      fast". The head-up broom is then still on its way down, visibly, and lands inside the same shot.
+   b. Honest speeds. V1 has the head-up broom take more than two and a half times as long (0.95 s against 2.50 s)
+      and the Accuracy note calls the difference "large". For a real broom it is modest, because the long handle
+      has weight of its own: about one and a third to one and a half times as long. Show the whole drop slowed down
+      (it is over in under a second in real life), both brooms slowed by the same amount, with the head-up one
+      taking about one and a half times as long as the head-down one, no more. That still reads clearly: one is
+      flat on the floor while the other is only half way over. Correct the Accuracy note to say the difference for
+      a real broom is modest but easy to feel, that a pencil against a broom is the big version of the same thing,
+      and that the drop is shown in slow motion.
+   c. Staging. Two brooms one and a half Sols tall cannot fall flat on a workbench, and nothing in the film may
+      stand at a lean with nothing holding it. Stage it on the floor planks against the plum stone wall, seen from
+      the side: the two brooms stand one just behind the other, their feet close together at the lower left, and
+      both fall the same way, to the right, in two parallel planes, so the short arc and the long arc are drawn
+      from almost the same corner and can be compared at a glance (short gold arc low down, long gold arc sweeping
+      high). Frame it wide enough that a whole fallen broom fits. Something we can see holds both upright and lets
+      go of both at the same instant: Sol himself standing behind them with one handle under each arm nub and
+      stepping back is best (then this is not a Sol-less shot at all, and his eyes can follow the two heads down).
+      The tumbled books from clip 02 stay where they fell and are not in this frame.
+
+4. SMALL THINGS.
+   - Clip 01: a broom does not stand head-down beside him with nothing holding it. He holds the handle with his
+     arm nub from the first frame, or it leans against the workbench and he fetches it in view.
+   - Clip 03: turning the broom over and getting it up onto his nub is a lot for 2.7 s with stubby arms. Give the
+     action the time it needs or let the cut carry part of it (he stands it head-up on the floor at the end of one
+     shot; the next opens with him already hoisting it), but the same end is up on both sides of the cut.
+   - Clip 07: HAPPY gets 0.85 s; give the pleased face about 1.3 s after the nod.
+   - TITLE: "Why Can You Balance a Broom More Easily Heavy End Up?" does not read. Offer a plain clickable
+     question, for example "Why Is A Broom Easier To Balance Upside Down?"
+   - Music is chosen here, not by you: leave it out.

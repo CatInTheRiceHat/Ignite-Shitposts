@@ -14,7 +14,9 @@ kept at the bottom.
    like (a fresh agent, or Claude before reading the clip's notes), and answered in the required format.
 3. `NEEDS FIX` items are fixed in Blender (not patched over in the edit) and that second is audited again. Planned
    cuts, snaps on threes and dead holds are listed for the reviewer from the edit file, so they are not reported as
-   glitches.
+   glitches. The same goes for the planned beats of the anime energy layer
+   ([style-anime-energy-layer.md](style-anime-energy-layer.md), 2026-11-30): snap zooms, impact shakes, the 2-frame
+   white flash, whip-pan smears, swaps to a graphic card and back, and 6 to 10 frame holds, each with its time.
 4. The verdicts are saved beside the cut as `renders/<cut name>-audit.md`.
 5. A shot is not approved from single frames. Stills are for checking a pose or a prop; the sheets decide.
 

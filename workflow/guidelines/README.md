@@ -7,12 +7,20 @@ sorted by topic, plus the step-by-step way an episode is made. Where it disagree
 below (on-twos motion, paired stills, Sol's voice, fixed cameras), the current-rules page wins.
 
 **The look and the review (2026-11-28):** [production guidelines for 2.5D slice-of-life shorts](style-2.5d-slice-of-life.md)
-(pure Blender in EEVEE, no AI video-to-video, toon shading and hand-painted textures, warm outlines, Sol on twos with
+(pure Blender in EEVEE, no AI video-to-video, toon shading and hand-painted textures, no outlines, Sol on twos with
 a smooth camera) and the [4×3 continuity audit](continuity-audit-12fps.md) every clip and cut goes through. Both are
 Elaine's text. They replace the painted-finish, paired-stills and video-model lines further down this page.
 
+**Anime energy layer (2026-11-30):** [an add-on to the 2.5D sheet](style-anime-energy-layer.md), also Elaine's text.
+Cozy stays the default (about 70%); on the comedic beats the film goes anime for a second or two: 1 to 1.5 second
+shots, low hero angles, extreme close-ups, snap zooms, hold-then-snap acting, snap-to graphic backgrounds (impact
+burst, glow card, spotlight), a "What if ___?" hook and an optional counter on screen, and a Narrator who stays
+deadpan. Where it disagrees with the 2.5D sheet, the 2.5D sheet wins.
+
 **Sol himself:** use the approved [3D Sol model](sol-3d-model.md) (2026-11-25) as the character reference.
 It has the full Sol and a body-only logo version, with turnaround pictures in `sol-3d/`.
+Its "Set moves" section is the reference for how he walks, runs, scurries, sneaks, struts, trudges and skips
+(approved 2026-12-01; the moves themselves are in `../assets/sol-3d/moves/`).
 
 Start with [Elaine's critique checklist](checklist.md), the running record of
 her current feedback. Read it before each prompt or media review and update it
@@ -61,7 +69,7 @@ Read current model settings from [generation.json](../config/generation.json) an
 The [motion style owner](video-style-guide.md#motion-style) specifies animation on twos: each source pose/state held for two consecutive frames at final 30 fps, 15 updates per second and normal playback. Elaine’s latest preference adds small bouncy flame-like body/tip follow-through to Sol’s intentional movements, settling at each endpoint; it supersedes the earlier rigid-body/no-bounce defaults. A brief natural blink is now allowed, returning to the original open navy ovals. Exact cadence, normal eye design and the ban on independent face turns remain. Smooth editorial digital pushes may follow stepped source footage, with crop checks throughout. Exact cadence must be enforced and verified on actual footage during editing.
 
 New shorts start with a **30-second target, 9:16, painted 2D**. New skits
-use the style guide's cast: **Narrator / Arthur** off-screen and **Sol /
+use the style guide's cast: **Narrator / Bram** (Arthur until 2026-11-30) off-screen and **Sol /
 Higgsfield custom voice Sol**, with Sol remaining mouthless. Exact voice
 settings live in the [shared voice cast](../config/voices.json).
 Existing single-voice Cub

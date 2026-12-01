@@ -31,7 +31,7 @@ Preserve Sol's reference design and settled endpoint proportions while painting 
 
 ## Voices and performance
 
-- **Arthur** is the default off-screen narrator. Use Higgsfield’s built-in Arthur voice with a warm nature-documentary delivery, patient pauses, and dry humor.
+- **Bram** is the off-screen narrator from 2026-11-30 (Elaine: "can we change arthur to bram now"); it was Arthur before, and "Arthur" elsewhere in this guide means the Narrator. Use Higgsfield’s built-in Bram voice from the shared voice cast with a warm nature-documentary delivery, patient pauses, and dry humor.
 - **Sol** is the curious student and uses the user's **Higgsfield custom voice named Sol**. Use the exact voice ID and `voice_type: element` in [the shared voice cast](../config/voices.json). Keep Sol mouthless. Time direct gestures and intentional listening holds to dialogue while keeping his facial markings anchored to his body.
 - Label every spoken turn **Narrator:** or **Sol:** in the review script. Let both voices respond to the scene and to each other. Sol can ask a substantive follow-up; his part is not limited to one-word reactions. Preserve existing episode voice overrides, including earlier single-voice Cub narration.
 - Use connected, conversational sentences with varied lengths. Arthur's dry humor should come from the situation and delivery. Remove forced slogan endings and repeated clipped clauses. Give an explanation enough words to make its cause and effect clear.

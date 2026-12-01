@@ -1,0 +1,289 @@
+BROOM BALANCE. SCRIPT V2, written by Gemini 4 Neon (agy --model gemini-4-neon-high), 2026-11-29.
+
+Status 2026-11-29: NOT APPROVED. Shown to Elaine as dialogue and shot list; waiting for her go. Nothing is recorded,
+  built or rendered.
+Status 2026-11-29 (later): GO. Elaine, after reading the dialogue and shot list: "remember that balancing means hand
+  out and then on the tip of his hand u wanna balance the broom up. i think u can start making the vide onow".
+  So in every balancing shot (02, 06, 08, 10) Sol's arm nub is held straight out to his side and the broom stands
+  upright on the TIP of that nub, nothing gripping it; he keeps it up only by moving under it. Where the plan below
+  says "on his raised right arm nub", read it that way.
+Topic: tracker sheet, General tab, first "Not Done" row: "Why can you balance a broom more easily when the heavy end
+  is on top?"
+Elaine's direction, 2026-11-29: "for the next topic lets situate this like sol is in a witches tower and shit and has
+  a witch hat lol". Then, while V1 was being written: "is there a way we can encorporate more dynamic angles like
+  maybe u can do like a pov of the top of the broom when sol is trying to balance the broom end up and stuff as well
+  as over shoulder angles theres a lot u can do with animation".
+History: V1 (neon/prompt-v1.txt -> neon-answer-v1.txt): the story, the set, the flying-off ending; all cameras were
+  outside observers, three lines were clipped, the side-by-side drop was not timed to its words and ran at 2.6 times
+  where a real broom gives about 1.4. V2 (neon/feedback-1.txt -> neon-answer-v2.txt): her camera note (broom-top view,
+  over the shoulder, riding the handle tip, out of the window), the lines reworded, the drop staged on the floor with
+  Sol letting go of both brooms, honest speeds, a new title.
+Changed by Claude after V2, nothing else (the unedited answer is neon/neon-answer-v2.txt):
+  - Clip 02 runs 1.60 s, not 0.85 s: at 0.55 s of balancing nobody would see which way up the broom was.
+  - Clip 10 is one continuous camera: it starts just inside the window looking in at Sol and is swept out through the
+    arch after the broom. Neon had it start on the far side of the room and then be "parented to the broom", which is
+    a jump inside a shot. The last hold on Sol is 0.35 s longer.
+  - A stray half-sentence removed from clip 03's sound line; the hashtags (#everydayscience was on two earlier videos).
+  Planned total 59.05 s, under the one-minute cap. Lengths will follow Arthur's real takes; if they run long, holds
+  are trimmed so the cut stays at 60 s or less.
+First cut 2026-11-30: renders/broom-film-v1b.mp4 (54.96 s; v1 with the magic shimmer turned down so "stays put" is
+clear), copied to completed/ as "Why Is A Broom Easier To Balance Upside Down?.mp4". NOT APPROVED by Elaine. Audit:
+renders/broom-film-v1-audit.md (three fresh reviewers, 20 of 60 sheets pass). Failed shots: c05 (the broom rises by
+itself), c06 (rug spot under his chin from above, first 3 s still), c07 (he touches neither broom, side-on and small),
+c08 (the handle's foot shows with his arm cropped off), c10 (fly-off unreadable, shadow left on the wall, he glides).
+Version 2 of those five shots is written in scene3d/clips.py and checked on draft stills (stills/strip_*_v2*.png);
+v1's code is kept as scene3d/clips_v1.py and tower_v1.py. NOT yet rendered: 821 frames, about 40 minutes, waiting
+for her yes (she asked for no more long renders without asking). Left as they are: c01 (one glee mark drifts a
+body-width away as he turns), c04 (the shocked freeze, planned), c09 (his arm tip crosses the handle on one squash).
+
+Built 2026-11-29 (after her go): Arthur's eight lines (audio/rounds/1, Eleven v4, all clean on the first round; he read
+  about a quarter faster than the estimate below, so the film is 55.0 s, not 59); the tower, the hat and the broom
+  (scene3d/tower.py, on the wet-shirt film's kit); the ten shots (scene3d/clips.py); shot lengths and line starts in
+  film_plan.py; the edit in make_edit.py. Where the film differs from the plan below, and why:
+  - Lengths follow the real takes (film_plan.py), so every time in the CLIP blocks below is the plan, not the film.
+  - Balancing (her note): his arm is straight out to his side and the broom stands on the tip of it.
+  - The cauldron stands in the north-east and the stair in the north-west (the plan had them the other way round and
+    the cauldron's green glow sat right behind Sol's hat from the front and from the bench); the bench is still east.
+  - Clip 05 is filmed from the window side, high, not from the cauldron side: from there he had his back to us.
+  - Clip 07: the two brooms stand at his two arm tips, about a metre apart (his arms reach no further); he stands
+    three-quarters to the lens between them and steps toward us as he lets go. It is filmed from beside the bench,
+    across the sunbeam, so the gold arcs are drawn against wall in shade.
+  - Clip 10: the window is far bigger than Sol, so an arch that framed him would leave him a speck. The camera is swept
+    back toward the window as the broom passes and pushes in on him at the same time; the film ends on him, large.
+  - Two lanterns hang on the walls (not in the plan): the room needs pools of warm light to read in the shade.
+Music (chosen here, not by Neon): "Wicked Plan" from assets/music/, not used on any earlier video or ad.
+
+==============================================================================
+WHY IS A BROOM EASIER TO BALANCE UPSIDE DOWN? — SCRIPT V2 (NARRATOR ONLY, INTERACTIVE)
+
+About 59.05 seconds, 10 shots (clips 01 to 10), 97 spoken words.
+Voice: Narrator = Arthur (config/voices.json, Eleven v4), fond, straight-faced older gentleman speaking in full natural sentences, saving his ONE big PG outburst ("GOOD HEAVENS, Sol!") for the broom crash. Sol is silent and mouthless.
+Timing note: timed at Arthur's 1x pace (2.3 words/s + 0.3 s per internal comma + 0.5 s per internal colon/stop + 0.2 s per ALL-CAPS word). Every line starts >=0.50 s into its shot and ends >=0.70 s before its shot ends, with >=1.20 s of quiet between lines across cuts and 1.10 s of dead silence after the crash clatter settles (1.40 s after the impact flash). Clips 01–08 and 10 are <=9.55 s (clip 02 lengthened to 1.60 s and clip 10 to 8.40 s by Claude, see the header); Clip 09 runs 11.45 s solely so the 21-word definite conclusion, Sol's nod, and his 1.30 s pleased face stay in one unbroken Blender shot. Rendered directly in Blender (EEVEE, 24 fps, 1080x1920; Sol and props on twos, camera smooth on ones, broom keyed smooth with camera when camera rides it).
+
+------------------------------------------------------------------------------
+DIALOGUE AND WHAT SOL DOES (read this first)
+------------------------------------------------------------------------------
+01  (no words yet) Camera flies in from high outside the sunlit witch's tower, straight through the open South
+      arched window and down onto Sol standing proudly on the round patterned rug in his plum witch hat (SMUG),
+      with his witch's broom leaning realistically against the East oak workbench beside him.
+    Narrator: "Does that hat come with a broom?"
+      Sol bounces eagerly on planted feet (EXCITED, yellow dashes beside his head), wobbling his floppy hat tip
+      as he scurries a tiny proud step to fetch the broom off the workbench.
+02  (no words yet) OVER-THE-SHOULDER from just behind Sol and his plum hat brim, looking steep up the bare
+      birch handle wobbling against the oak ceiling beam, gold paper stars, and bright window as Sol tries to
+      balance the broom head-down on his raised right arm nub; at once the bare handle lurches sideways.
+03  (no words yet) BROOM-TIP RIDE: camera parented to the whipping handle tip as it plunges sideways straight
+      into the stack of three fat blank books on the oak workbench with 2D speed lines, ending on a crisp
+      1-frame high-contrast graphic impact flash.
+04  (no words yet) Low from under the front corner of the oak workbench: two fat books tumble past the lens
+      with a bold 2D dust puff and the broom clatters flat on the planks, revealing Sol recoiled and frozen on
+      the rug (SHOCKED, indigo shade, side lines, O O eyes) for 1.10 s of dead silence after the clatter.
+    Narrator: "GOOD HEAVENS, Sol!"
+      Sol drops the indigo shade on a bounce and glances sheepishly down at the fallen broom and books (BASHFUL).
+05  (no words yet) High three-quarter from the cauldron side: Sol glances at the fallen broom then up (NORMAL).
+    Narrator: "Try putting the heavy end up."
+      Unhurried with his stubby arms (DETERMINED), Sol picks the broom off the planks, swings the heavy straw
+      head upward, and plants the bare handle tip firmly upright on the floor planks beside him, head-up.
+06  Narrator: "Balancing is just catching: it starts to lean and you slide back under it before it falls."
+      BROOM-TOP POV: camera parented just beside the bound straw head (slightly front of the handle, wide lens),
+      looking down the birch handle at Sol far below on the rug as he finishes hoisting the head-up broom onto
+      his right arm nub, leaning back with his hat tilted back so his face reads cleanly (AMAZED -> AWE ->
+      HAPPY). As the broom leans lazily left and right, the round tower room sways slowly, Sol drifts off
+      centre, and his little blunt feet scurry smoothly right back to the middle under us.
+07  Narrator: "Gravity pulls just as hard on both, but a low weight falls a short way and tips fast."
+      Steady side-on wide close-up along the North oak floor planks (uniform slow motion). Two identical brooms
+      stand one just behind the other with feet close together at lower-left, leaning ~4 deg right (front
+      head-down, back head-up), held steady by Sol standing right behind them with one handle under each arm
+      nub (NORMAL). Right on "but", Sol steps back releasing both together, eyes tracking both heads down: the
+      front head-down broom drops along a short low gold arc and lands flat right on "tips fast", while the
+      back head-up broom is still halfway over along a tall sweeping gold arc and lands flat right after.
+08  Narrator: "Up high, it swings a longer arc so it tips slowly."
+      Opens OVER-THE-SHOULDER behind Sol and his hat brim looking up the tall head-up broom handle against the
+      ceiling beam, paper stars, and bright window while a glowing long gold arc traces across the ceiling,
+      then orbits smoothly round to Sol's front face (IDEA with yellow bulb beside his head -> JOY with flowers)
+      as he easily shuffles under the lazy lean.
+09  Narrator: "A broom balances best with the heavy end on top because a high weight tips slowly so you can
+      catch it."
+      Tight eye-level medium close-up pushing slowly in toward Sol on the rug with the head-up broom planted
+      upright beside him. He looks steadily up at the Narrator and listens through the whole sentence (NORMAL),
+      gives two crisp nods once it finishes, then bounces into a warm pleased face (HAPPY) held for 1.30 s.
+10  Narrator: "Next time you balance one, keep the heavy end up so it stays put."
+      Wide-medium from just inside the open South arched window, looking in at Sol on the rug, who faces the
+      window and us in the golden light. Sol smugly balances
+      his head-up broom on his raised right nub (SMUG, star beside his head). Right on "stays put", the witch's
+      broom shudders with flat 2D gold sparkles and lifts off straight at us and past us out the open window: the camera is swept backwards out
+      through the arch in its wake (one continuous move, no cut) and stops just outside the outer sill looking
+      back in at Sol framed large and clear inside the window, empty nub still raised (STARTLED, O O eyes and
+      exclamation mark, hat tip wobbling). Narrator stays silent; cut on Sol's reaction, no black.
+
+------------------------------------------------------------------------------
+HOW IT IS FILMED
+------------------------------------------------------------------------------
+Look: pure Blender EEVEE, comic-book 2.5D toon shading (Shader to RGB + stepped ColorRamp, zero outlines),
+  hand-painted gouache textures, subtle Anisotropic Kuwahara compositor pass + paper grain, 24 fps, no 3D
+  motion blur (flat 2D smears, speed lines, dust puff, sparkles, and 1-frame impact flash instead). Strong low
+  late-golden sun through the arched window against rich deep indigo and plum cast shadows, Ben-Day halftone
+  dots inside shadows only, soft green under-glow from the cauldron brew, subtle warm rim light on Sol.
+Set and surfaces (ONE round room at the top of a witch's tower): curved old plum-tinted stone walls; worn
+  dark-oak plank floor; round woven patterned wool rug at centre; tall open arched window (South wall) with
+  crescent-moon transom pane, open casements, creeping ivy, and sunlit treetops and a far-off hill far below;
+  fat hammered-iron cauldron on a three-legged iron stand (West wall) with bubbling green brew; crooked oak
+  shelf on iron brackets (Northwest wall) with three plain round blown-glass potion bottles (amber, teal,
+  plum; blank or plain star/moon emblem only); sturdy worn oak workbench (East wall) holding a stack of three
+  fat stitched-leather blank books on its front corner; two terracotta potted ferns (window base and sill);
+  two dried herb bundles and a string of gold paper stars visibly tied with twine to the overhead oak ceiling
+  beam; low curved stone parapet around a spiral-stair opening (Northeast wall). NO words, letters, numbers,
+  or runes anywhere in frame.
+Background Sols: two tiny softer-amber Sols (same approved Sol model, scaled down) in small plain plum witch
+  hats: Tiny Sol A stirring at the West cauldron and Tiny Sol B peering into an open blank book by the
+  Northeast stair parapet. Kept strictly off the sightline behind main Sol, the broom, and Clip 07 in every
+  shot, and never doing the same thing as him. No cats, no people, no creatures.
+Fixed places: Sol works on the centre rug (x=0, y=0); oak workbench sits East with three stacked books on its
+  front corner (top two tumble onto the rug beside it in Clip 04 and stay there, out of Clip 07's North-wall
+  frame); cauldron sits West; open arched window sits South; shelf sits Northwest; spiral stair sits Northeast.
+Sol and the witch hat: approved matte-felt mouthless 3D Sol (sol-eyes.blend), short arm nubs that never
+  stretch, blunt feet always planted on the floor (shuffles/scurries, no hops). One simple one-piece pointed
+  witch hat in deep plum-indigo with one plain band, a small gold buckle, and a slightly crooked floppy tip
+  that wobbles a beat behind his bounces; seated on his flame tip tilted back so its wide brim stays ABOVE
+  his eyes and clear of his face from every camera height (including Clip 06's broom-top view and Clip 09's
+  nods); never comes off or changes. Sol wears nothing else. All 3D emotion marks sit within 1/4 of Sol's
+  width right beside his head as seen by that shot's camera, never above the hat. Indigo shade ends right
+  after the shock beat.
+The broom and arcs: classic witch's besom—straight worn birch handle + fat round bundle of bound golden-tan
+  straw twigs tied with one dark cord, clearly head-heavy, 1.5x as tall as Sol with his hat. Identical model,
+  size, and colours in every shot (both brooms in Clip 07 are identical copies). Nothing leans unsupported:
+  the broom leans against the workbench in Clip 01, is flipped head-up onto the floor in Clip 05, hoisted onto
+  his nub entering Clip 06, and held by Sol in Clip 07 until released. Gold arc arrows are smooth 2D strokes
+  rendered along 3D scene paths (short low arc and long sweeping arc), kept above the 82% caption band.
+Camera and gags: outside-to-inside fly-in through the open window (Clip 01), over-the-shoulder views (Clips
+  02, 08), broom-tip whip ride (Clip 03), under-workbench low angle (Clip 04), broom-top POV (Clip 06),
+  steady wide side comparison (Clip 07), and the pull-back out of the window after the fleeing broom, keeping Sol large in frame (Clip
+  10). No two neighbouring shots share framing; no straight overhead shot hides his face; when parented to the
+  broom (Clips 03, 06) or swept along with it (Clip 10), broom motion is keyed smooth on ones with the camera while Sol stays on twos.
+  Gags (each once): the head-down book crash with 1-frame flash (Clips 03–04), and the broom leaving out the
+  window on "stays put" (Clip 10).
+
+------------------------------------------------------------------------------
+SHOT PLAN (10 CLIPS, 59.05s TOTAL)
+------------------------------------------------------------------------------
+CLIP 01 — fly-in and hat-to-broom greeting — 4.25s
+  Camera: 0.00-0.25 outside high beside tower; 0.25-0.50 glides cleanly through open South arched window; 0.50-2.10 swoops to medium on Sol (facing East wall); 2.10-4.25 gentle push-in.
+  Action: 0.00-1.15 Sol stands proud on centre rug (broom leaning against East workbench beside him); 1.15-3.40 bounces eagerly, hat tip wobbling; 3.40-4.25 scurries a tiny step to fetch broom.
+  Eyes: 0.00-1.15 SMUG (1.15s) -> bounce 1.15 EXCITED (1.15-4.25, 3.10s, yellow dashes right beside head).
+  Narrator: 0.50-3.55 ("Does that hat come with a broom?", 7 words, 3.05s; Sol and hat visible from 0.40s).
+  Arrows/overlays: subtle 2D sunlit dust motes near window edges only (clear of Sol's face).
+  Sound: outdoor-to-indoor breeze 0.00-0.55; glee emote 1.15-1.80; soft wood grab 3.55-3.85.
+  Props: broom leaning stably against East workbench; three blank books intact on workbench corner.
+
+CLIP 02 — over-the-shoulder head-down attempt — 1.60s
+  Camera: tight over-the-shoulder just behind Sol and hat brim, looking steep up bare birch handle against oak ceiling beam, gold paper stars, and bright South window (tiny wobble drift); the straw head resting on his raised nub sits in the lower foreground so the head-down way up is plain.
+  Action: 0.00-1.30 Sol balances broom head-down on raised right nub, handle wobbling tightly overhead; 1.30-1.60 bare handle suddenly lurches fast sideways toward East workbench.
+  Eyes: face hidden from behind (DETERMINED); shot kept short (1.60s) so hidden face never lingers.
+  Narrator: none (silent tension beat).
+  Arrows/overlays: 2-frame flat 2D dry-brush motion smear as handle lurches 1.45-1.60.
+  Sound: tense wood creak 0.30-1.20 + quick rising whip-whoosh 1.25-1.55 (cleanly before cut).
+  Props: head-down broom on Sol's right nub; overhead herb bundles and paper stars tied to beam.
+
+CLIP 03 — riding the handle tip into the books — 0.55s
+  Camera: camera parented to broom handle tip (smooth on ones with broom), whipping sideways and straight down at full speed toward the stack of three blank books on East oak workbench.
+  Action: 0.00-0.50 handle tip hurtles straight into top two books; 0.50-0.55 direct hit triggering 1-frame high-contrast graphic impact flash at 0.52s, cutting cleanly out of flash.
+  Eyes: none (Sol off-frame behind handle).
+  Narrator: none (silent whip into crash).
+  Arrows/overlays: bold flat 2D speed lines 0.05-0.50; 1-frame high-contrast graphic impact flash at 0.52s.
+  Sound: fast whip-whoosh 0.00-0.45 -> sharp wood-on-leather SMACK at 0.50 (ends on the impact frame; the thump and clatter that follow belong to clip 04).
+  Props: broom handle tip impacting three blank books on East workbench; no Sols in view.
+
+CLIP 04 — under-workbench aftermath, silence, and outburst — 4.05s
+  Camera: low angle from under front corner of East oak workbench looking past tumbling books toward Sol on rug (West cauldron wall behind, cauldron clear of Sol's sightline); subtle 5-deg Dutch tilt levels 2.70-4.05.
+  Action: 0.00-0.25 two fat books tumble past lens onto rug with 2D dust puff, broom clatters flat on planks; 0.25-1.35 DEAD SILENCE (1.10s) as Sol freezes recoiled; 2.70-4.05 sheepish glance at fallen broom.
+  Eyes: 0.00-2.70 SHOCKED (2.70s, indigo shade, side lines, O O eyes) -> bounce 2.70 BASHFUL (2.70-4.05, 1.35s, indigo shade OFF).
+  Narrator: 1.35-3.35 ("GOOD HEAVENS, Sol!", 3 words, 2.00s; 1.40s after impact flash, 1.10s after clatter).
+  Arrows/overlays: bold flat 2D dust puff billowing cleanly at 0.00-0.30.
+  Sound: book thump + broom clatter + short shocked sting 0.00-0.25; DEAD SILENCE 0.25-1.35; skip sound on BASHFUL.
+  Props: two tumbled books rest on rug beside workbench for rest of film; broom lies flat on planks; bottom book stays.
+
+CLIP 05 — flip it heavy end up — 3.80s
+  Camera: high three-quarter (30 deg down, brim well above eyes) from West cauldron side looking toward Sol, fallen broom, and East workbench; pushes smoothly closer 0.80-3.50 as broom rises.
+  Action: 0.00-0.80 Sol looks from fallen broom up to Narrator; 0.80-3.80 (full 3.00s) picks broom off floor, swings heavy straw head upward, and plants bare handle tip upright on floor planks beside him.
+  Eyes: 0.00-0.80 NORMAL (0.80s) -> bounce 0.80 DETERMINED (0.80-3.80, 3.00s).
+  Narrator: 0.50-3.10 ("Try putting the heavy end up.", 6 words, 2.60s).
+  Arrows/overlays: none.
+  Sound: faint cauldron bubble room bed; wood pickup + straw rustle + floor tap 1.00-3.30 (0.50s before cut).
+  Props: broom visibly flipped and planted head-up on floor; two tumbled books remain by East workbench; Tiny Sol A far off-line.
+
+CLIP 06 — broom-top POV: balancing is catching — 9.10s
+  Camera: camera parented to broom top just beside straw head (slightly front of handle, wide lens, keyed smooth on ones with broom sway while Sol stays on twos), looking straight down handle at Sol far below on rug.
+  Action: 0.00-0.55 Sol finishes hoisting head-up broom onto right nub, leaning back looking up at us (hat tilted back, face clear); broom leans lazily left 1.20-3.30 (room sways, Sol drifts right) and he scurries back to centre 3.30-4.90; leans right 5.10-7.00 and he slides smoothly back under us 7.00-8.80.
+  Eyes: 0.00-3.30 AMAZED (3.30s, sparkle eyes + dashes beside head) -> bounce 3.30 AWE (3.30-6.10, 2.80s, stars beside head) -> bounce 6.10 HAPPY (6.10-9.10, 3.00s).
+  Narrator: 0.50-8.40 ("Balancing is just catching: it starts to lean and you slide back under it before it falls.", 17 words, 7.90s).
+  Arrows/overlays: none (the swaying room and Sol sliding back to centre are the visual demonstration).
+  Sound: amazed emote 0.45-1.15; skip sound on AWE; soft foot-shuffle squeaks 3.50-4.10 and 7.20-7.80; skip sound on HAPPY.
+  Props: head-up broom held on Sol's right nub; round rug, cauldron (West), workbench + tumbled books (East) sway smoothly below.
+
+CLIP 07 — side comparison on floor planks: slow-motion drop — 9.55s
+  Camera: slow steady side-on wide close-up (2% drift) facing North plum stone wall and clean oak planks, framed wide so a full fallen broom fits and both brooms + gold arcs sit above the 82% caption band.
+  Action: 0.00-3.85 two identical brooms stand one just behind the other (feet close at lower-left, ~4 deg right lean; front head-down, back head-up) held steady by Sol standing behind with one handle under each nub; 3.85 (on "but") Sol steps back releasing both together (uniform slow motion): front head-down lands flat at 7.75 (3.90s) right on "tips fast", back head-up is halfway down at 7.75 and lands flat at 9.10 (5.25s, honest 1.35x).
+  Eyes: 0.00-9.55 NORMAL (9.55s, steady focus then eyes tracking both falling broom heads down; crisp blink at 2.10).
+  Narrator: 0.50-8.65 ("Gravity pulls just as hard on both, but a low weight falls a short way and tips fast.", 18 words, 8.15s).
+  Arrows/overlays: smooth 2D gold arrows along 3D paths from nearly the same lower-left corner—short low arc (3.85-7.75, holds) and tall sweeping arc (3.85-9.10, holds), both above 82% caption band.
+  Sound: soft twinkle on arcs 4.00-4.60; wood clatter 1 at 7.75-8.00; wood clatter 2 at 9.10-9.30 (0.25s before cut).
+  Props: two identical witch's brooms on North planks; Sol behind both; East tumbled books and background Sols out of frame.
+
+CLIP 08 — over-the-shoulder into orbit: the long arc — 6.30s
+  Camera: 0.00-1.90 over-the-shoulder just behind Sol and hat brim looking up tall head-up broom handle toward ceiling beam, paper stars, and bright South window; 1.90-3.80 smooth orbit round to Sol's front three-quarter; 3.80-6.30 settles cleanly.
+  Action: 0.00-6.30 Sol balances head-up broom on raised right nub while high straw head leans slowly across ceiling tracing glowing gold arc; as camera comes round, he lights up and effortlessly scurries two steps under the lazy lean 4.10-5.80.
+  Eyes: 0.00-2.00 THINKING (hidden OTS until 1.90) -> bounce 2.00 IDEA (2.00-4.10, 2.10s, yellow bulb right beside head) -> bounce 4.10 JOY (4.10-6.30, 2.20s, flowers beside head).
+  Narrator: 0.50-5.60 ("Up high, it swings a longer arc so it tips slowly.", 11 words, 5.10s).
+  Arrows/overlays: smooth 2D gold long-arc arrow sweeping across ceiling rafters following high straw head (0.70-4.20).
+  Sound: inspiration emote 2.00-2.65 on IDEA; skip sound on JOY; gentle foot squeak 4.50-4.90.
+  Props: head-up broom on Sol's nub; ceiling beam with tied herb bundles and gold paper stars overhead.
+
+CLIP 09 — definite conclusion, nod, and pleased face — 11.45s
+  Camera: tight eye-level medium close-up pushing slowly in toward Sol on centre rug (facing North curved stone wall, out-of-focus crooked potion shelf and hanging herbs behind, warm golden rim light on left).
+  Action: 0.00-9.65 Sol stands calmly with head-up broom planted upright on rug beside him (right nub steady on shaft), looking up listening through whole sentence with gentle flame-tip breathing; 9.65-10.15 two crisp nods (hat tip wobbling behind, brim clear of eyes); 10.15-11.45 proud bounce holding pleased face a full 1.30s.
+  Eyes: 0.00-10.15 NORMAL (10.15s, listening gaze upward, crisp blinks at 3.20 and 6.90) -> bounce 10.15 HAPPY (10.15-11.45, 1.30s).
+  Narrator: 0.50-9.65 ("A broom balances best with the heavy end on top because a high weight tips slowly so you can catch it.", 21 words, 9.15s).
+  Arrows/overlays: none.
+  Sound: tiny double-nod boing 9.70-10.10; pleased emote 10.15-10.80 (0.65s before cut).
+  Props: head-up broom upright on rug beside Sol; shelf bottles blank/emblem-only; no background Sols on sightline.
+
+CLIP 10 — closure gag: swept out of the arched window after the fleeing broom — 8.40s
+  Camera: 0.00-6.95 wide-medium from just inside the South arched window looking in at Sol on the rug, who faces the window (slow drift; plum room and green cauldron glow behind him); 6.95-7.60 as the broom passes the lens the camera is swept straight back out through the open arch with it (one continuous move, smooth on ones), stopping just outside the outer sill 7.60-8.40 looking back in at Sol framed LARGE inside the arch (never a speck).
+  Action: 0.00-6.70 Sol smugly balances head-up broom on raised right nub; 6.70-6.95 broom shudders with 2D gold sparkles right on "stays put"; 6.95-7.60 zooms straight off his nub and past us out the open window; 7.05-8.40 Sol stays planted inside arch, empty right nub still raised, staring after it. Cut on 8.40, no black.
+  Eyes: 0.00-7.05 SMUG (7.05s, star beside head) -> recoil bounce 7.05 STARTLED (7.05-8.40, 1.35s, O O eyes and exclamation mark right beside head, hat tip wobbling).
+  Narrator: 0.50-6.90 ("Next time you balance one, keep the heavy end up so it stays put.", 14 words, 6.40s; silent after).
+  Arrows/overlays: flat 2D golden sparkle ring 6.70-7.50 and dry-brush speed lines trailing broom through window.
+  Sound: smirking emote 0.55-1.10; sparkle twinkle + crisp whoosh 6.90-7.55; surprise emote 7.05-7.70 (0.70s before cut).
+  Props: broom exits open South arched window; tumbled books remain by East workbench; Tiny Sol A out of frame.
+
+------------------------------------------------------------------------------
+ACCURACY
+------------------------------------------------------------------------------
+Real physics: balancing a broom is stabilizing an inverted pendulum by sliding the support point back under
+  its centre of mass before it leans too far. Gravity's turning torque on a mass at distance L from the pivot
+  grows with L (tau = m*g*L*sin(theta)), while rotational inertia grows with L squared (I = m*L^2), so
+  angular acceleration alpha = (g/L)*sin(theta) drops as L rises and characteristic tipping time grows with
+  sqrt(L). Put plainly, gravity pulls just as hard either way, but a higher weight must swing through a longer
+  arc to tilt by the same angle, so it tips more slowly and leaves more reaction time to catch it.
+What is simplified: the script explains the effect through arc length and tipping speed rather than naming
+  torque and moment of inertia. For a real broom, the difference in tipping time between head-down and head-up
+  is modest—roughly 1.3 to 1.5 times as long—because the long wooden handle carries substantial mass of its
+  own (a short pencil compared with a full broom is the big version of the same principle), yet that modest
+  difference is still very easy to feel in your hand. Because a real broom falls in under a second either way,
+  Clip 07 shows both brooms in uniform slow motion (slowed by the same factor, with head-up taking 1.35x as
+  long as head-down) so the race and both arcs read cleanly.
+What is uncertain: exact fall times in Clip 07 depend on the modelled handle-to-head mass ratio and initial
+  ~4-deg tilt angle; key or simulate both drops at the same slow-motion scale with head-up at ~1.35x to 1.45x
+  head-down, and lock final clip durations to Arthur's actual recorded Eleven v4 takes.
+
+------------------------------------------------------------------------------
+YOUTUBE / INSTAGRAM METADATA
+------------------------------------------------------------------------------
+TITLE:
+Why Is A Broom Easier To Balance Upside Down?
+
+DESCRIPTION:
+Why is a broom easier to balance upside down? Sol and the Narrator find out: balancing a broom is really just catching it over and over as it starts to lean. Gravity pulls on the broom just as hard either way, but when the heavy straw head sits down low it only has a short arc to fall, so it tips over before you can react. Put the heavy end on top and that same weight has to swing through a much longer arc, so the broom tips slowly and gives you time to slide back under it. Of course, getting a witch's broom to stay put in a witch's tower is another problem altogether.
+
+HASHTAGS:
+#broom #balance #witchtower #centerofmass #physicsfun

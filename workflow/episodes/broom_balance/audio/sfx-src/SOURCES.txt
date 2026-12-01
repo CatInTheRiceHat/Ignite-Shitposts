@@ -1,0 +1,8 @@
+Epidemic Sound, through Higgsfield's sound search, downloaded 2026-11-29 for this film only:
+stick-drop.mp3         Wood, Impact, Cane, Stick, Drop                                            epidemic_sound:6da7fa6e-95fc-472d-b833-db0a2f8afae8
+books-fall.mp3         Objects, Book, Books, Fall On Floor 01                                     epidemic_sound:f9d72832-cd25-4abb-8b72-5b0cd79ffc02
+stick-swish.mp3        Swooshes, Swish, Stick, Fast Swipe Through Air 01                          epidemic_sound:0777d9b6-0728-4c50-ba5f-a2eb8028a9ae
+magic-shimmer.mp3      Magic, Shimmer, Spell, Cast, Transform, Shimmer, Sparkle, Twinkle 01       epidemic_sound:9d4fdc7c-3985-4c7e-bc53-09baf1f4ee3b
+cauldron-bubbling.mp3  Water, Bubbles, Liquid, Cauldron, Bubbling 01                              epidemic_sound:ffcf3363-d2ec-49f0-bf30-dece543a22bc
+wind-soft.mp3          Swooshes, Whoosh, Wind, Soft 04                                            epidemic_sound:120a5c8d-8eb8-47bf-a777-972af2758385
+The emotion sounds, boing, twinkle and squeaks in ../sfx are the level-matched copies made for the wet-shirt film.

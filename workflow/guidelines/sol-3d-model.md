@@ -68,6 +68,57 @@ after the third sheet and the bounce test clip: "OH ITS PERFECT." The frozen cop
 
 [Sol beside Mascot.png](sol-3d/sol-vs-mascot.png)
 
+## Set moves: how he walks, runs and the rest (approved 2026-12-01)
+
+Elaine: **"can we make sol have set walking animatons/running animations/etc so we can use them in the clips"**, then
+"when thats done please put it into guidelines as a reference". This is that reference. When Sol goes from one place
+to another in a clip, use one of these moves; do not hand-write a waddle for the shot.
+
+**Approved by Elaine, 2026-12-01**, on the second reel (`sol-moves-d3.mp4`: the seven moves and the chained walk,
+turn, scurry shot): **"looks good! i think we can put this into guidelines now"**. The numbers in `GAITS` are the approved moves; change one only when she asks. She has
+not seen a move done on the spot (never rendered), so that is not covered.
+
+![the moves](sol-3d/sol-moves-sheet.png)
+
+| Move | Use it when he is | What it looks like |
+| --- | --- | --- |
+| `walk` | going somewhere, everyday | a cozy waddle: rocks over each foot, soft bounce, arms swinging |
+| `run` | in a hurry | leaning into it, arms pumping, flame streaming back, off the ground between steps |
+| `scurry` | panicking | tiny fast feet, both arms up and flapping |
+| `sneak` | tiptoeing | crouched, a long careful step, a pause with the foot in the air |
+| `strut` | proud | tall, leaning back, the approved hands-on-hips, a big swagger |
+| `trudge` | sad | slumped, arms limp, feet dragging, flame drooping forward |
+| `skip` | happy | a bounding skip: a short push off, a long floaty hop, arms up while he is up |
+
+- **Where they are:** `../assets/sol-3d/moves/` (`moves_rig.py`; its `README.md` has the calls and a worked example).
+  The reel with every move is `../assets/sol-3d/moves/demo/sol-moves-d3.mp4` (a quick half-size draft, kept on this
+  Mac only). Rebuild it with `render_demo.sh` and `make_reel.py` in that folder.
+- **In a shot:** `m = move(t, "walk", PATH, t0, toward=CAM_POS, cheat=0.7)` then `act_move(sol, t, f, TL, m, ...)` where
+  the shot used `act()`. `route()` chains several moves with turns; any move can be done on the spot (the legs of the
+  slip gag). `move_time(move, metres)` says how long it takes, for planning the shot's length.
+- **Every move keeps the standing rules:** a planted foot stays where it was put (no sliding); he sets off with a
+  small wind-up dip and arrives with a springy settle; he is on twos; his shadow stays under him. `run` and `skip`
+  leave the ground for a moment on each step and come back down; the others always have a foot on it.
+- **Her notes on the first reel (2026-12-01), both fixed before she approved:** "the skip looks rly cluncky do u just wanna have bounces that have a
+  longer time to come down so its less janky looking? i think for the last animation the walk animation like phases
+  and teleports a bit". Two rules from that:
+  - **A hop needs time in the air.** The first skip was off the ground for 0.06 s a hop, which is one drawn pose (he
+    is drawn 12 poses a second): he popped up and was back down. It now floats 0.41 s, five poses (up, float, down).
+    Any move or gag that leaves the ground gets at least three drawn poses in the air (a quarter of a second).
+  - **He never jumps from one place to another.** In the chained shot the turn was set to start before the walk had
+    arrived, and he jumped the last 48 cm. `route()` now hurries a move that would still be going when the next one
+    starts, so it cannot jump; still plan each move's time with `move_time()` so nothing has to be hurried.
+- **Keep his face in the picture.** Side-on he shows no face, so turn his body most of the way to the camera while he
+  travels (`toward` and `cheat`, about 0.7 across the frame). His feet still step along his path.
+- **A camera that follows him rides his held pose** (`pose_time(t)`), or he judders in the frame.
+- **The moves do not set his eyes.** Pair them in the shot: `strut` with `smug`, `trudge` with `sad`, `scurry` with
+  `shocked`, `skip` with `happy`, `run` with `determined`. Every change of emotion still gets its bounce.
+- **A new move** is one line of numbers in `GAITS`; add it there and to the demo, then show her.
+- *(Claude's notes, not her words)* His legs show only 0.06 below his body, so the feet are small in any shot wider
+  than a medium; the body's rock, bounce and lean are what read. `sneak` holds his arms up in front, which hardly
+  shows from the front. Emotion marks are still placed per shot, from that shot's camera: in the demo reel the smug
+  star and the `!` sit away from his head because he is turned toward the lens.
+
 ## Poses Elaine has approved
 
 ### Hands on hips (approved 2026-11-28)

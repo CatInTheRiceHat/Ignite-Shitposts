@@ -7,19 +7,28 @@ Details: `workflow/guidelines/current-rules.md`, sections 1, 3 and 7.
 
 **Also 2026-11-28:** follow `workflow/guidelines/style-2.5d-slice-of-life.md` (Elaine's production guidelines for
 2.5D slice-of-life shorts, replaced by a fuller sheet later that day): pure Blender in EEVEE, never Cycles, no AI
-video-to-video, AI images only as flat hand-painted textures; toon shading, tinted shadows, warm ink outlines, a rim
+video-to-video, AI images only as flat hand-painted textures; toon shading, tinted shadows, no outlines (her correction the same day: "i dont like the lineart"), a rim
 light on Sol, subtle Kuwahara brushwork that never touches readable text, paper grain; Sol and his props on twos on a
 24 fps timeline with the camera smooth; Sol strictly mouthless. Not photoreal. Review every clip and cut with
 `workflow/guidelines/continuity-audit-12fps.md` (her 4×3 one-second audit; sheets from `scripts/audit_sheets.py`);
 never approve a shot from single frames. Where the motion and outline lines below disagree, those two pages win.
+
+**2026-11-30: anime energy layer.** Also follow `workflow/guidelines/style-anime-energy-layer.md`, Elaine's add-on
+to the 2.5D sheet (the 2.5D sheet wins where they disagree). Cozy stays the default, about 70% of a film; on the
+comedic beats it goes anime for a second or two: 1 to 1.5 second shots cut on the impact frame, low-angle hero shots,
+extreme close-ups, snap zooms, impact shake, hold-then-snap acting, snap-to graphic backgrounds (impact burst, glow
+card, spotlight), a "What if ___?" hook and an optional counter added after the brush pass, and a calm, deadpan
+Narrator. All in Blender EEVEE, lineless, mouthless. How it is applied and what is still to check with her:
+`workflow/guidelines/current-rules.md`, sections 2, 3, 4 and 6.
 
 **Read `workflow/guidelines/current-rules.md` first.** It is the one-page summary of everything Elaine
 has asked for (Sol, script, look, motion, props, sound, pipeline) and the step-by-step way an episode is
 made. Where an older line in this file disagrees with it (on-twos, paired stills, Sol's voice), that page
 wins. Fold new lasting feedback into it as well as the checklist.
 
-Current episode: **How Fire Was Discovered**, workflow/episodes/fire_discovery/.
-The user changed the story topic; preserve the earlier escalator episode.
+Latest finished episode (2026-11-30): **Why Is A Broom Easier To Balance Upside Down?**,
+workflow/episodes/broom_balance/. New topics come from the tracker sheet (current-rules.md, section 10).
+Preserve every earlier episode folder (escalator, fire_discovery and the rest).
 
 Read `workflow/AGENTS.md`, `workflow/README.md` and the linked creative guides
 from the repository root. All new work belongs under `workflow/`.

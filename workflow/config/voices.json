@@ -14,20 +14,28 @@
     },
     "Narrator": {
       "provider": "Higgsfield (ElevenLabs Eleven v4)",
-      "voice": "Arthur",
+      "voice": "Bram",
       "voice_type": "preset",
       "role": "off-screen Narrator",
       "speech_rate": 0,
       "playback_rate": 1,
-      "voice_id": "30fc8796-ceb6-4a66-b3a7-4a145ef7f346",
-      "voice_id_status": "Verified in Higgsfield list_voices on 2026-11-13",
+      "voice_id": "549ff70a-3ee7-4f04-a4d9-89a24fab7709",
+      "voice_id_status": "Verified in Higgsfield list_voices on 2026-11-30",
       "model": "elevenlabs_v4",
-      "preview_url": "https://d1xarpci4ikg0w.cloudfront.net/audio_voice_preset/preview/080fcbab-8be3-4d60-8156-3c3040421e0f.mp3",
+      "preview_url": "https://cdn.higgsfield.ai/audio_voice/92b784d6-f194-414b-8d78-fb7108ba4d5a.wav",
       "stability": 0.5,
       "similarity_boost": 0.75,
       "request_shape": "generate_audio: model elevenlabs_v4, prompt = the line, dialogue = [{text, voice_type: preset, voice_id}], stability 0.5, similarity_boost 0.75; returns mp3 (44.1 kHz mono)",
-      "model_decision": "Elaine, 2026-11-27: \"i changed the voice so in higgsfield u can now see we use eleven labs but i kept arthur\". Her own Higgsfield tests that evening used Eleven v4 with Arthur at stability 0.5 and similarity 0.75. Before this the Narrator was seed_audio; episodes recorded with it keep their takes and metadata.",
-      "pace_note": "Arthur reads about 10 to 45% slower on Eleven v4 than on seed_audio: time shots to the real takes."
+      "model_decision": "Elaine, 2026-11-30: \"oh btw can we change arthur to bram now\", with a screenshot of her own Bram tests in Higgsfield. Model and settings (Eleven v4, stability 0.5, similarity 0.75) are carried over from Arthur unchanged; she did not mention them. Earlier, 2026-11-27: \"i changed the voice so in higgsfield u can now see we use eleven labs but i kept arthur\". Episodes recorded with Arthur keep their takes and metadata.",
+      "pace_note": "Elaine, 2026-11-30: \"i think his is faster than arthur\". Not measured yet: time shots to Bram's real takes. Arthur on Eleven v4 read about 2.3 words a second plus about 0.3 s at each comma or full stop, so a plan made at Arthur's pace should run a little long for Bram, not short.",
+      "tone_tags": "Elaine, 2026-12-01, after trying them herself in Higgsfield: \"the []things work!!!\". Inline tone tags in square brackets (for example [sarcastic]) placed before the words they apply to change Bram's delivery. Send them in the line; strip them from captions and from narration checks. Parentheses are untested.",
+      "previous_voice": {
+        "voice": "Arthur",
+        "voice_id": "30fc8796-ceb6-4a66-b3a7-4a145ef7f346",
+        "voice_type": "preset",
+        "preview_url": "https://d1xarpci4ikg0w.cloudfront.net/audio_voice_preset/preview/080fcbab-8be3-4d60-8156-3c3040421e0f.mp3",
+        "used": "2026-11-13 to 2026-11-30 (through the broom film v1)"
+      }
     }
   },
   "sol_voice_reference": "workflow/episodes/sol_kling_test/audio-test.json",

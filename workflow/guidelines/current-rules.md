@@ -1,6 +1,6 @@
 # Elaine's current rules: read this first
 
-Updated 2026-11-28 (later) with Elaine's **production guidelines for 2.5D slice-of-life shorts** ([style-2.5d-slice-of-life.md](style-2.5d-slice-of-life.md)): pure Blender in EEVEE, toon shading and hand-painted textures, warm outlines, Sol on twos with a smooth camera, and the 4×3 audit (sections 1, 3, 4 and 7). Earlier that day, with her notes on the first cut of the wet-shirt video: **the look is now 3D, not painted** (section 3), Sol wears no clothes, scripts slow down and say why (section 2). Before that 2026-11-27 (late), with her notes on the first Neon-written script (more science, a definite conclusion, section 2); earlier that day with her notes on the shower-curtain script and on its first cut (camera and emotions, section 4); before that 2026-11-26, after the coffee-ring episode; first written after the candle episode ("Why does a flame always point up?").
+Updated 2026-11-30 with Elaine's **anime energy layer** ([style-anime-energy-layer.md](style-anime-energy-layer.md)), an add-on to the 2.5D sheet: cozy by default, with short anime-style hype beats on the comedic moments (fast cuts, low hero angles, snap zooms, snap-to graphic backgrounds, a hook and a counter on screen, a deadpan Narrator); sections 2, 3, 4 and 6. Before that 2026-11-28 (later) with her **production guidelines for 2.5D slice-of-life shorts** ([style-2.5d-slice-of-life.md](style-2.5d-slice-of-life.md)): pure Blender in EEVEE, toon shading and hand-painted textures, no outlines (her correction the same day), Sol on twos with a smooth camera, and the 4×3 audit (sections 1, 3, 4 and 7). Earlier that day, with her notes on the first cut of the wet-shirt video: **the look is now 3D, not painted** (section 3), Sol wears no clothes, scripts slow down and say why (section 2). Before that 2026-11-27 (late), with her notes on the first Neon-written script (more science, a definite conclusion, section 2); earlier that day with her notes on the shower-curtain script and on its first cut (camera and emotions, section 4); before that 2026-11-26, after the coffee-ring episode; first written after the candle episode ("Why does a flame always point up?").
 
 This page collects everything Elaine has asked for into one place, sorted by topic, so a new episode can
 start from here. Where this page and an older guide disagree, **this page wins**; the
@@ -53,7 +53,15 @@ making the candle episode, not preferences she stated. The dated history behind 
 
 ## 2. Script and voice
 
-- **Gemini 4 Neon writes the script and plans the animation.** Elaine, 2026-11-27: "Whenever I give you a video
+- **Claude (Fable) writes the script and plans the animation; Gemini is scrapped.** Elaine, 2026-11-30: "instead of
+  using gemini can we just use fable to make the script so we're scrapping gemini and just keeping it same".
+  *(my reading)* Nothing else about the script step changes: write from the full current guidelines and the same
+  references listed below, return the same things (final narration, scene order, timing, on-screen actions, visual
+  cues), check the draft against the guidelines before showing it, show her the script and wait for her go. No `agy`
+  call and no `neon/` folder for new episodes; the `neon/` folders of the wet-shirt and broom episodes stay as they
+  are. The rest of this bullet is the earlier Neon arrangement, kept for the reference list and the two rules in bold
+  at its end, which still hold (a change she dictates is edited straight in; a rewrite is now also mine).
+  *Earlier, 2026-11-27 to 2026-11-30:* "Whenever I give you a video
   topic, use Gemini 4 Neon to write the script and plan the animation." Her steps: pass Neon the topic and the
   **full text** of the current script guidelines, with "any examples, templates, or character references the
   guidelines rely on so Neon has the same context you do"; ask it "to follow our existing format and return
@@ -112,7 +120,8 @@ making the candle episode, not preferences she stated. The dated history behind 
   with a "next time you..." line and a last gag on Sol. *(my reading)* This is the shape of an ending from now on:
   the definite conclusion (Sol listens and nods), then the closure scene with the joke, ending on Sol's reaction to
   it. It replaces "no joke after the last line" in the two rules above. The gag itself is that episode's.
-- **The Narrator is a funny old man, and he exclaims like one.** Arthur's voice is an old man's. Elaine, 2026-11-27,
+- **The Narrator is a funny old man, and he exclaims like one.** Written when the voice was Arthur, an old man's
+  voice; the Narrator is Bram from 2026-11-30 (section 6) and she has not changed this direction. Elaine, 2026-11-27,
   on the hyped lines she had suggested a few minutes earlier: "wait but the guy is an old man....", then "i think the
   guy should be like OH MY GOODNESS", "or like say some shit like HOLY CHEESE AND CRACKERS", "or like pg shit". So his
   big reactions are wholesome, PG, old-fashioned exclamations in ALL CAPS ("OH MY GOODNESS!", "HOLY CHEESE AND
@@ -129,6 +138,43 @@ making the candle episode, not preferences she stated. The dated history behind 
   does not mention it afterwards. *(my reading)* Her "that's good" was said about the last scene, with the rest of
   the answer not objected to; the other three points are applied on that footing and are hers to overrule. This
   narrows the two rules above: caps and exclamations stay available, but one outburst per film.
+- **Calm and deadpan while the picture goes big.** Elaine's anime energy layer, 2026-11-30
+  (`guidelines/style-anime-energy-layer.md`): "The narrator stays calm and deadpan through all of it. The bigger the
+  visuals get, the funnier his flat voice is." So on the hype beats (section 4) the camera, the timing and the
+  backgrounds get louder and the voice does not. *(my reading)* This goes one step past "Funny, not corny" above,
+  where he already plays it straight: his ordinary lines are delivered flat. The warmth toward Sol and talking to him
+  directly do not change. *(my reading)* The one ALL CAPS outburst a film is dropped: the loud moment now comes from
+  a meme sound effect (the bullet below), not from his voice. Still hers to overrule.
+- **Clean, and PG meme sound effects are welcome.** Elaine, 2026-11-30, about making scripts funny: "bram can make
+  some stupidly funny comments but we cant have swears and shit", then "how about we add the pg memes like GET OUT
+  and FAAAAHH", then, when Claude first read those as lines for Bram to say: "wait but they sound effects". So: no
+  swearing and nothing that implies it (no bleeps), and the edit may drop in clean meme sound clips such as "GET
+  OUT" and "FAAAAHH". Bram does not say them; he stays flat and the clip does the shouting. The script marks where
+  each one lands, like any other sound effect (section 6). *(my reading)* They stay rare so they keep hitting: one
+  or two a film, each meme once, on a hype beat (section 4), on the impact frame, and never over a narrator line or
+  a science sentence.
+- **Bram's humour: a baffled friend talking straight to Sol.** Elaine, 2026-12-01, giving the example herself: "for
+  bram's humor we can do like 'okay what the heck sol why did u do that'". So his funny lines are casual and said to
+  Sol by name, the way a friend reacts out loud to something dumb: plain everyday words, a question he does not
+  expect an answer to, mild exasperation. "What the heck" is as strong as the language gets: asked on 2026-12-01 whether "hell" was fine too (she had typed
+  "what the hell sol" as an example line in another chat), she said "yeah heck is most". So "hell", "damn" and
+  anything above them are out of scripts, captions and descriptions.
+  *(my reading)* This is the voice for his reactions; the calm delivery above still holds (he is baffled, not
+  shouting), and the science sentences stay clear and correct. Claude's earlier suggestions sit under it as other
+  ways to write the same voice: understatement, an oddly exact detail, a compliment with an insult in it, breaking
+  off the explanation to deal with Sol, being petty. She said "yeah yeah yeah" to that list in general, not to each
+  one. Lines still react to what Sol decided and do not describe what we can already see ("Funny, not corny").
+  **Sarcasm is wanted:** shown three sample lines in this voice, she picked out the sarcastic one ("No, yeah, sure,
+  put it on your head. That'll help.") with "oh SARCASM!!!!", and asked whether the voice can do "sarcasm or like
+  tones". **Tone tags in square brackets work on Bram.** She tried them herself in Higgsfield the same
+  day: "OH it works!!!", "the []things work!!!". So a Narrator line can carry a tag in front of the words it applies
+  to, for example `[sarcastic] No, yeah, sure, put it on your head. That'll help.` *(working practice)* Higgsfield's
+  Eleven v4 has no tone setting of its own (only the text, stability and similarity), so the tag in the text is the
+  way to ask for a tone. Write the tag in the script line and send it to the voice as written; strip every `[tag]`
+  from the captions and from the text `check_narration.py` compares against, since the tag is not spoken. Use a tag
+  where the tone would not come through from the words alone, not on every line, and listen to each tagged take:
+  which tags she tried is not recorded here, so a new one (`[sighs]`, `[whispers]`, `[deadpan]`) is checked by ear
+  the first time. Parentheses such as "(uh oh)" are untested; use square brackets.
 - **Slow down, explain more, and say WHY.** Elaine, 2026-11-28, on the first wet-shirt cut (81 s, 120 words, four ideas
   in 30 seconds): "someone commented on the script bc rn its going over it too fast like im not absorbing anything.
   soooo uhhhh lets see if we can fix that somehow by redoing the script he wants more explanation yk and the why most
@@ -141,12 +187,20 @@ making the candle episode, not preferences she stated. The dated history behind 
   he gets sprayed with water by a car and then we do like the explanation thing". *(my reading)* The Narrator can
   open by greeting Sol or remarking on what he has or is doing, a calm beat, and then the thing that needs
   explaining happens TO Sol, big and funny. The splash itself is that episode's idea, not a rule.
-- *(working practice)* **Time lines at Arthur's real pace when planning:** about 2.3 words a second plus about 0.3 s
-  at each comma or full stop inside a line. Neon's first draft allowed 4.4 s for a 16-word line that takes about 7.
+- *(working practice)* **Time lines at the Narrator's real pace when planning.** Arthur read about 2.3 words a second
+  plus about 0.3 s at each comma or full stop inside a line; Bram (the voice from 2026-11-30) is faster by her ear ("i think his is faster than arthur") but not
+  measured yet, so use Arthur's figure for the first draft, which leaves room, and correct it from Bram's first takes. Neon's first draft allowed 4.4 s for a 16-word line that takes about 7.
   And **no more than two close-ups in a row without Sol**, with different framings; three in a row (17 s) left the
   Narrator talking to nobody.
+- **Short lines are written without commas.** Elaine, 2026-11-30, while the broom film was being redone with Bram:
+  "just a note for you try putting the short voicelines without commas for example wha thte hell sol". The voice
+  takes a breath at every comma, so "Good heavens, Sol." came out as two pieces with a gap before "Sol". *(my reading)*
+  A short reaction line (about six words or fewer) goes to the voice with no comma inside it, the name included:
+  "Good heavens Sol." The captions show the same words. Longer explanation lines keep the commas they need to be
+  understood. Her example showed the form only: a minute later, "wait no dont do the what the hell sol b/c its not
+  age appropriate". **Lines stay age-appropriate** (PG, as on 2026-11-27): no "hell" or stronger.
 - **Sol is silent.** "we will cut the sol voice entirely so like sol will just be a silent character and
-  it will just be the narrator just educating us". Narrator only (Arthur, `config/voices.json`).
+  it will just be the narrator just educating us". Narrator only (Bram, `config/voices.json`).
 - **Scripts are interactive.** The Narrator talks to Sol and reacts to what he does; Sol answers by
   acting. Her example: "what are you doing sol?", Sol wiggles the candle and looks up "as if hes trying
   to signal the narrator", "ohhh, you must be wondering why its standing up still", "and then sol nods".
@@ -165,7 +219,7 @@ making the candle episode, not preferences she stated. The dated history behind 
   document she can read through: "storyboarding and scripting ... that includes how the clips will be
   filmed".
 - **One minute at most.** Elaine, 2026-11-29, after the 2 min 25 s wet-shirt film: "in the future let's do like 1 min
-  vidoes max". *(my reading)* Every new video is 60 seconds or less, about 130 spoken words at Arthur's pace with
+  vidoes max". *(my reading)* Every new video is 60 seconds or less, about 130 spoken words at Arthur's pace (Bram's to be measured) with
   the pauses; pick one idea and explain it properly inside that, cutting scope before cutting the "why". This also
   keeps a render to well under an hour on her Mac. The lines below are the earlier targets and still fit under it.
   She added: "ik austin said a lot of explanation but" (Austin is the commenter behind "Slow down, explain more"
@@ -252,6 +306,30 @@ making the candle episode, not preferences she stated. The dated history behind 
   Her answers the same day on three points where the sheet met earlier notes (that page has them in full): Sol
   stays matte ("yup keep it matte"); his emotion marks stay 3D ("keep the 3d expression effects"); the stress colour
   is the indigo shade she already picked ("yes").
+- **The anime energy layer** (`guidelines/style-anime-energy-layer.md`, pasted by Elaine 2026-11-30; her text is on
+  that page, unchanged). An add-on to the production guidelines above, which stay the base and win where the two
+  disagree.
+  - **"Cozy is the default. Anime energy is the punctuation."** The warm golden-hour look holds for most of the film;
+    on the comedic beats (the realization, the dumb decision, the punchline) "the camera, timing and backgrounds go
+    full anime for a second or two, then drop back to cozy. Roughly 70% cozy, 30% hype." Each hype beat is "bigger and
+    dumber than the one before". "Don't let the hype take over."
+  - **Snap-to backgrounds.** For the length of a beat the set is replaced by a flat graphic card (its own view layer,
+    or a plane parented to the camera), then it snaps back:
+    - **Impact burst** (shock, big realization): flat saturated sky-blue, white flat 2D speed lines radiating from
+      behind Sol, a 2-frame white flash at the start, optional soft halftone dots on the card. "Once or twice per
+      short at most, or it stops hitting."
+    - **Glow card** (smug, "he thinks he's winning"): warm golden-yellow gradient, flat 2D light rays, flat 2D
+      sparkles and hearts drifting up. "Sol's own sparkles stay 3D."
+    - **Spotlight entrance** ("a dramatic entrance for something dumb"): the set goes dark and a warm cone lights Sol
+      from above with god rays. "Shadows stay plum-indigo, never black."
+    - "On every card, Sol keeps his toon shading and rim light, so he still looks like the same character."
+  - **Still true on every beat:** no outlines (speed lines are effects, not outlines), no mouth, no 3D motion blur,
+    no AI video pass, no pure black shadows.
+  - *(my reading)* "Halftone dots on the background only, never on Sol or the set" is read as a rule for the card;
+    the set keeps the shadow halftone of the comic-book look she confirmed on 2026-11-29 until she says otherwise.
+    The cards, the camera helpers and the on-screen text are not built in any scene kit yet.
+  - The shot rhythm, camera, acting and expressions of the layer are in section 4; the Narrator's delivery in
+    section 2; the hook and the counter in section 6.
 - **The 4×3 continuity audit** (`guidelines/continuity-audit-12fps.md`; section 6 of the same guidelines, replacing
   the version she gave earlier on 2026-11-28). No shot is approved from single frames. Every rendered clip and every
   finished cut is cut into one-second 4×3 contact sheets with `scripts/audit_sheets.py` (frame 1 of each sheet
@@ -286,6 +364,16 @@ making the candle episode, not preferences she stated. The dated history behind 
   in it: a café over a kitchen, a skate park over a pavement, a concert stage over a bedroom.
 - **Not bland.** She called an early flat render "so bland". Shots need lively staging, depth and
   lighting.
+- **The background always has something going on.** Elaine, 2026-11-30, asking for the broom film to be redone:
+  "shit is super boring when the background doesnt have stuff going on take for example the grey shirt one i had to
+  regnerate it with trees and a cool setting because of this. make sure to update guidelines for that as well".
+  *(my reading)* A dressed set is not enough if it sits still: behind Sol in every shot there is something alive and
+  moving (trees and leaves in the wind, birds, clouds, other Sols busy with their own thing, steam, bubbles, swinging
+  or flickering things, light that shifts), and the place itself is a "cool setting" with a view, not a plain wall.
+  Check it per shot from that shot's own camera before rendering: if the frame behind him is one flat surface or
+  nothing in it moves, restage or dress it. The older limits still hold: the movement stays off the line behind Sol's
+  face, his prop and the thing being explained (section 4, "Cuts and backgrounds"), it is softer and slower than he
+  is, and the science close-ups stay easy to read.
 - **"make it stimulating ... and cute".** Add small delightful extras where they fit the scene. Her
   example: "floating sols in the background with space helmets ... during the space sequence".
 - **Space helmets leave his legs out.** Floating Sols "need to have their legs hanging out so theyre
@@ -304,6 +392,31 @@ making the candle episode, not preferences she stated. The dated history behind 
 - **No 3D motion blur; flat 2D smears instead.** A fast move (a hop, a quick turn, knocking something over) gets one
   or two frames of flat 2D smear arcs, multiple-limb echoes or dry-brush speed lines.
 - **Cozy ambient effects are flat 2D** placed in the 3D scene: coffee steam, dust motes in sunbeams, breeze lines.
+- **Hype beats: the anime energy layer** (`guidelines/style-anime-energy-layer.md`, Elaine, 2026-11-30). About 30%
+  of a film, on the comedic beats only; the rest stays cozy (section 3).
+  - **Shot rhythm.** In a hype stretch shots last "about 1 to 1.5 seconds"; cozy stretches "can hold 2 to 3 seconds".
+    "Cut on the impact frame, not after it."
+  - **Camera, still smooth on ones:** a low-angle hero shot (camera near the surface Sol stands on, looking up, 18 to
+    24 mm) "when Sol commits to something dumb"; an extreme close-up where his eyes fill the frame (85 to 135 mm) to
+    land a reaction; an over-the-shoulder face-off, Sol against the thing he is up against, framed "like two fighters
+    before a fight"; a snap zoom (push in or change focal length over 3 to 4 frames, hard ease-out, then still); an
+    impact shake (4 to 6 frames of decaying shake on the camera's rotation, then still); a whip pan between shots (3
+    to 4 frames, sold with a flat 2D streak smear because motion blur stays off).
+  - **Hold, then snap** ("the main anime beat"): 6 to 10 frames of stillness, then the new pose snaps in over 2
+    frames with overshoot and settles. Harder squash and stretch than on cozy beats. The hero pose is asymmetric,
+    leaning into the lens, flame tips flaring tall. "Sol is never fully frozen. Even during holds, his flame tips
+    flicker and he breathes."
+  - **Expressions without a mouth:** shock (huge round eyes, the body stretches up for 1 to 2 frames then holds, a 3D
+    sweat drop pops on); panic ("> <" eyes, a fast jitter on twos, faster flicker, the indigo stress shade creeping
+    down from the tip); smug (chin up, flame tall and steady, 3D sparkles); defeat (flame shrinks, body slumps into a
+    squash, eyes go to flat lines). "Hold the funniest expression in an extreme close-up for 8 to 12 frames before
+    cutting."
+  - *(my reading)* The science is still explained in the cozy stretches with the steady close-up below; a hype beat
+    is for Sol's reaction or decision, not for a sentence that has to be understood. The script lists the hype beats
+    in order with what makes each bigger than the last. The eyes come from the eyes model as it is (ring eyes for
+    shock without added pupils, her own smug eye) unless she asks for new shapes. At these shot lengths a one-minute
+    film is roughly 25 to 35 shots: plan the render time before starting. Every planned snap zoom, shake, flash, whip
+    smear, card swap and long hold is listed with its time for the audit reviewer, or it will be reported as a glitch.
 - **Dynamic camera.** "can these camera angles be dynamic". Plan one purposeful move per shot (push,
   arc, crane, slide) and animate it in the Blender skeleton so the paint pass follows it.
 - **A different angle for each shot.** "I rly love dynamic angles so see if u can make the video more lively and
@@ -318,6 +431,15 @@ making the candle episode, not preferences she stated. The dated history behind 
   shot on Sol. The later clips travel too: a whip to the prop, riding along with the thing being explained, a
   crane over a wall, an orbit round Sol. *(my reading)* Do the travelling at the start or end of a clip and
   settle while the science has to be read, so the steady close-up rule above still holds for those seconds.
+- **Point-of-view and over-the-shoulder shots.** Elaine, 2026-11-29, while the broom script was being written: "is
+  there a way we can encorporate more dynamic angles like maybe u can do like a pov of the top of the broom when sol
+  is trying to balance the broom end up and stuff as well as over shoulder angles theres a lot u can do with
+  animation". So the camera can sit ON things and look from where they are: riding the top of the prop and looking
+  down at Sol, looking out from behind his shoulder at what he sees. *(my reading)* Every script plans at least one
+  shot from the prop's own point of view and one over Sol's shoulder, chosen where they help the idea (the broom-top
+  view shows the sway Sol has to chase), and looks for other views only animation can do: through a thing, along it,
+  from underneath, riding it as it falls. A camera that rides a moving prop moves with it smoothly; Sol stays readable
+  in the frame, and the steady close-up rule still holds for the seconds where the science is read.
 - **No cut between two shots with the same framing.** On the stress ad: "the cut from first clip to 2nd clip is a bit
   unusual ... starting the camera from a close up of sol's face and zooming out instead ... removes the uneessesary
   choppyness" (2026-11-26). Clip 2 had opened on clip 1's own wide framing. *(working practice)* When two clips share a
@@ -375,6 +497,18 @@ making the candle episode, not preferences she stated. The dated history behind 
   Squash and stretch on every hop and landing, a wind-up before a move, overshoot and a springy settle after
   it. Props he moves get the same treatment as long as they stay physically believable.
 - **Emotion comes from movement**, since he has no mouth: tilts, bounces, arm raises, nods.
+- **Getting about: use his set moves.** "can we make sol have set walking animatons/running animations/etc so we
+  can use them in the clips" (2026-11-30), then "put it into guidelines as a reference". Seven ready-made moves:
+  `walk` (everyday), `run` (in a hurry), `scurry` (panic), `sneak` (tiptoe), `strut` (proud, hands on hips), `trudge`
+  (sad), `skip` (happy). The reference with the picture and the rules is `guidelines/sol-3d-model.md`, "Set moves";
+  the code and how to call it are in `assets/sol-3d/moves/`. *(working practice)* When he goes from one place to
+  another, pick one of these (`move()` and `act_move()`, or `route()` for several in a row) and do not hand-write a
+  waddle; turn his body toward the camera while he travels (`cheat`) so his face shows; plan the shot's length with
+  `move_time()`. Her notes on the first reel (2026-12-01): "the skip looks rly cluncky do u just wanna have bounces
+  that have a longer time to come down so its less janky looking? i think for the last animation the walk animation
+  like phases and teleports a bit". So: a hop is in the air long enough to be seen going up, floating and coming
+  down (at least three drawn poses, a quarter of a second), and he never jumps from one place to another: each move
+  in a chain has arrived before the next starts. **Approved 2026-12-01** on the second reel: "looks good! i think we can put this into guidelines now".
 - **He stands on the ground.** "sol is floating which goes against nature" (2026-11-26). His feet touch the surface
   and his shadow in every frame; after a hop he comes back down. *(working practice)* The painter can leave him in
   the air after a hop: prefer a squash-and-spring with his feet planted, and measure his feet after any hop
@@ -452,15 +586,34 @@ Props must behave like real objects. Each rule below came from a clip she sent b
   it with his hand and when he raises his hand up it should topple down". A tilted prop stays tilted
   only while his hand is on it, and falls back when he lets go.
 
+- **Balancing means arm out, the thing standing on the tip of his hand.** Elaine, 2026-11-29, giving the go for the
+  broom film: "remember that balancing means hand out and then on the tip of his hand u wanna balance the broom up".
+  When Sol balances something, his arm nub is held straight out and the thing stands upright on the very tip of it,
+  not gripped and not leaning on his body; he keeps it up by moving under it.
+  **And it must not float.** Elaine, 2026-11-30, on the broom film: "the broom is also like floating on sol's hand
+  which doesnt make sense". *(my reading)* The thing has to be seen resting ON him: its foot pressed into the top of
+  the nub with no gap of light or background between them from that shot's camera, a contact shadow under it, the
+  nub turned palm-up and big enough in frame to read as a hand holding weight, and the nub dipping and springing a
+  little as the weight shifts. Check the contact on a close still from every balancing shot's own camera before
+  rendering, at several times across the shot, not once.
+
 ## 6. Sound and edit
 
-- **The Narrator is Arthur on Eleven v4** (Elaine, 2026-11-27: "i changed the voice so in higgsfield u can now see we use
-  eleven labs but i kept arthur"). Model `elevenlabs_v4`, stability 0.5, similarity 0.75, same Arthur voice id
-  (`config/voices.json`). He reads slower than on seed_audio, so record the takes before timing the skeleton.
+- **The Narrator is Bram** (Elaine, 2026-11-30: "oh btw can we change arthur to bram now", with a screenshot of her
+  Bram tests in Higgsfield). Higgsfield preset, id in `config/voices.json`. *(my reading)* The model and settings stay
+  as they were for Arthur, since she named only the voice: `elevenlabs_v4`, stability 0.5, similarity 0.75. Record the
+  takes before timing the shots; his pace is not measured yet. Films already made keep their Arthur takes. Where an
+  older line on this page or in the other guides says "Arthur", read it as the Narrator.
+  *Earlier:* Arthur on Eleven v4 (2026-11-27: "i changed the voice so in higgsfield u can now see we use eleven labs but
+  i kept arthur").
 - **A pause after every narrator line, and whole takes.** Elaine, 2026-11-27: "after every time arthur says smth there
   needs to be a pause ... be really aware of like the pauses make sure that the video flows nicely", and "the 'second'
-  from arthur is cut off. make sure that you put full audio for each thing". About a second of quiet between lines; no
-  take that starts or ends mid-sound. How: "Several Sols, square films and a bare set" in section 8.
+  from arthur is cut off. make sure that you put full audio for each thing". No take that starts or ends mid-sound.
+  **The gap between two narrator lines is 0.25 s** (Elaine, 2026-11-30: "ik how u said to leave a 0.5 gap between
+  voices can we chop that to 0.25 instead and update the guidelines"). *(my reading)* 0.25 s of quiet is the gap when
+  one line follows another with nothing happening in between; it replaces "about a second" (2026-11-27) and the 0.4 to
+  0.5 s the edits used. A longer silence is still right where the picture needs it (a crash, a held reaction): that is
+  a beat, not a gap. A line still ends at least 0.25 s before its clip does. How: "Several Sols, square films and a bare set" in section 8.
 - **Sounds for what physically happens.** Elaine, 2026-11-28, on the upgraded 15-second short: "can we add sound
   efffects for the cars driving by and etc the water splashing?" Every physical event on screen (a car passing, a
   splash, water landing, drips) gets its own clear sound, timed to the frame it happens on. *(working practice)*
@@ -488,11 +641,25 @@ Props must behave like real objects. Each rule below came from a clip she sent b
   beat of quiet before the picture changes. *(working practice)* `episode_edit.py` now fails the build if a take or a
   sound effect ends less than `min_tail` (0.25 s) before its clip does. Make room by starting the line earlier,
   using more of the clip, or picking a shorter sound; never by letting it run over.
+- **PG meme sound effects** (Elaine, 2026-11-30: "how about we add the pg memes like GET OUT and FAAAAHH ... they
+  sound effects"). Clean meme clips dropped into the edit on the big moments; the Narrator never says them. One or
+  two a film, each once, on the impact frame of a hype beat, finishing inside its own clip and not over a narrator
+  line (the rule and its limits are in section 2). *(working practice)* Keep the clips in `assets/meme sounds/`,
+  level-matched like the other effects (peak -3 dB, leading silence trimmed). None are saved yet. They are other
+  people's audio: for a paid ad, also build a cut without them and tell her, as with the music.
 - **Music:** use the songs she puts in `assets/music/`.
 - **No black at the end.** "when the clip ends cut the black"; she confirmed "yes no black at last clip".
   The video stops the moment the last clip stops, with no fade or cut to black. Picture and sound end on
   the same frame; trim the audio to the video length.
 - **Captions:** Rammetto One, 105 px at 1080p, white with a 12 px orange (#F07B2A) outline.
+- **A hook and a counter on screen** (the anime energy layer, Elaine, 2026-11-30;
+  `guidelines/style-anime-energy-layer.md`, section 6). At the top, a short "What if ___?" question "in a clean white
+  serif with a soft shadow (no outline)". Optionally, on the left, a running counter: "a small serif label with a
+  bigger number under it, ticking up as things get worse" ("Tabs Open", "Hours Until Deadline", "Sols in the Group
+  Project"); "the last number should be absurdly big. This is the hook that keeps people watching to the end." All
+  text goes on after the Kuwahara pass (composited last, or added in the edit). *(my reading)* The spoken-word
+  captions above keep their font and orange outline; the serif is for the hook and the counter only, and neither may
+  sit on the caption band or on Sol's face. No serif font has been chosen yet.
 
 ## 7. How she wants the work done
 
@@ -505,6 +672,11 @@ Props must behave like real objects. Each rule below came from a clip she sent b
   seamless, flat, hand-painted gouache textures (wood grain, plaster, fabric, countertops, paper) used as image
   textures on Blender materials. *(my reading)* Making those textures still spends credits, so ask first as usual. *(Before that: gray Blender skeleton clip, then a Higgsfield paint pass, Gemini Omni Flash 1.2,
   mode `edit`, with the skeleton as the video reference.)*
+- **Long renders are hard on her Mac.** Elaine, 2026-11-29, during the third full render of the 145-second wet-shirt
+  film (about 2.5 hours each, with the Mac kept awake): "can this be the last time please cuz my computer is gonna
+  die". *(my reading)* Do not start another full re-render of a film without asking her; after a review re-render
+  only the shots that failed, and tell her how long it will take first. The one-minute limit (section 2) keeps a
+  full render short, but the asking still applies.
 - **Keep credit use down.** "to cut down on credits". Repaint only the clips that need it, and ask before
   a big spend.
 - **720p is the final quality.** "i lwk couldnt tell it was low quality lets just keep it like this"
@@ -806,6 +978,71 @@ the production guidelines in section 3, then run the 4×3 audit on every clip be
   loop over it. Paint requests go in one JSON file, fetched into the Higgsfield sandbox and passed by reference.
 - A long script costs in proportion: this 81 s film was about 265 credits of paint with three shots painted twice.
 
+### Props he handles, views from above, things that fly *(working practice, from the broom episode's first audit, 2026-11-30; Claude's findings, not Elaine's words)*
+
+The first full render of the broom film failed 40 of 60 audit sheets, almost all for things a still at the real camera
+would have shown before the 66-minute render. What it taught:
+
+- **A prop Sol lifts, holds or balances is placed from his arm tip, every pose.** Read where the tip of his arm really
+  is (`hand_at`) and put the prop there; never animate the prop on its own curve beside him. In v1 the broom swung up
+  "by itself" next to him, and two brooms stood beside him touching nothing.
+- **When he holds something, his face is to the lens and the thing is out to his side.** Arms out in front of him put
+  the prop between the lens and his face; side-on puts one prop in front of him and hides the other behind him.
+- **If the hand is the point of the shot, the hand is in the frame.** An over-the-shoulder view that crops his arm
+  leaves the bottom of the broom hanging in the air.
+- **From above, nothing round and warm under his chin.** The rug's gold centre spot under him read as a chin or
+  muzzle from the broom-top view. Stand him off it (the side away from the lens).
+- **Look at what hangs between a high camera and the floor.** The paper-star garland became yellow streaks across the
+  picture as soon as the broom-top camera moved half a metre.
+- **A thing that flies off goes across the picture, side-on, before it goes past the lens.** Coming straight at the
+  camera it is a small ring for six frames. Park it afterwards where it cannot throw a shadow into the room.
+- **Pale props against the bright window disappear.** Turn the staging so they stand against the dark wall.
+- **A sound effect under the last word of a line stays at 0.2 gain or less.** At 0.5 the shimmer turned "stays put"
+  into "stays pushed" for the transcriber; the word-for-word check on the finished cut caught it.
+- **A hold while the Narrator talks still has eyes.** He looks at the thing, at the other thing, then up to the voice.
+- **Check every shot on five or six stills across its length at the real camera before the full render**, not only
+  the first, middle and last frame: the broken moments were between them.
+
+### A film with fast cuts, cards and a prop he balances *(working practice, from the broom film v2, 2026-11-30 and 12-01; Claude's findings, not her words)*
+
+- **A prop on his arm is placed from the arm's own surface.** `nub_top()` and `stand_on_nub()` in
+  `episodes/broom_balance/scene3d/tower_life.py` cast a ray onto the arm mesh on that frame's pose and press the
+  prop's foot a little way into it. Guessing the height from an empty left air under the broom (her note: "floating
+  on sol's hand"). Hold the arm a little raised and forward (about 8 and 22 degrees) so the nub shows under the prop,
+  and give the film one medium shot of the contact itself.
+- **Many shots, few renders.** At the anime layer's pace a one-minute film is about 24 shots. Cut the camera inside
+  a rendered piece (`CUTS` in `film_plan.py`) and join pieces into groups for the edit (`make_edit.py`), so a
+  Narrator line can run across the cuts and the "no sound across a cut" check still holds between groups.
+- **Let a shot follow its line.** Time a shot's acting from the take's word times (`WORDS`, `T_EX01` and the like in
+  `film_plan.py`), so a re-recorded line only needs its word times changed.
+- **Check marks and framing per camera.** Marks are set in his own space: from a low or side camera they land far
+  from his head or outside the frame. For those shots use a face without marks (sparkle, happy), or move the camera.
+  An extreme close-up aims at `eye_mid()`, not at a guessed height.
+- **A light that moves must not cast shadows.** Two swinging jar lanterns with shadows on made the half-size draft
+  about ten times slower (their shadow maps were redrawn every frame); so did letting the trees outside cast shadows.
+  Measure a few frames before a long render.
+- **Draft at 12 a second.** `STEP=2 QUALITY=draft SCALE=50 render_all.sh` renders every second frame at half size:
+  the whole film in about 15 minutes, at exactly the audit's rate. Cut it, make the sheets, have it reviewed, fix,
+  and only then do the one full render.
+- **A low camera needs to be close.** From the floor at two metres Sol was a small shape over an empty band of
+  planks; at about 1.4 m with the target near his hat he fills the frame like a poster.
+- **Sound effects from the Higgsfield (Epidemic) search are licensed per video and per delivered version:** download
+  each again for a new cut that goes to her (`audio/sfx-src-v2/SOURCES.txt`), do not reuse the last film's files.
+- **Sol is never half in the room's shade.** Where he stood on the edge of the sun patch, its edge and a few leaf
+  shadows cut across his face and belly and read as a see-through layer with a "mouth" under his eyes; with his back
+  to the window he was one flat dark crimson shape. `sol_sun()` in `tower_life.py` gives him his own copy of the sun,
+  blocked only by himself (light linking works in EEVEE), and the room keeps its sun patch and leaves. A draft at
+  half size did not show this; look at one full-size frame of every shot where he leaves the middle of the set.
+- **A wide shot in a tall frame.** Two things that fall the same way land on each other, and a character who steps
+  aside ends up against the frame edge behind one of them. Fan the falls apart (one a little toward the lens, one a
+  little away) so they end as an open V, and put the lens where there is air between him and the nearest prop.
+- **A toss is thrown.** If the prop leaves the floor while his arm stays still, it floats. The arm dips, then flings.
+- **A background Sol right behind the hero** reads as something in his hand or on his hat. Leave that one out of the
+  piece (`stage_tower(..., sweeper=False)`), or move the lens.
+- **Fix before the one full render, not after it.** The final cut's audit still found six pieces to redo (about half
+  the film's frames). The draft audit passed them because the fixes made after it were only checked on a few
+  stills. After the last fix, render the draft again and have that reviewed, then do the full render.
+
 ### Paint prompt rules *(working practice)*
 
 - Never write the word "mouth", not even "no mouth", and no mood words such as "happily". Say what his
@@ -842,6 +1079,11 @@ it and tell her. Keep the working versions in the episode's `renders/` folder.
 Candle episode: she chose the title **Why Does A Flame Always Point Up?** (2026-11-25). The finished cut is
 not in `completed/` under that name yet; see the note at the end of this page.
 
+**No thumbnails.** Elaine, 2026-11-25, a few minutes after asking for one: "just put all finished clips with their
+complete youtube headline into completed folder u can skip on the generating the thumbnails". Do not generate a
+thumbnail unless she asks for one for that video. (Earlier, 2026-11-16, she had a thumbnail saved in `completed/` as
+"<title> Thumbnail"; use that name if she asks again.)
+
 ## 10. Topics, the tracker sheet and working unattended
 
 Elaine, 2026-11-26.
@@ -873,6 +1115,13 @@ Elaine, 2026-11-26.
   description"). Do not reuse the candle row's `#science #physics #education #animation #cool`. Pick five
   that fit that video's topic, e.g. coffee: `#coffee #coffeering #fluiddynamics #sciencefacts #didyouknow`.
   *(working practice)* Five, because the same description is used as the Instagram caption.
+- **LinkedIn is posted by her, by hand.** Elaine, 2026-11-26: "okay i'll just post from ignite page then". The
+  LinkedIn connection can only post as her own profile, not as the Ignite page (tested that day: "Organization
+  permissions must be used when using organization as owner"), and she does not want her own account shown. So do not
+  post to LinkedIn; when she asks, give her the file and its caption to paste.
+- **She does not read run reports.** Elaine, 2026-11-26, on the reports an unattended run writes: "i will not read the
+  reports lol but its good". Keep them for debugging; tell her in the chat, in a line or two, anything she needs to
+  know (a failed or skipped night, a spend, a problem in the cut).
 - *(working practice)* **Uploading.** YouTube ("Ignite Education") and Instagram (`ignitefindyourfire`) are
   connected through Composio. Check what is already posted first (`YOUTUBE_LIST_CHANNEL_VIDEOS` with
   `mine`, `INSTAGRAM_GET_IG_USER_MEDIA`) so nothing is posted twice. YouTube:

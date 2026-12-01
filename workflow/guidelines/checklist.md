@@ -777,6 +777,7 @@ eyes because more is absorbed."):
 - [ ] Is there a closure scene after the conclusion, with a "next time you..." line and a last gag?
 - [ ] For this episode: Sol in little gray pants slips in a puddle, and the wet patch lands somewhere embarrassing.
 - [ ] Do the lines suit Arthur, who sounds like an old man? (Open: keep Arthur, or a younger voice.)
+  *(Answered 2026-11-30: the Narrator is now Bram; rules page, section 6.)*
 
 While that was with Neon, three more messages answered her own question about the old man:
 
@@ -1109,3 +1110,195 @@ Check these on every explanation film:
   emotion things are close to sol". Claude's reading: for future videos, not a request to re-render this one. Place
   every mark next to his head as seen by that shot's camera and check it on a still before the render. (The
   reviewers had flagged the same thing in f04 and f11 of film v3.)
+
+## Setting and camera for the broom episode (Elaine, 2026-11-29)
+
+- **Her words** on the next topic ("Why can you balance a broom more easily when the heavy end is on top?"): "for the
+  next topic lets situate this like sol is in a witches tower and shit and has a witch hat lol". Claude's reading:
+  this episode's set is a witch's tower room and Sol wears a witch hat throughout (hats are allowed, section 1 of
+  the rules page); it is this episode's idea, not a rule for later ones.
+- **Her words**, a few minutes later: "is there a way we can encorporate more dynamic angles like maybe u can do like
+  a pov of the top of the broom when sol is trying to balance the broom end up and stuff as well as over shoulder
+  angles theres a lot u can do with animation". Claude's reading: lasting. Plan point-of-view shots from the prop and
+  over-the-shoulder shots in every script, and look for views only animation can do (rules page, section 4).
+- **Her words**, giving the go for the broom script: "remember that balancing means hand out and then on the tip of
+  his hand u wanna balance the broom up. i think u can start making the vide onow". Claude's reading: when Sol
+  balances a thing, his arm nub is held out and the thing stands upright on the very tip of it, not gripped and not
+  resting against his body; and the go covers the takes, the build and the render of this script.
+- *(Reviewer findings, not Elaine's words, 2026-11-30)* The first full cut of the broom film was audited on 60
+  one-second sheets by three fresh reviewers: 40 failed. Before rendering any shot, check on stills across its length
+  that (1) a prop Sol lifts or balances really sits on the tip of his arm in every pose and that the arm is in frame,
+  (2) nothing round sits under his chin from a high camera, (3) nothing hangs between a high camera and him,
+  (4) his marks are inside the frame and beside his head, (5) anything that flies off is seen side-on. Details: rules
+  page, section 8, "Props he handles, views from above, things that fly".
+
+## Who writes the script, and the Narrator's voice (Elaine, 2026-11-30)
+
+- **Her words**, asking to redo the broom ("hat") short: "for now can we change that instead of using gemini can we
+  just use fable to make the script so we're scrapping gemini and just keeping it same". Claude's reading: lasting.
+  Claude (Fable) writes every script and animation plan from now on; no Gemini 4 Neon, no `agy`. Everything else
+  about the script step is unchanged: same guidelines and references, same return format, same check, show her the
+  script and wait for her go (rules page, section 2).
+- **Her words**, a few minutes later, with a screenshot of Bram lines in her Higgsfield voice list: "oh btw can we
+  change arthur to bram now". Claude's reading: lasting. The Narrator is the Higgsfield preset Bram
+  (`config/voices.json`); model and settings carried over from Arthur because she named only the voice. Earlier films
+  keep their Arthur takes.
+- [ ] Was the script written by Claude from the full current guidelines, and shown to her before any take?
+- [ ] Are the narrator takes Bram, and were the shots timed to his real takes?
+
+## Anime energy layer (Elaine, 2026-11-30)
+
+- **Her words:** "yo can we update the guidlinees shits", with a pasted sheet, "Anime energy layer (add-on to the 2.5D
+  slice-of-life sheet)". Her text is in `style-anime-energy-layer.md`, unchanged. Claude's reading: lasting, for every
+  film from the next one; the 2.5D sheet stays the base and wins where they disagree (her first paragraph).
+
+- [ ] Is the film mostly cozy (about 70%), with the anime treatment only on the comedic beats (the realization, the
+  dumb decision, the punchline), a second or two each, and does it come back to the golden-hour set between them?
+- [ ] Does each hype beat top the one before it?
+- [ ] Hype shots about 1 to 1.5 s, cozy shots 2 to 3 s, each cut on the impact frame and not after it?
+- [ ] Is there a low-angle hero shot (18 to 24 mm) where Sol commits to something dumb, an extreme close-up on his
+  eyes (85 to 135 mm) for a reaction, and an over-the-shoulder face-off with the thing he is up against?
+- [ ] Snap zooms over 3 to 4 frames then still; impact shake 4 to 6 frames then still; whip pans 3 to 4 frames with a
+  flat 2D streak smear and no motion blur?
+- [ ] Hold, then snap: 6 to 10 still frames, the new pose in over 2 frames with overshoot, then a settle? Is Sol
+  still flickering and breathing through the hold?
+- [ ] Are shock, panic, smug and defeat told with eyes, body, flame and 3D marks, with no mouth, and is the funniest
+  one held in an extreme close-up for 8 to 12 frames?
+- [ ] Snap-to cards: impact burst used once or twice at most; glow card sparkles and hearts flat 2D while Sol's own
+  sparkles are 3D; spotlight shadows plum-indigo, not black; Sol toon-shaded with his rim light on every card?
+- [ ] Is there a short "What if ___?" hook at the top in a white serif with a soft shadow and no outline? If there is
+  a counter on the left, does it tick up to an absurdly big last number?
+- [ ] Was all text added after the Kuwahara pass, and is it clear of the captions and of Sol's face?
+- [ ] Is the Narrator calm and deadpan through every hype beat?
+- [ ] No outlines, no mouth, no 3D motion blur, no AI video pass, no pure black shadows?
+- [ ] *(working practice)* Were the planned snap zooms, shakes, flashes, whip smears, card swaps and long holds given
+  to the audit reviewer with their times?
+
+Open, asked 2026-11-30, with the answer being worked to until she replies (details on that page):
+1. Does the one ALL CAPS outburst a film go, now that the Narrator is deadpan throughout? Working answer: it goes.
+2. "Halftone dots ... never on Sol or the set": only about the impact-burst card, or do the set's shadow dots (the
+   comic-book look she liked on 2026-11-29) go too? Working answer: only the card; the set keeps them.
+3. Shock eyes "with tiny pupils" and smug eyes "closed in upward curves": new eye shapes, or the ones in the eyes
+   model (plain rings; her "half eye turned 180")? Working answer: the model's shapes.
+4. Do the spoken-word captions stay Rammetto One with the orange outline while the hook and counter are serif?
+   Working answer: yes.
+
+## Redo of the broom ("hat") film: backgrounds and the floating broom (Elaine, 2026-11-30)
+
+- **Her words:** "shit is super boring when the background doesnt have stuff going on take for example the grey shirt
+  one i had to regnerate it with trees and a cool setting because of this. make sure to update guidelines for that as
+  well". Claude's reading: lasting, for every film. Something alive moves behind Sol in every shot, and the place has
+  a view (rules page, section 3, "The background always has something going on").
+- **Her words:** "the broom is also like floating on sol's hand which doesnt make sense". Claude's reading: this film,
+  and lasting for anything he balances or carries: visible contact, no gap, a contact shadow, checked from each
+  shot's own camera (rules page, section 5).
+- **Her words:** "also please just regenerate the video but with the new 2.5 guidelines". Claude's reading: the same
+  film (same topic, tower, hat and narration she gave the go for on 2026-11-29), made again under the 2.5D sheet and
+  the anime energy layer she pasted the same evening, with Bram's voice and the two fixes above. The shot plan is
+  rewritten by Claude for the new layer; the narration words are not.
+- **Her words**, on Bram: "i think his is faster than arthur". Not measured; shots are timed to his real takes.
+- [ ] From each shot's own camera: is something moving behind Sol, and is the background more than one flat surface?
+- [ ] In every balancing shot, at several times: does the prop touch his nub with no gap, with a contact shadow?
+
+## Gap between narrator lines (Elaine, 2026-11-30)
+
+- **Her words:** "btw ik how u said to leave a 0.5 gap between voices can we chop that to 0.25 instead and update the
+  guidelines". Claude's reading: lasting. When one narrator line follows another, the quiet between them is 0.25 s
+  (rules page, section 6); a longer silence stays only where the picture has a beat of its own.
+- [ ] Is the quiet between back-to-back narrator lines 0.25 s, with no longer dead air unless the picture is doing something?
+
+## Guidelines compared with the chat records (2026-11-30)
+
+Elaine: "can you compare guidelines with the chat records to see if we got everything updated from my suggestions to
+corrections into the guidelines". All 600 messages she typed in the Claude Code chats (from 2026-11-25) and the Codex
+chats (2026-11-13 to 2026-11-25) were checked against these pages. Four things she had said were not on the rules
+page and were added (her words, with the rule on the rules page):
+
+- "u can skip on the generating the thumbnails" (2026-11-25). No thumbnails unless she asks (section 9).
+- "okay i'll just post from ignite page then" (2026-11-26). LinkedIn is posted by her, by hand (section 10).
+- "i will not read the reports lol but its good" (2026-11-26). Was only on this page; now also section 10.
+- "can this be the last time please cuz my computer is gonna die" (2026-11-29). Was on this page and in Claude's
+  notes; now also section 7.
+
+- [ ] No thumbnail made unless she asked for one?
+- [ ] Nothing posted to LinkedIn; file and caption handed to her when she asks?
+- [ ] Before a full re-render: did she say yes, and was she told how long it takes?
+
+## Clean humour and PG meme sound effects (Elaine, 2026-11-30)
+
+- **Her words:** "for video script im wondering how to make this funny because bram can make some stupidly funny
+  comments but we cant have swears and shit", then, after Claude's suggestions for flat, clean lines: "how about we
+  add the pg memes like GET OUT and FAAAAHH". Claude first read those as lines for Bram to shout; she corrected it:
+  "wait but they sound effects". Claude's reading: lasting. No swearing and no bleeps; clean meme sound clips may be
+  dropped into the edit on the big moments; Bram does not say them and stays deadpan.
+- *(Claude's note, not her words)* The clips are other people's audio. For a paid ad, build a cut without them as
+  well and tell her, as already done for the music. No clips are saved in the project yet.
+
+- [ ] No swear words, and nothing bleeped or implied?
+- [ ] Meme sound clips ("GET OUT", "FAAAAHH" and the like): one or two in the film, each used once, on a hype beat,
+  on the impact frame, not over a narrator line?
+- [ ] Is Bram flat throughout, reacting to what Sol decided and not describing what we can already see?
+
+## Bram's humour (Elaine, 2026-12-01)
+
+- **Her words:** "yeah yeah yeah for bram's humor we can do like 'okay what the heck sol why did u do that'".
+  Claude's reading: lasting. His funny lines are casual, said straight to Sol by name, mildly exasperated, in plain
+  everyday words; "what the heck" is as strong as the language gets. Delivery stays calm (baffled, not shouting).
+
+- [ ] Do Bram's reaction lines sound like a friend talking to Sol ("okay what the heck Sol, why did you do that"),
+  not like a written joke?
+- [ ] Nothing stronger than "heck"?
+- **Her words, a minute later** (on Claude's sample line "No, yeah, sure, put it on your head. That'll help."):
+  "oh SARCASM!!!! can higgsfield do sarcasm or like tones and shit also one thing i saw ppl do was like the
+  parentheses and u do some shit like (uh oh)". Claude's reading: sarcasm is wanted in Bram's lines. Whether the
+  voice follows tone tags or bracketed asides is untested (Eleven v4 in Higgsfield has no tone setting); a five-line
+  test was offered (about 2.3 credits) and not needed: she tried it herself.
+- **Her words, after her own test in Higgsfield:** "OH it works!!!", then "the []things work!!!". Claude's reading:
+  tone tags in square brackets, such as `[sarcastic]`, change Bram's delivery, so scripts may use them. Which tags
+  she tried is not recorded; parentheses are untested.
+- [ ] Is there some sarcasm in Bram's reactions?
+- [ ] No tone tag or stage direction left in the captions?
+
+## Short voice lines without commas (Elaine, 2026-11-30)
+
+- **Her words:** "just a note for you try putting the short voicelines without commas for example wha thte hell sol".
+  Claude's reading: lasting. A short reaction line is written for the voice with no comma in it ("Good heavens Sol."),
+  because the voice pauses at each comma; longer explanation lines keep theirs (rules page, section 2).
+- [ ] Do the short lines (six words or fewer) have no comma, so each is read in one breath?
+- [ ] Tone tags in square brackets only where the words alone would not carry the tone, and each tagged take
+  listened to?
+- **Her words, 2026-12-01**, asked whether "hell" is allowed since she had written "what the hell sol" in another
+  chat: "yeah heck is most". Claude's reading: "heck" is the ceiling; "hell" and "damn" are out.
+- [ ] No "hell" or "damn" in any line, caption or description?
+
+## Sol's set moves (Elaine, 2026-11-30; approved 2026-12-01)
+
+- **Her words:** "can we make sol have set walking animatons/running animations/etc so we can use them in the clips",
+  then "alr perfect and when thats done please put it into guidelines as a reference". Claude's reading: lasting.
+  Seven moves were built (`walk`, `run`, `scurry`, `sneak`, `strut`, `trudge`, `skip`) in `assets/sol-3d/moves/`; the
+  reference is `guidelines/sol-3d-model.md`, "Set moves".
+- **Her words on the first reel, 2026-12-01:** "the skip looks rly cluncky do u just wanna have bounces that have a
+  longer time to come down so its less janky looking? i think for the last animation the walk animation like phases
+  and teleports a bit". What was wrong (Claude's finding): the skip was in the air for one drawn pose a hop; in the
+  chained shot the turn started before the walk had arrived, so he jumped 48 cm. Both changed.
+- **Her approval, 2026-12-01**, after the second reel (`sol-moves-d3.mp4`): "looks good! i think we can put this into guidelines now". The seven moves are approved as
+  they are in that reel. Not covered: a move done on the spot, which she has not seen.
+
+- [ ] When Sol goes from one place to another, is it one of the set moves and not a waddle written for the shot?
+- [ ] Does the move fit his mood in that beat (strut when proud, trudge when sad, scurry in a panic)?
+- [ ] Is his face visible while he travels (body turned toward the camera), and do his feet stay where they land?
+- [ ] Every hop, skip or jump: is he in the air for at least three drawn poses (a quarter of a second), going up,
+  floating and coming down, not popping up for one pose?
+- [ ] Does he ever jump from one place to another between two poses? Each move in a chain must have arrived before
+  the next one starts (plan with `move_time()`).
+
+## Broom film v2, final-cut audit (reviewer findings, 2026-12-01; not Elaine's words)
+
+- [ ] Any hard shadow edge across Sol's face or belly (the edge of a sun patch, a leaf shadow)? Look at a full-size
+  frame, not a half-size draft.
+- [ ] In a wide shot, is Sol clear of the frame edge and of every prop in front of him, for the whole shot?
+- [ ] Do two things that fall or land end up apart, not on top of each other?
+- [ ] When he throws or lifts something, does his arm do it?
+- [ ] Is a background Sol standing right behind the hero's arm or hat?
+- [ ] Does any caption sit on the one thing the shot is about (the broom's foot on his arm)?
+- [ ] Was the draft rendered and reviewed again after the last fix, before the full render?
