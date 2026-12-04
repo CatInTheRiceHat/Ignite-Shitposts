@@ -739,6 +739,7 @@ color because wet fabric traps more light." Her message, whole:
 > guidelines and generate again"
 
 Before that, when the build had already started: "wait bro dont make the oh no", "wait can i see the script".
+**Replaced 2026-12-01** (guitar-noodle film): "btw i trust u enough now to proceed with video after u make the script". The script is posted in the chat and the work carries straight on; no stop for a go on the lines (current-rules.md, section 2).
 
 - [ ] Does the script open the way she asked for this episode: the Narrator says "Woah Sol, nice shirt", and then
   Sol is sprayed with water by a passing car? (Episode direction. Read as: Sol is wearing the shirt.)
@@ -1226,6 +1227,20 @@ page and were added (her words, with the rule on the rules page):
 - [ ] Nothing posted to LinkedIn; file and caption handed to her when she asks?
 - [ ] Before a full re-render: did she say yes, and was she told how long it takes?
 
+## Her meme clips: use them, and use them correctly (Elaine, 2026-12-01)
+
+Her words, after putting eleven clips in `assets/memes/`: "i added some meme sound effects into the folder u can use in
+the video please use them", then "before u do that tho u might want to dive into the significance of these memes to
+understand their origin and therefore you'll be able to use them correctly". Claude's reading at the time: lasting; it
+loosens the "one or two a film" below. **That reading was wrong.** Elaine, 2026-12-02, on the guitar film's first cut
+(six clips): "theres too many memes i said keep it 1-2 per video". One or two a film; the rest of this section stands.
+
+- [ ] Each clip used is on a moment that IS the situation its meme is for (the list of meanings is in
+      current-rules.md, section 6). A clip with no such moment in the film is left out, and she is told which and why.
+- [ ] A clip new to the folder was looked up (origin, how people use it) before it was placed, and added to that list.
+- [ ] Each clip once, on the frame it happens, not over a Narrator line, finished inside its own group of shots.
+- [ ] She was told anything the look-up turned up that she may not want (for example where "faaah" is said to come from).
+
 ## Clean humour and PG meme sound effects (Elaine, 2026-11-30)
 
 - **Her words:** "for video script im wondering how to make this funny because bram can make some stupidly funny
@@ -1338,3 +1353,61 @@ page and were added (her words, with the rule on the rules page):
 - [ ] Did she ask for this upload? Then post with the sheet's Description as the caption without waiting, and tell
   her afterwards with the link.
 - [ ] Checked first that it is not already posted, and read the post back afterwards?
+
+## The guitar film's closing crowd shot: more Sols, a fuller park, no phones (Elaine, 2026-12-01)
+
+- **Her words**, on a still of the shot over Sol's shoulder at the crowd: "err i feel like ther sould be more sols
+  also i dont get why they're holding phones and shit errr.... also the park loks bland add paths and flourish add
+  more greenery thats why our scenes need more there should be SHIT everythwere like irl. ok dont make the new renders
+  unless i tell u to". Claude's reading: the crowd, the gag and the park are about this film; "scenes need more ...
+  like irl" is lasting (rules page, section 3); "no new renders unless I tell you" stands until she lifts it (rules
+  page, section 7). Just before it she had written "can you stop rendering right now and render later".
+- [ ] Is the ground between Sol and the horizon as full as a real place (paths, bushes, beds, stalls, lights, things
+  people left about), from each shot's own camera, with no plain stretch of one colour?
+- [ ] Is a crowd big enough to fill the ground it stands on to the edges of the frame?
+- [ ] Does everything a background character holds make sense from the picture alone, one idea per gag?
+- [ ] Has she asked for this render? If she stopped the last one, nothing is rendered until she says.
+
+## The guitar film's first cut: Elaine's notes (2026-12-02)
+
+She watched `guitar-v2.mp4` and sent these, with four stills. Her words in quotes; the rules are in current-rules.md
+(sections 1, 2, 5, 6 and "Arms that reach" in section 8). Claude's readings are marked.
+
+- **Arms.** On the shock card: "arm detaches in the fahhh". On a still of the guitar's bridge showing beside his
+  body: "make this a must please i dont want to see detached hands like this so no rectangles poking out. if u need
+  to u can certainly use puppet pins or whatever rigging ig to morph it correctly". Lasting, and a must.
+  *(Claude's reading)* The "rectangle" in the still was the guitar's bridge, not his hand: he stood in front of the
+  guitar and its edge showed at his outline. The fix covers both: arms always seen joined, and no prop edge at his outline.
+- **Memes.** "theres too many memes i said keep it 1-2 per video". Lasting.
+- **Emotion sounds.** "i think we said for every emotion sol has u alternate when u do sound effects but can we bring
+  that back so everything gets own sound effect", and "when u do the lightbulb and the flower thing u have to make
+  sure the previous sound ends before u do the next emotion". Lasting; replaces "not a sound on every face" (2026-11-27).
+- **The phone.** "the body morphs uhhh i dont think thats how phones work also tetchnically sl should be behind the
+  led screen and pressing itwith his hand". *(Claude's reading)* "Behind the led screen" = standing at the phone's
+  screen, as a person filming does, with his arm on the screen; "the body morphs" = the hop's squash, and the squash
+  that came with a change of face on the cut. Lasting as "a device is worked the way it works".
+- **Why the fork.** "when sol grabs the fork it makes no sense why he would do that. before he grabs the fork add lie
+  a small scene where hes like ohhh guitar string looks like noodle like a thought bubble or smth or he looks at the
+  crowd eating noodles". The thought bubble is for this film; "show why he does it" is lasting *(Claude's reading)*.
+- **The crowd.** On a still of the little Sols with cups and forks: "this makes no sense to me. lets just remove the
+  osls holding noodles and for that like guitar scene ig we can do a thought bubble instead. also i feel like the
+  sols should be like cheering and shiii idk it looks so sad we should add more sols in the audience or smth".
+  Lasting: a crowd cheers, holds nothing without a reason, and is big.
+- **Guidelines.** "aight once u done please update guidelines too thanks".
+
+- [ ] In every shot, from its own camera, on close stills at the frames where his arms move: is each arm seen
+      leaving his body and running unbroken to its tip? None behind his head or body with only the tip showing?
+- [ ] Does any part of a prop show at the edge of his outline where it could be taken for a loose hand (a bridge, a
+      handle, a box)? He stands beside the thing he plays or works, not in front of it.
+- [ ] Where he touches something, does his arm actually get there (stretched if need be), with no hop or squash?
+- [ ] Is every device worked the way a person works it (a phone: from its screen side, his arm on the screen)?
+- [ ] For every thing Sol does: would a viewer know why from the picture alone? If not, is there a beat that shows
+      the thought (a thought bubble, a look at what gave him the idea)?
+- [ ] For every thing in the frame: would a viewer ask "why is that there"? Then it explains itself or it goes.
+- [ ] Is the crowd cheering (bouncing, arms up, happy eyes), empty-handed unless the story says why, and big?
+- [ ] Meme clips: one or two in the whole film?
+- [ ] Does every face Sol changes to on screen have its own emotion sound, on the frame it appears?
+- [ ] Is each emotion (or meme) sound over before the next face and its sound begin? (`make_edit.py` checks overlap.)
+- [ ] *(working practice)* No change of face on a cut (the new shot would open on the squash).
+- [ ] *(working practice)* A revised cut that goes to her has its own downloads of the catalogue's sounds.
+

@@ -27,7 +27,8 @@
 > - **Slow down and say why (2026-11-28).** One idea per shot: say it, show it, give the reason behind it, and only
 >   then move on. More explanation beats more gags. A longer film is fine if it is easy to follow.
 > - **The look is 3D (2026-11-28):** the Blender render is the film, in the 2.5D look of `style-2.5d-slice-of-life.md`; Sol wears no clothes (hats are fine).
-> - **Show Elaine the script before building.** No takes, skeleton clips or paint until she says go.
+> - **Post the script in the chat, then carry on** (Elaine, 2026-12-01: "i trust u enough now to proceed with video
+>   after u make the script"). This replaces "show Elaine the script before building" (2026-11-27).
 
 Current production order: prepare first and last stills (generate or reuse) -> show BOTH to the user ->
 explicit approval of that exact pair -> Gemini Omni Flash 1.2 clip ->

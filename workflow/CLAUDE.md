@@ -26,8 +26,8 @@ has asked for (Sol, script, look, motion, props, sound, pipeline) and the step-b
 made. Where an older line in this file disagrees with it (on-twos, paired stills, Sol's voice), that page
 wins. Fold new lasting feedback into it as well as the checklist.
 
-Latest finished episode (2026-11-30): **Why Is A Broom Easier To Balance Upside Down?**,
-workflow/episodes/broom_balance/. New topics come from the tracker sheet (current-rules.md, section 10).
+Latest finished episode (2026-12-02): **Why Does A Guitar String Look Like A Wavy Noodle On A Phone Camera?**,
+workflow/episodes/guitar_noodle/ (before it: the broom film, workflow/episodes/broom_balance/). New topics come from the tracker sheet (current-rules.md, section 10).
 Preserve every earlier episode folder (escalator, fire_discovery and the rest).
 
 Read `workflow/AGENTS.md`, `workflow/README.md` and the linked creative guides

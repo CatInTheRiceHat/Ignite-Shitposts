@@ -1,6 +1,6 @@
 # Elaine's current rules: read this first
 
-Updated 2026-11-30 with Elaine's **anime energy layer** ([style-anime-energy-layer.md](style-anime-energy-layer.md)), an add-on to the 2.5D sheet: cozy by default, with short anime-style hype beats on the comedic moments (fast cuts, low hero angles, snap zooms, snap-to graphic backgrounds, a hook and a counter on screen, a deadpan Narrator); sections 2, 3, 4 and 6. Before that 2026-11-28 (later) with her **production guidelines for 2.5D slice-of-life shorts** ([style-2.5d-slice-of-life.md](style-2.5d-slice-of-life.md)): pure Blender in EEVEE, toon shading and hand-painted textures, no outlines (her correction the same day), Sol on twos with a smooth camera, and the 4×3 audit (sections 1, 3, 4 and 7). Earlier that day, with her notes on the first cut of the wet-shirt video: **the look is now 3D, not painted** (section 3), Sol wears no clothes, scripts slow down and say why (section 2). Before that 2026-11-27 (late), with her notes on the first Neon-written script (more science, a definite conclusion, section 2); earlier that day with her notes on the shower-curtain script and on its first cut (camera and emotions, section 4); before that 2026-11-26, after the coffee-ring episode; first written after the candle episode ("Why does a flame always point up?").
+Updated 2026-12-02 with Elaine's notes on the first cut of the guitar film: **his arms are always joined to his body and nothing pokes out beside him ("a must")** (section 1), an action shows its reason and a device is worked the way it works (sections 2 and 5), a crowd cheers and holds nothing without a reason (section 5), **one or two meme clips a film**, and **every emotion gets its own sound, each one over before the next emotion** (section 6). Before that 2026-11-30 with her **anime energy layer** ([style-anime-energy-layer.md](style-anime-energy-layer.md)), an add-on to the 2.5D sheet: cozy by default, with short anime-style hype beats on the comedic moments (fast cuts, low hero angles, snap zooms, snap-to graphic backgrounds, a hook and a counter on screen, a deadpan Narrator); sections 2, 3, 4 and 6. Before that 2026-11-28 (later) with her **production guidelines for 2.5D slice-of-life shorts** ([style-2.5d-slice-of-life.md](style-2.5d-slice-of-life.md)): pure Blender in EEVEE, toon shading and hand-painted textures, no outlines (her correction the same day), Sol on twos with a smooth camera, and the 4×3 audit (sections 1, 3, 4 and 7). Earlier that day, with her notes on the first cut of the wet-shirt video: **the look is now 3D, not painted** (section 3), Sol wears no clothes, scripts slow down and say why (section 2). Before that 2026-11-27 (late), with her notes on the first Neon-written script (more science, a definite conclusion, section 2); earlier that day with her notes on the shower-curtain script and on its first cut (camera and emotions, section 4); before that 2026-11-26, after the coffee-ring episode; first written after the candle episode ("Why does a flame always point up?").
 
 This page collects everything Elaine has asked for into one place, sorted by topic, so a new episode can
 start from here. Where this page and an older guide disagree, **this page wins**; the
@@ -49,6 +49,16 @@ making the candle episode, not preferences she stated. The dated history behind 
   it", and "i think sol can only look good with like hat accessories not sure about clothes". So Sol is never dressed.
   A hat or other headwear is allowed. If a story needs a garment, he holds it at his side or it is a prop near him.
 - **No particles** come off Sol, ever: "scrap the fire particles".
+- **His arms are always joined to his body, and nothing pokes out beside him. A must.** Elaine, 2026-12-02, on the
+  guitar film's first cut, with a still of the guitar's bridge showing beside his body: "make this a must please i
+  dont want to see detached hands like this so no rectangles poking out. if u need to u can certainly use puppet
+  pins or whatever rigging ig to morph it correctly"; and on the shock card, where his arms were flung up behind his
+  head: "arm detaches in the fahhh". So, in every frame of every shot: each arm is seen leaving his body and running
+  unbroken to its tip; no arm sits behind his head or body where only its tip shows; and no part of a prop (a
+  guitar's bridge, a handle, a box) shows at the edge of his outline where it can be taken for a loose hand. His arm
+  may be stretched or reshaped to reach what he is touching; that is better than a short nub that does not get there.
+  *(my reading)* It is checked like the mouth rule: on close stills of every shot from its own camera before a
+  render, and again on the audit sheets. How: "Arms that reach" in section 8.
 - **A logo version exists** (body only, no arms or legs), saved at her request beside the full model.
 
 ## 2. Script and voice
@@ -76,6 +86,15 @@ making the candle episode, not preferences she stated. The dated history behind 
   **Show her the script and wait for her go before any take, skeleton clip or paint** ("wait can i see the script",
   2026-11-27). **A small change she dictates word for word is edited straight into the script**, with a note in its
   header, not sent round Neon again (asked on 2026-11-28 whether that was fine: "yeah obviously").
+- **No wait for a go on the script any more.** Elaine, 2026-12-01, during the guitar-noodle film, when the script had
+  been shown and the work had stopped to ask whether the lines were good to record: "btw i trust u enough now to
+  proceed with video after u make the script". So: write the script, check it against this page, save it, post the
+  dialogue in the chat, and carry straight on to the takes, the set, the animation and the render. This replaces
+  "Show her the script and wait for her go before any take, skeleton clip or paint" in the bullet above ("wait can i
+  see the script", 2026-11-27). *(my reading)* It covers an episode's ordinary cost (takes, sound effects, the one
+  full render). A second full re-render (section 7), an upload (section 10) and any big unusual spend are still asked
+  about. If she comments on the script while the film is being made, her note wins and the affected takes and shots
+  are redone.
 - **Be more scientific.** Elaine, 2026-11-27, on the first wet-shirt script: "also be more scientific". That script
   said light "bounces" and "goes deeper" and "wet fabric traps more light" without ever naming what happens.
   *(my reading)* Name the real process and use its real words, each explained in passing the first time: light
@@ -150,9 +169,17 @@ making the candle episode, not preferences she stated. The dated history behind 
   and FAAAAHH", then, when Claude first read those as lines for Bram to say: "wait but they sound effects". So: no
   swearing and nothing that implies it (no bleeps), and the edit may drop in clean meme sound clips such as "GET
   OUT" and "FAAAAHH". Bram does not say them; he stays flat and the clip does the shouting. The script marks where
-  each one lands, like any other sound effect (section 6). *(my reading)* They stay rare so they keep hitting: one
-  or two a film, each meme once, on a hype beat (section 4), on the impact frame, and never over a narrator line or
-  a science sentence.
+  each one lands, like any other sound effect (section 6). They stay rare so they keep hitting: **one or two a film** (her own number, 2026-12-02, after a cut that had
+  six: "theres too many memes i said keep it 1-2 per video"), each meme once, on a hype beat (section 4), on the
+  impact frame, and never over a narrator line or a science sentence.
+- **What Sol does has to make sense: show why he does it.** Elaine, 2026-12-02, on the guitar film, where he saw a
+  noodle on the phone and ran off for a fork: "when sol grabs the fork it makes no sense why he would do that. before
+  he grabs the fork add lie a small scene where hes like ohhh guitar string looks like noodle like a thought bubble
+  or smth or he looks at the crowd eating noodles". And on the crowd holding cups and forks: "this makes no sense to
+  me". So when Sol is about to do something the viewer could not guess the reason for, a short beat first shows the
+  thought: a thought bubble with a picture in it, or a look at the thing that gives him the idea. *(my reading)*
+  The same test goes for everything in the frame: if a viewer would ask "why is that there?" or "why is he doing
+  that?", either the film answers it on screen or the thing goes. Check it at the script stage, shot by shot.
 - **Bram's humour: a baffled friend talking straight to Sol.** Elaine, 2026-12-01, giving the example herself: "for
   bram's humor we can do like 'okay what the heck sol why did u do that'". So his funny lines are casual and said to
   Sol by name, the way a friend reacts out loud to something dumb: plain everyday words, a question he does not
@@ -387,6 +414,19 @@ making the candle episode, not preferences she stated. The dated history behind 
   throws no shadows and stays out of the window openings, so the light inside does not change. Seen from above under a
   low sun, toon-shaded tree tops fall into the shadow step and go navy: give them their own high, shadowless sun
   (light linking). A river close to the camera on flat-coloured ground reads as a ramp: keep it thin and far off.
+- **Fill the ground too: "there should be SHIT everywhere like irl".** Elaine, 2026-12-01, on a still of the guitar
+  film's closing shot (Sol on the stage, looking out over the crowd on the lawn): "err i feel like ther sould be more
+  sols also i dont get why they're holding phones and shit errr.... also the park loks bland add paths and flourish
+  add more greenery thats why our scenes need more there should be SHIT everythwere like irl. ok dont make the new
+  renders unless i tell u to". That lawn already had trees, lampposts, benches, tents, a carousel and one path; from
+  the stage it still read as a plain green field. *(my reading)* A real park or street is cluttered: several paths
+  with edging and lights, bushes and flower beds at the foot of everything, hedges, rocks, stalls, crates, balloons,
+  picnic blankets, signposts, fences. Open ground between Sol and the horizon is blank space exactly like a bare wall
+  or an empty sky. A crowd is a crowd: enough of them to fill the ground in front of the stage to the edge of the
+  frame (the first version had 25; it now has 53). And **anything a background character holds has to explain itself
+  from the picture alone**: she saw the still without the Narrator's line and did not get the phones or the forks.
+  One idea per gag: the crowd now holds cups of noodles and, on the beat, forks; the phones are gone. How it was
+  built: `episodes/guitar_noodle/scene3d/park.py`. The last sentence of her message is in section 7.
 - **"make it stimulating ... and cute".** Add small delightful extras where they fit the scene. Her
   example: "floating sols in the background with space helmets ... during the space sequence".
 - **Space helmets leave his legs out.** Floating Sols "need to have their legs hanging out so theyre
@@ -595,6 +635,18 @@ Props must behave like real objects. Each rule below came from a clip she sent b
 - **Show the science close up, and keep it looking the same.** "the demonstration of the coffee is inconsistent.
   lets maybe do like close up scientific shots of whats happening" (2026-11-26). The thing being explained
   fills the frame in its own close-up shots, and it is the same object, size, colour and shape in every clip.
+- **A device is worked the way it really works.** Elaine, 2026-12-02, on the guitar film's shot of Sol starting the
+  recording (he hopped and tapped the top edge of the phone from behind it, squashing as he did): "the body morphs
+  uhhh i dont think thats how phones work also tetchnically sl should be behind the led screen and pressing itwith
+  his hand". So: a phone is worked from its screen side, with his arm on the button on the screen; no hop and no
+  squash of his body to get there (stretch the arm instead, section 1). *(my reading)* The same for any gadget,
+  switch or tool: he stands where a person would stand to use it and touches the part a person would touch.
+- **A crowd cheers; it holds nothing without a reason; and there are plenty of them.** Elaine, 2026-12-02, on the
+  guitar film's crowd of little Sols with cups of noodles and forks: "this makes no sense to me. lets just remove
+  the osls holding noodles ... also i feel like the sols should be like cheering and shiii idk it looks so sad we
+  should add more sols in the audience or smth". An audience of little Sols bounces, waves its arms and looks happy
+  (happy-arc eyes on the keen ones), goes wild at the big moment, and is big (the guitar film went from 53 to 77 at
+  the stage). They carry props only when the story has shown why.
 - **Nothing stays off-balance by itself.** "dont make the lamp stand up automatically sol should tilt
   it with his hand and when he raises his hand up it should topple down". A tilted prop stays tilted
   only while his hand is on it, and falls back when he lets go.
@@ -642,12 +694,19 @@ Props must behave like real objects. Each rule below came from a clip she sent b
   a lot, so make level-matched copies in the episode's `audio/sfx/` (peak -3 dB, leading silence trimmed) and
   play them at about 0.3. There is no angry sound in the set; squeaks and boings still cover actions (a stomp,
   a slap, a nod).
-- **Not a sound on every face.** Elaine on the shower-curtain cut with the emotion sounds, 2026-11-27: "theres a bit
-  too much going on i feel like near the end like maybe when theres like chains of emotion phasess we can do like oh
-  sound effect for one no sound effect for thte other and then sound effect for the other one". When Sol goes through
-  several faces in a row, give a sound to one, leave the next silent, give a sound to the one after. *(working
-  practice)* Pick the beats that matter most (the hit, the idea, the big reaction) and leave the in-between ones bare;
-  do not stack a squeak or boing on a face that already has its emotion sound.
+- **Every emotion gets its own sound, and one sound is over before the next emotion.** Elaine, 2026-12-02, on the
+  guitar film's first cut: "i think we said for every emotion sol has u alternate when u do sound effects but can we
+  bring that back so everything gets own sound effect", and "when u do the lightbulb and the flower thing u have to
+  make sure the previous sound ends before u do the next emotion". So every face Sol changes to on screen has its
+  matching emotion sound, on the frame the face appears; and when two emotions follow each other, the first one's
+  sound has finished before the second face (and its sound) begins. Space the faces to make room, or use a shorter
+  cut of the sound with a soft end; never let two emotion sounds lie over each other. *(working practice)* A meme
+  clip on a face counts as that face's sound. Sounds of things that happen (a pluck, a squeak, a beep, a cheer) are
+  not emotion sounds and may lie under one. `make_edit.py` in the guitar film stops the build if two emotion or meme
+  sounds overlap.
+  *Earlier, replaced by the line above:* "Not a sound on every face" (2026-11-27, on the shower-curtain cut: "when
+  theres like chains of emotion phasess we can do like oh sound effect for one no sound effect for thte other and
+  then sound effect for the other one"): sound, silent, sound. She has asked for every one back.
 - **No sound across a cut, and room before it.** Elaine, 2026-11-27: "make sure that when a sound efffect is still
   playing that we dont cut to the next clip" and "the cuts between the clips are sometimes abrupt so leave some room for
   sound to end before u switch". Every sound effect and every narrator line finishes inside its own clip, with a
@@ -657,9 +716,42 @@ Props must behave like real objects. Each rule below came from a clip she sent b
 - **PG meme sound effects** (Elaine, 2026-11-30: "how about we add the pg memes like GET OUT and FAAAAHH ... they
   sound effects"). Clean meme clips dropped into the edit on the big moments; the Narrator never says them. One or
   two a film, each once, on the impact frame of a hype beat, finishing inside its own clip and not over a narrator
-  line (the rule and its limits are in section 2). *(working practice)* Keep the clips in `assets/meme sounds/`,
-  level-matched like the other effects (peak -3 dB, leading silence trimmed). None are saved yet. They are other
-  people's audio: for a paid ad, also build a cut without them and tell her, as with the music.
+  line (the rule and its limits are in section 2). *(working practice)* The clips are in `assets/memes/`; an
+  episode's `audio/make_sfx.sh` cuts them level-matched like the other effects (peak -3 dB, leading silence
+  trimmed). They are other people's audio: for a paid ad, also build a cut without them and tell her, as with the
+  music.
+- **Use her meme clips, and use each one for what it means.** Elaine, 2026-12-01, after putting eleven clips in
+  `assets/memes/`: "i added some meme sound effects into the folder u can use in the video please use them", then
+  "before u do that tho u might want to dive into the significance of these memes to understand their origin and
+  therefore you'll be able to use them correctly". **One or two clips a film, no more** (Elaine, 2026-12-02, on
+  the guitar film's first cut, which had six: "theres too many memes i said keep it 1-2 per video"; my earlier
+  reading that "please use them" lifted the limit was wrong). A clip goes in only where the picture is the situation
+  its meme is for: pick the one or two moments that fit best and leave the rest of the folder out. Before using a clip that is new to the folder, look up
+  where it comes from and how people use it, and add it below. Still each once, on the frame it happens, never over
+  a Narrator line. What each one is (looked up 2026-12-01; Know Your Meme unless noted; the files were identified by
+  transcribing them and by their shape, not by ear):
+  - `vine boom`: a cinematic bass boom, made famous by King Bach's 2014 Vines. A huge boom on a small thing: the
+    reveal, the stare, the zoom onto a face. Ironic by now, which is the point.
+  - `bruh`: "Bruh Sound Effect #2", dubbed over a 2014 Vine of a man collapsing in court. Flat disappointment or
+    disbelief at something dumb. On the hold after the dumb thing, not during it.
+  - `huh-cat-meme`: the confused cat "Ben" with a tiny "huh?" (TikTok, late 2022). Small, honest confusion: a "?"
+    moment. It is 0.3 s, so it suits a quick look, not a big shock.
+  - `faaah`: the streamer Taileons' distorted yell, viral on TikTok in autumn 2025. A reaction to a fail, a shock or
+    chaos. Know Your Meme says it "seems to derive" from a stretched-out swear (he has not confirmed it); she named
+    "FAAAAHH" herself as a PG meme on 2026-11-30, so it is used, and she is told.
+  - `windows error`: the Windows XP error sound. The brain has crashed: does not compute, a plan going wrong.
+  - `lets go`: a short shouted "Let's go!" (which recording it is could not be told). Hype, a win; funnier when the
+    thing being hyped is dumb.
+  - `oh-my-god-meme`: a man yelling "Oh my God", from a 2015 Vine ("ohmagaa"). Over-the-top amazement or shock. It
+    is 1.4 s and very loud: it needs clear air, and it is the strongest wording in the folder.
+  - `what the dog doing`: a Vine line that came back on TikTok in 2021. Said about someone, usually in the
+    background, doing something odd for no reason. Do not put it beside a Narrator line that asks the same thing.
+  - `taco-bell-boosted`: the bell from Taco Bell's adverts, bass-boosted; from the "I Like Ya Cut, G" slap videos
+    (2020) and "21st century humor" edits. A sudden blunt hit or fall, absurdly loud for what it is.
+  - `lego-die`: the clatter of a Lego game character breaking apart. Someone falling to bits or "dying" in a way
+    that is not serious.
+  - `fading-scream`: a scream trailing off. Someone falling off, or being launched, into the distance. The file has
+    0.75 s of silence before the scream.
 - **Music:** use the songs she puts in `assets/music/`.
 - **No black at the end.** "when the clip ends cut the black"; she confirmed "yes no black at last clip".
   The video stops the moment the last clip stops, with no fade or cut to black. Picture and sound end on
@@ -681,6 +773,13 @@ Props must behave like real objects. Each rule below came from a clip she sent b
 
 ## 7. How she wants the work done
 
+- **No new renders until she says.** Elaine, 2026-12-01, while the guitar film's draft was rendering: "can you stop
+  rendering right now and render later", and then, with her notes on a still: "ok dont make the new renders unless i
+  tell u to". *(my reading)* It was said about that film, and it is treated as standing until she says otherwise:
+  when she has stopped a render, nothing is rendered again (stills, drafts or the full pass) until she asks. Changes
+  go into the scene files, are checked without a picture (`scene3d/probe.py` builds a shot and prints what its lens
+  sees), and she is told they are waiting. It sits beside "can this be the last time please cuz my computer is gonna
+  die" (2026-11-29): renders are hers to start when they tie up her Mac.
 - **Pipeline (from 2026-11-28):** the film is rendered in Blender, finished: set, textures, lighting, Sol and the
   camera, 1080 by 1920. No paint pass and no painter credits; Higgsfield is still used for the Narrator's voice and
   for sound effects. Her production guidelines the same day make it a rule: **no AI video-to-video on Blender clips**
@@ -1082,6 +1181,73 @@ would have shown before the 66-minute render. What it taught:
 - The painter slips in short blinks. She likes them, so they stay. Still check that the eyes come back open
   and that no mouth appears.
 
+*(working practice, 2026-12-02, from the guitar film's audits; reviewer findings, not Elaine's words)*
+
+- **Little Sols are cheap only if slimmed.** Every little Sol is a full copy of the hero (about 96 meshes, a
+  177,000-point body). Hide the unused eye shapes and marks and swap in the low-point body (`slim_sol`, `lowres_body`
+  in `episodes/guitar_noodle/scene3d/festival.py`): a crowd frame went from 23 s to 7 s with no visible change.
+  Crowd shots need about 6 GB each: render them one at a time (`JOBS=1 ./render_all.sh`).
+- **Things lying on the ground are stacked above it.** Lawn patches, paths and the sheer lamp-light discs sit up to
+  22 cm above the bare hill. Anything standing on the lawn must stand on the top of that stack, or the light disc
+  shows as a pale band across its lower body (found only in the final cut's audit). Contact shadows too.
+- **Nothing dark at the edge of his profile face.** A guitar's dark bridge beside his cheek read as a beak in three
+  drafts; shaded sides stayed dark even in a pale colour, so it became an unlit pale part.
+- **Captions:** group the words by width with the captions' own font before the caption maker does, or it splits a
+  group by letters and leaves a word up for a frame or two (`make_edit.py`, `phrases()`).
+- **Ask the footage readers the open question** ("did you understand what the pictures show, which string is the
+  subject?"): that is what found the explanation shot's five look-alike strings.
+- **Draft, audit, fix, draft again** until a draft has no blocker, then one full render; a fix after it is a render
+  of the failed pieces only, into a new version name.
+
+### Arms that reach, thought bubbles, a cheering crowd, sounds that do not overlap *(working practice, from the guitar film's revision, 2026-12-02; Claude's findings unless quoted)*
+
+What her notes on the first cut (sections 1, 2, 5 and 6) turned into in the scene files
+(`episodes/guitar_noodle/scene3d/clips.py`, `festival.py`):
+
+- **Arms that reach.** His arm is 12 cm from shoulder to tip: too short to reach a guitar string or a phone without
+  standing in front of the thing. Scale the arm's own empty along its length (`arm_len(sol, l, r)`): the scaling
+  point is at his shoulder with the arm's root inside his body, so a longer arm is still joined. 1.3 to 1.6 times
+  reads as a reach; up to about 2.4 for a press on something above his shoulder. Solve where he stands from where
+  his hand must be (`spot_for`), not the other way round.
+- **He stands beside what he plays or works, never in front of it.** In front, the thing's edges show round his
+  outline (the guitar's bridge read as a loose rectangular hand) and his arm is hidden. Beside it, the arm is seen
+  crossing to it.
+- **Arms thrown straight up go behind his head and read as loose pieces** (the shock card). Out to the sides or up
+  in a V from the widest part of his body, and a little longer.
+- **No change of face on a cut.** A face change brings its squash; on a cut the new shot opens squashed, which she
+  read as "the body morphs". Change the face a few frames before or after, or keep one face across the cut.
+- **A reach is the arm, not a hop.** No squash or jump to touch something; his body stays whole and the arm goes.
+- **Thought bubble** (`build_bubble`, `bubble_put`): a white cloud of flat discs with two tail bubbles, turned to
+  the lens, on twos like his other marks, about as wide as he is so its picture reads on a phone. Put it where the
+  sky is plain: over the moon it looked like one more bubble. One picture at a time, each up for half a second or more.
+- **A crowd that cheers** (`build_crowd(mood=, cheer=)`): each little Sol has its own energy and beat; they bounce,
+  land with a squash, and the keen ones hold their arms up (scaled 2.1, or the nubs do not read at crowd size) with
+  happy-arc eyes; `cheer=<film second>` sends all of them wild. They stand on the lit lawn (22 cm up), so a camera
+  on the grass has to come up with them.
+- **Sounds.** The edit cuts a slice of a sound off hard: where an emotion sound has to be short, make a cut of it
+  with a fade (`audio/make_sfx.sh`, `part`). Sounds from Higgsfield's catalogue are licensed per delivered version:
+  a revised cut that goes to her gets its own downloads and source list (`audio/sfx-src-v3/SOURCES.txt`).
+- **Check stills at the frame the thing happens**, from the shot's own camera, for every note: the first try at the
+  phone press put him in front of the screen with his arm flat against his body, and only a still showed it.
+- **A shot reused from an earlier cut is checked against the new must as well.** The phone's-eye shot was not on the
+  re-render list, and the draft's reader found the guitar's bridge and the stand's arm at his outline in it: the same
+  "rectangle" she had marked in another shot. After a note that sets a rule, read every shot for it, not only the
+  ones she pointed at.
+- **A thing he carries needs its arm in the picture.** Turned side-on with the short arm, the fork looked stuck to
+  his body (the draft's reader). Turn him toward the lens enough to show the carrying arm, and lengthen it.
+- **Very close to a wide lens, no bounce.** At 14 mm and a hand's width from the lens, the squash of a face change
+  flattened him across the frame. In a shot like that he keeps one face.
+- **People in front of the lens stand clear of his face.** A cheering crowd bounces, so a head that was below his
+  chin in one still is over his eye in the next. Leave an aisle under him (move the one that stands on the line
+  from the lens to his face) and check the highest point of the bounce.
+- **Dark round things behind his head read as ears.** A speaker cone behind his outline did; end his walk somewhere
+  the background behind his head is plain.
+- **No background character right behind his shoulder.** A friend on the bench behind him, face hidden by his body,
+  showed only its tip on his outline, like an extra lobe (all three readers of the final cut). From each shot's
+  camera, a background Sol is either clear of his outline or left out of that shot (`stage(..., friends=(0,))` or
+  `friends=False`). The same goes for a stand, a post or a prop: with the thing it belongs to out of frame, its leg
+  beside his foot is a rectangle poking out of him (`hide_render` keyed from the cut).
+
 ## 9. Delivering a finished video
 
 *(working practice, 2026-11-27)* **Showing a new cut of a video she already has open:** close the old QuickTime document
@@ -1211,4 +1377,7 @@ These still appear in older guides and in `CLAUDE.md` / `AGENTS.md`. They no lon
 | Painted gouache look; gray skeleton clip, then a Higgsfield paint pass | 3D: the Blender render is the film (sections 3 and 7, 2026-11-28) |
 | Sol may wear a garment (wet-shirt first cut) | No clothes on Sol; hats are fine (section 1) |
 | Draft at 720p, then a 1080p final pass | 720p is final (section 7) |
+| Not a sound on every face: sound, silent, sound (2026-11-27) | Every emotion gets its own sound, each over before the next emotion (section 6, 2026-12-02) |
+| More than one or two meme clips a film (a reading of "please use them", 2026-12-01) | One or two a film: "i said keep it 1-2 per video" (section 6, 2026-12-02) |
+| Sol stands in front of the thing he plays; a short arm nub is enough | Beside it, arm stretched to reach, always joined to his body (sections 1 and 8, 2026-12-02) |
 | "Sol looks up for the whole Narrator turn" as a blanket rule | He looks up when addressed or answering and at the prop while demonstrating (a reading of her clip 1 example, not her words) |
