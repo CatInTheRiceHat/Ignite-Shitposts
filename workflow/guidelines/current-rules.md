@@ -125,6 +125,19 @@ making the candle episode, not preferences she stated. The dated history behind 
   - no shots of Sol only standing and listening;
   - about 30 to 38 s. Her pacing rule is unchanged: actions finish and each clip rests a quarter second.
   To look again: the YouTube Analytics report "audienceWatchRatio by elapsedVideoTimeRatio" per video.
+- **Every topic needs a hook in the first 5 seconds.** Elaine, 2026-12-06: "the first 5 seconds needs to hook them",
+  "we have to have some shit like What if u fart 2x harder each time", then, when that was taken as a topic idea:
+  "i mean tlike for every topic we need to somehow hook the viewer in", "5 seconds". So the fart line is an example of
+  the energy, not an episode; the topics still come from the sheet, and each one gets its own hook. *(my reading)*
+  - Do not open by reading the sheet's topic out. Find the craziest TRUE thing in it and open on that, said to "you"
+    or to Sol, in about 12 words or fewer, so it is finished well inside 5 seconds.
+  - 0 to 1 s: the wildest picture is already moving. 1 to 3 s: the hook is said, and is on screen from the first frame.
+    3 to 5 s: something goes wrong or gets bigger, so there is a reason to stay. The biggest payoff is kept for the end.
+  - Ways in: a "what if" that gets bigger each time; a thing that sounds false but is true; a disaster already
+    happening; a silly "how many" or "how long" with a counter.
+  - Test: with no title and no film knowledge, would a stranger want to know what happens next? If not, rewrite it.
+  - Write three hooks for each script, use the best, and post its first 5 seconds at the top of the script.
+  - It must be true, and the film must answer it.
 - **Be more scientific.** Elaine, 2026-11-27, on the first wet-shirt script: "also be more scientific". That script
   said light "bounces" and "goes deeper" and "wet fabric traps more light" without ever naming what happens.
   *(my reading)* Name the real process and use its real words, each explained in passing the first time: light
@@ -825,6 +838,18 @@ Props must behave like real objects. Each rule below came from a clip she sent b
   nub turned palm-up and big enough in frame to read as a hand holding weight, and the nub dipping and springing a
   little as the weight shifts. Check the contact on a close still from every balancing shot's own camera before
   rendering, at several times across the shot, not once.
+
+- **Generated props come from the Tripo API** *(working practice, set up 2026-12-06 when Elaine pasted Tripo's quick
+  start; first real prop the same day, a cooler, $0.20)*. `scripts/tripo_prop.py make <episode> <name> "<what it is>"` saves
+  `episodes/<episode>/models/<name>_tripo.glb` and writes its prompt and task id in `SOURCES.txt`. `--dry-run` shows the
+  request for free, `balance` shows the money left, `fetch` picks up a paid model whose download was cut off. Each
+  `make` costs about $0.20, so say how many props and the total first. Settings: `config/props.json`. The key is
+  `TRIPO_API_KEY` in the root `.env`; never print it or ask for it in chat. To stand a model in a set with the kit's
+  toon shading, see `gen_prop()` in `episodes/prop_gen_test/clips_test.py`. Sol is never generated (section 1).
+- **Painted-in shadows on generated props are wanted.** Elaine, 2026-12-06, on that cooler, whose red goes purple on
+  one side in its own colours: "its ok i think the painted shadows are stylistic and i think it makes it more like sony
+  animations stylistic animation". So leave Tripo's `delight` (removes them) off, and do not clean them out of the
+  colour picture. *(my reading)* Turn each prop so its painted dark side roughly faces away from the set's main light.
 
 ## 6. Sound and edit
 

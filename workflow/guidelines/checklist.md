@@ -1720,3 +1720,13 @@ How it was applied in the memory film's script V2 (Claude's reading; she had not
       cheerful + suspicious, disappointed + sighs, deadpan): these tags, and two tags in one line, are cleared for
       the next script. She named no favourite.
 
+## A hook in the first 5 seconds, for every topic (Elaine, 2026-12-06)
+
+- [ ] "for every topic we need to somehow hook the viewer in", "5 seconds": is the hook said, shown and already getting
+      bigger or going wrong by 5 s? Her example of the energy: "What if u fart 2x harder each time". How to write one:
+      [current-rules.md](current-rules.md), section 2.
+
+## Painted shadows on generated props stay (Elaine, 2026-12-06)
+
+- [ ] "the painted shadows are stylistic and i think it makes it more like sony animations stylistic animation": are the
+      shadows painted into a Tripo prop's colours kept, not removed? Details: [current-rules.md](current-rules.md), section 5.

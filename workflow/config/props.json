@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "provider": "Tripo API",
+  "request": {
+    "model": "v3.1-20260211",
+    "texture": true,
+    "pbr": false,
+    "texture_quality": "standard",
+    "face_limit": 30000
+  },
+  "prompt_ending": "Stylised cartoon prop for an animated short, chunky simple shapes, clean flat bright colours, hand-painted, no text, no logos.",
+  "listed_price_usd": 0.2,
+  "notes": "Texture, pbr, face limit and prompt ending are the ones used for the 2026-12-06 prop test (episodes/prop_gen_test/models/SOURCES.txt), which ran Tripo through Higgsfield. Price is Tripo's listed price for H3.1 text-to-3D with standard texture, read 2026-12-06. Delight stays off: Elaine likes the painted-in shadows (2026-12-06)."
+}
