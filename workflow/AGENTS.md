@@ -129,3 +129,9 @@ close-ups, snap zooms, impact shake, hold-then-snap acting, snap-to graphic back
 spotlight), a "What if ___?" hook and an optional counter added after the brush pass, and a calm, deadpan Narrator.
 All in Blender EEVEE. `guidelines/current-rules.md` sections 2, 3, 4 and 6 say how it is applied and what is still
 to check with her.
+
+**2026-12-06: the Narrator is performed, not flat.** Elaine, on the memory film: "can we amke narator voice more
+expressive like 'SOL STOP FREAKING THINKING AVBOUT THE DAMN FISH'", "lets play with caps and shit". This overrules
+"calm, deadpan Narrator" above: CAPS on the words he leans on (captions show them), one shouted line a film, tone tags.
+How it is done, and the open question about "damn": `guidelines/current-rules.md`, section 2, "More expressive, and he
+may shout".

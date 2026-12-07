@@ -1,6 +1,6 @@
 # Elaine's current rules: read this first
 
-Updated 2026-12-02 with Elaine's notes on the first cut of the guitar film: **his arms are always joined to his body and nothing pokes out beside him ("a must")** (section 1), an action shows its reason and a device is worked the way it works (sections 2 and 5), a crowd cheers and holds nothing without a reason (section 5), **one or two meme clips a film**, and **every emotion gets its own sound, each one over before the next emotion** (section 6). Before that 2026-11-30 with her **anime energy layer** ([style-anime-energy-layer.md](style-anime-energy-layer.md)), an add-on to the 2.5D sheet: cozy by default, with short anime-style hype beats on the comedic moments (fast cuts, low hero angles, snap zooms, snap-to graphic backgrounds, a hook and a counter on screen, a deadpan Narrator); sections 2, 3, 4 and 6. Before that 2026-11-28 (later) with her **production guidelines for 2.5D slice-of-life shorts** ([style-2.5d-slice-of-life.md](style-2.5d-slice-of-life.md)): pure Blender in EEVEE, toon shading and hand-painted textures, no outlines (her correction the same day), Sol on twos with a smooth camera, and the 4×3 audit (sections 1, 3, 4 and 7). Earlier that day, with her notes on the first cut of the wet-shirt video: **the look is now 3D, not painted** (section 3), Sol wears no clothes, scripts slow down and say why (section 2). Before that 2026-11-27 (late), with her notes on the first Neon-written script (more science, a definite conclusion, section 2); earlier that day with her notes on the shower-curtain script and on its first cut (camera and emotions, section 4); before that 2026-11-26, after the coffee-ring episode; first written after the candle episode ("Why does a flame always point up?").
+Updated 2026-12-06 with her notes on the memory film's second cut: **the Narrator performed, with CAPS and one shouted line** (section 2) and **the thing a gag is about stays in the picture** (section 5). Before that 2026-12-03 with Elaine's notes on the third cut of the guitar film: **slower: a quarter second between clips (she asked for half a second, watched that cut, guitar-v4, and went back to a quarter the same evening), and an animation ends before the film moves on** (sections 4 and 6), **crowd Sols' arms short, plump and joined like Sol's own** (section 3), **no one-minute cap any more** (section 2), **none or one meme clip a film** (sections 2 and 6), **each little Sol is one clean tier of her colour palette, and a crowd mixes the five tiers** (section 3), a crowd of Sols cheers in squeaks, not with a recording of people (section 6). Before that 2026-12-02 with her notes on the first cut of the guitar film: **his arms are always joined to his body and nothing pokes out beside him ("a must")** (section 1), an action shows its reason and a device is worked the way it works (sections 2 and 5), a crowd cheers and holds nothing without a reason (section 5), **one or two meme clips a film**, and **every emotion gets its own sound, each one over before the next emotion** (section 6). Before that 2026-11-30 with her **anime energy layer** ([style-anime-energy-layer.md](style-anime-energy-layer.md)), an add-on to the 2.5D sheet: cozy by default, with short anime-style hype beats on the comedic moments (fast cuts, low hero angles, snap zooms, snap-to graphic backgrounds, a hook and a counter on screen, a deadpan Narrator); sections 2, 3, 4 and 6. Before that 2026-11-28 (later) with her **production guidelines for 2.5D slice-of-life shorts** ([style-2.5d-slice-of-life.md](style-2.5d-slice-of-life.md)): pure Blender in EEVEE, toon shading and hand-painted textures, no outlines (her correction the same day), Sol on twos with a smooth camera, and the 4×3 audit (sections 1, 3, 4 and 7). Earlier that day, with her notes on the first cut of the wet-shirt video: **the look is now 3D, not painted** (section 3), Sol wears no clothes, scripts slow down and say why (section 2). Before that 2026-11-27 (late), with her notes on the first Neon-written script (more science, a definite conclusion, section 2); earlier that day with her notes on the shower-curtain script and on its first cut (camera and emotions, section 4); before that 2026-11-26, after the coffee-ring episode; first written after the candle episode ("Why does a flame always point up?").
 
 This page collects everything Elaine has asked for into one place, sorted by topic, so a new episode can
 start from here. Where this page and an older guide disagree, **this page wins**; the
@@ -95,6 +95,36 @@ making the candle episode, not preferences she stated. The dated history behind 
   full render). A second full re-render (section 7), an upload (section 10) and any big unusual spend are still asked
   about. If she comments on the script while the film is being made, her note wins and the affected takes and shots
   are redone.
+- **State the question at the start, give Sol a funny reason, explain at once, keep it short.** Elaine, 2026-12-04,
+  on the first cut of the Up-balloons film (77 s, the Narrator silent from 4.6 s to 18.3 s): "can we change the voice
+  over script to state the question like what if u want your house to float like in the movie up and shit and like u
+  open with sol is trying to avoid tax evators or whatever funny shit and then u explain the thing asap. we wanna make
+  this likea short so ppl can watch and like feel satisfied because low attention span", and "once again please have
+  a plotline tahts entertaining and please utilize the guy's voice more". So: the Narrator's first line says the
+  question out loud and why Sol wants it (a silly motive: here he is dodging the tax collector); the explanation
+  starts straight after; the film is a short, quick watch that ends on a payoff; the plot is entertaining in its own
+  right; the Narrator talks through most of the film. *(my reading)* No long wordless set-up before the science; aim
+  for about 40 to 45 s unless the topic needs more (this tightens "A film may run over a minute" in section 2, which
+  was about not rushing an action, not about adding length); the motive from the first line pays off in the last.
+- **The videos feel boring: people are not watching to the end.** Elaine, 2026-12-06, with the memory film waiting
+  for its re-render: "also the videos seem boring seems like ppl arent watching ot the end". *(my reading, from the
+  channel's own audience-retention curves, looked up that day; not her words, and not yet confirmed by her)* Viewers
+  do not leave at the end. They leave between about 5 and 20 seconds, at two kinds of moment: a stretch where nobody
+  is talking after the opening line, and the moment a long explanation sentence begins. Whoever is still there at
+  20 s mostly stays. The shortest films (under 40 s) kept the most viewers to the end; the films over 50 s the
+  fewest. **Her answer the same day, when asked whether to remake the memory film that way: "i feel like isntead of
+  setting scene up we should like get straight to te shits".** So: no set-up shots (no fly-in, no "Sol did X so he
+  is doing Y" opening, no plan bubble before the question); the film starts on the thing itself. The list below is
+  how that was applied in the memory film's script V2 *(my reading; she had not seen that cut when this was written)*:
+  - open on the film's funniest or strangest picture in the first two seconds (the result, not the set-up), with the
+    Narrator already talking to Sol; the "What if ___?" hook carries the question on screen from the first frame;
+  - no Narrator line longer than about four seconds, and no gap in his voice longer than about a second and a half
+    in the first 20 s; the explanation is cut into short beats, each with its own visible change or gag;
+  - something visibly escalates from early on (a counter, a thing that grows) so there is a reason to stay;
+  - say the answer once: no recap line that repeats it;
+  - no shots of Sol only standing and listening;
+  - about 30 to 38 s. Her pacing rule is unchanged: actions finish and each clip rests a quarter second.
+  To look again: the YouTube Analytics report "audienceWatchRatio by elapsedVideoTimeRatio" per video.
 - **Be more scientific.** Elaine, 2026-11-27, on the first wet-shirt script: "also be more scientific". That script
   said light "bounces" and "goes deeper" and "wet fabric traps more light" without ever naming what happens.
   *(my reading)* Name the real process and use its real words, each explained in passing the first time: light
@@ -157,6 +187,10 @@ making the candle episode, not preferences she stated. The dated history behind 
   does not mention it afterwards. *(my reading)* Her "that's good" was said about the last scene, with the rest of
   the answer not objected to; the other three points are applied on that footing and are hers to overrule. This
   narrows the two rules above: caps and exclamations stay available, but one outburst per film.
+- **Deadpan, not condescending.** Elaine, 2026-12-04, on the Up-balloons film's last line ("Your house got away Sol.
+  You did not."): "the you did not sounds too condesending can we do 'You? yeah no.'" *(my reading)* The Narrator
+  teases Sol the way a friend would, in loose spoken phrases ("You? Yeah no.", "Bold start Sol."), and does not
+  hand down a verdict in a full formal sentence. Punchlines especially: casual, short, a little dumb.
 - **Calm and deadpan while the picture goes big.** Elaine's anime energy layer, 2026-11-30
   (`guidelines/style-anime-energy-layer.md`): "The narrator stays calm and deadpan through all of it. The bigger the
   visuals get, the funnier his flat voice is." So on the hype beats (section 4) the camera, the timing and the
@@ -164,13 +198,41 @@ making the candle episode, not preferences she stated. The dated history behind 
   where he already plays it straight: his ordinary lines are delivered flat. The warmth toward Sol and talking to him
   directly do not change. *(my reading)* The one ALL CAPS outburst a film is dropped: the loud moment now comes from
   a meme sound effect (the bullet below), not from his voice. Still hers to overrule.
+- **More expressive, and he may shout (2026-12-06; this overrules the flat reading of "calm and deadpan" above).**
+  Elaine, on the memory film's V2, whose takes were read flat: "can we amke narator voice more expressive like 'SOL
+  STOP FREAKING THINKING AVBOUT THE DAMN FISH'", and a minute later "lets play with caps and shit". So: the
+  Narrator's lines are performed, not read: he gets worked up at Sol, and a line can be an ALL CAPS shout. Her
+  example became that film's line 06, word for word. *(my reading)* (1) Every line is written with the delivery in
+  it: CAPS on the one or two words he leans on ("THIS is what Sol ACTUALLY caught"), a whole line in caps for the
+  one time he loses it, a tone tag in front where the words alone would not carry it. (2) The captions show the
+  same caps. (3) The loud line is aimed at what Sol is doing on screen at that second, and the picture answers it
+  (in the memory film each shouted word set off one more replay). (4) The punchline after a shout is quiet again:
+  the contrast is the joke. (5) Teasing, not condescending, still holds, and so does accuracy in the science lines.
+  *(working practice)* Takes for these were made at stability 0.3 (0.5 is the saved default in
+  `config/voices.json`, not changed), two reads of each line with different tags, picked with the listener's
+  transcript plus loudness and pitch range, since I cannot hear them; a wrong word ("got" for "caught", "Sol" said
+  as "salt") rules a read out. A longer, livelier read moves every word: time the pieces to the takes after
+  choosing them, never the other way round. **Open:** her example has "DAMN" and "FREAKING" in it, and on 2026-11-30
+  she took back "what the hell sol" as "not age appropriate" (section 2, short lines). It was recorded as she wrote
+  it and flagged to her with the cut; until she says, do not carry "damn" into other films.
+  **Her answer to that cut, the same day:** "yes love the meotion lol have u tried using the [emotion] bar things? lets
+  just try that for the next viceo". So the performed Narrator stays, and the next film uses the square-bracket
+  emotion tags on purpose. The memory film's V3 already had one on seven of its eight lines (`[excited]`, `[amused]`,
+  `[matter-of-fact]`, `[mischievous]`, `[shouting]`, `[exasperated]`, `[sighs]`). *(my reading)* From the next film on:
+  every line gets its tag when the script is written (it is part of the line, shown in the script she reads), a
+  line whose mood turns can carry a second tag inside it, and the script lists the tags used so she can hear what
+  each does. Tags are still stripped from the captions. She did not answer the "damn" question in that message.
+  **Tag test, the same day:** she asked for "a few voicelines"; eight test lines with `[excited]`, `[sarcastic]`,
+  `[whispers]`, `[laughs]`, `[gasps]` + `[shouting]`, `[cheerful]` + `[suspicious]`, `[disappointed]` + `[sighs]` and
+  `[deadpan]` (`voice-tests/2026-12-06-emotion-tags/`). Her verdict: "its good! its good". She singled none out, so
+  all of them may be used; two tags in one line is fine.
 - **Clean, and PG meme sound effects are welcome.** Elaine, 2026-11-30, about making scripts funny: "bram can make
   some stupidly funny comments but we cant have swears and shit", then "how about we add the pg memes like GET OUT
   and FAAAAHH", then, when Claude first read those as lines for Bram to say: "wait but they sound effects". So: no
   swearing and nothing that implies it (no bleeps), and the edit may drop in clean meme sound clips such as "GET
   OUT" and "FAAAAHH". Bram does not say them; he stays flat and the clip does the shouting. The script marks where
-  each one lands, like any other sound effect (section 6). They stay rare so they keep hitting: **one or two a film** (her own number, 2026-12-02, after a cut that had
-  six: "theres too many memes i said keep it 1-2 per video"), each meme once, on a hype beat (section 4), on the
+  each one lands, like any other sound effect (section 6). They stay rare so they keep hitting: **none or one a film** (Elaine, 2026-12-03, on a cut that had two: "too many meme sounds i said 0 or 1 per video"; on
+  2026-12-02, after a cut that had six, her number was "1-2 per video"), the meme once, on a hype beat (section 4), on the
   impact frame, and never over a narrator line or a science sentence.
 - **What Sol does has to make sense: show why he does it.** Elaine, 2026-12-02, on the guitar film, where he saw a
   noodle on the phone and ran off for a fork: "when sol grabs the fork it makes no sense why he would do that. before
@@ -209,7 +271,7 @@ making the candle episode, not preferences she stated. The dated history behind 
   not only "light scatters where two materials meet" but why it does. Use something the viewer already knows as a way
   in (snow is white and ice is clear for the same reason). Let a picture sit long enough to be read, and let the
   Narrator check in with what Sol just saw before the next step. Cut gags before cutting explanation. (This line used
-  to say a longer film is fine; on 2026-11-29 she capped videos at one minute, so make room by covering fewer ideas.)
+  to say a longer film is fine; on 2026-11-29 she capped videos at one minute, so make room by covering fewer ideas; on 2026-12-03 she lifted the cap for pacing's sake.)
 - **A friendly opening before the trouble.** Her opening for the wet-shirt episode: "woah sol nice shirt and then
   he gets sprayed with water by a car and then we do like the explanation thing". *(my reading)* The Narrator can
   open by greeting Sol or remarking on what he has or is doing, a calm beat, and then the thing that needs
@@ -245,7 +307,12 @@ making the candle episode, not preferences she stated. The dated history behind 
 - **Each script also says how the clips are filmed** (set, camera, action, timing per clip), in one
   document she can read through: "storyboarding and scripting ... that includes how the clips will be
   filmed".
-- **One minute at most.** Elaine, 2026-11-29, after the 2 min 25 s wet-shirt film: "in the future let's do like 1 min
+- **A film may run over a minute when the pacing needs it.** Elaine, 2026-12-03, asking for the guitar film to be
+  slowed down: "also dont be afraid to go over 1 minute its completly fine". *(my reading)* Still a short: write for
+  about a minute, and let it run past that (the slowed guitar film is 69 s) sooner than rush an action, a picture or
+  a pause; it is not a licence for a two-minute film or for more ideas. The bullet below is the cap this replaces,
+  kept for its reasoning about scope.
+- *(Replaced 2026-12-03 by the bullet above)* **One minute at most.** Elaine, 2026-11-29, after the 2 min 25 s wet-shirt film: "in the future let's do like 1 min
   vidoes max". *(my reading)* Every new video is 60 seconds or less, about 130 spoken words at Arthur's pace (Bram's to be measured) with
   the pauses; pick one idea and explain it properly inside that, cutting scope before cutting the "why". This also
   keeps a render to well under an hour on her Mac. The lines below are the earlier targets and still fit under it.
@@ -320,10 +387,52 @@ making the candle episode, not preferences she stated. The dated history behind 
       beside his head or flame tip, about a quarter of his width away at most, as seen through that shot's camera, not
       at a fixed spot in the scene. Check each mark on a still from the real camera before rendering; the marks went
       wrong when shots were re-framed (f04, f11) because they are set in the rig's space, not the picture's.
+    - **A white circle behind each emotion icon.** Elaine, 2026-12-04, with a still of the Up-balloons film where the
+      navy "?" sat on a plain white disc in front of the cottage: "i like this use of the white circle as background
+      of the emotion icon it helps it stand out from the backgorund which is good. please update the guidlines".
+      So every emotion icon that floats beside him (question mark, exclamation, dots, bulb and the like) gets a plain
+      white disc behind it, a little larger than the icon, so it reads against any background. *(my reading)* The
+      disc follows the icon and stays close to Sol like the icon does; marks drawn ON his body (blush, worry lines,
+      shade) and the stars of an awe face need none. How it was built: `episodes/up_balloons/scene3d/clips.py`,
+      `clipc03` (`FX_q_back`, placed each frame behind the mark on the lens's line).
     - **She likes the result; keep it.** Elaine, 2026-11-29, after watching the finished wet-shirt film: "ooh this is
       fab", then "i rly like the comic book style! its looking unique now". *(my reading)* "Comic book style" is this
       block as built: halftone dots in deep indigo shadows, golden light, bold 2D splash shapes, the impact frame and
       the drawn marks around Sol. Use the same look for the next videos; do not drift back toward pale or painted.
+    - **A little Sol's arms are joined to him too.** Elaine, 2026-12-03, on guitar-v4, with a still of a purple one
+      in the crowd: "why tf are the arms detached". The crowd's arms had been stretched to 2.1 times their length so
+      they would read when raised: thin pointed fins standing off the body, with a dark seam at the root. They are
+      Sol's own arms now, a little plumper (scale 1.3, 1.3, 1.1 in `build_crowd`), so the root sits well inside the
+      body. Her "must" about arms (below) is for every Sol in the picture, not only the hero: check a close still of
+      a crowd Sol from each crowd shot's own camera.
+    - **Each little Sol is one clean tier of her palette; a crowd mixes the five tiers.** Elaine, 2026-12-03, with a
+      still of three of the guitar film's crowd, one orange and two paler: "also can the sols all be just the same
+      color?" Asked which colour, she pasted her palette ("here i have hella shits look"), and asked which tier
+      every crowd Sol should be, she chose **"Mix of all five tiers"**:
+
+      | Tier | Light | Base | Accent | Deep |
+      | --- | --- | --- | --- | --- |
+      | Ember (red) | #FFE5DD | #F5A49B | #D97E77 | #8A3A33 |
+      | Flare (orange) | #FFF0DC | #FFBC87 | #E99A60 | #85460F |
+      | Solaris (gold) | #FFF7D8 | #F8DB8A | #DDB75D | #6B500D |
+      | Cobalt (blue) | #E0EFFD | #9DBFF2 | #82A3D0 | #2A4C7E |
+      | Nova (purple) | #E8DEFA | #CEB9F3 | #B497D6 | #523582 |
+
+      *(my reading, and how it is built)* What she disliked was the in-between tints (each little Sol a slightly
+      redder, yellower or paler version of Sol's felt), not variety. A little Sol is now painted in ONE tier all
+      over: outer flame, arms and legs = Accent, inner flame = Base, face = Light, eyes navy; Deep is the tier's dark
+      for lettering and is not used on a Sol. A crowd, strollers and bench sitters are a mix of the five. Sol himself
+      keeps his own saturated red, orange and cream, so he is still the strongest colour in the frame. In the guitar
+      film: `TIERS` and `tier_sol()` in `scene3d/festival.py`; the two friends on the stage's bench and the vendor
+      kept their one soft tint of Sol's felt there (they are in shots reused from the earlier cut): put them in a
+      tier too in a new film. **This replaces "Remove all pink and teal background flame-folk ... warm orange/amber
+      flame palette"** (2026-11-28) above: blue and purple Sols are back, in her own palette's blue and purple.
+    - **A tier has to LOOK like its colour in the finished shot.** Elaine, 2026-12-04, on the Up-balloons remake, with
+      a still of the tax collector (painted Cobalt, walking away from the low sun, so the lens saw only his shaded
+      side): "why is he ... grey i told u to make the flams the 5 colors". The pale tiers go grey in warm shade. Give
+      every little Sol who is seen close his own shadowless fill light from the lens side (`north_light`, a touch cool
+      for Cobalt and Nova), and check on a still from the shot's camera that he reads blue, purple, gold, red or
+      orange, not grey, before rendering. Saying "it reads grey" in the delivery note is not a fix.
     - **Background Sols use the approved Sol model itself** (her note on that cut, the same day: "for the walking
       bystandards can we use the same sol model cuz its rendering weird"). No simplified stand-in bodies for citizens:
       the real model, resized and a shade softer.
@@ -414,6 +523,16 @@ making the candle episode, not preferences she stated. The dated history behind 
   throws no shadows and stays out of the window openings, so the light inside does not change. Seen from above under a
   low sun, toon-shaded tree tops fall into the shadow step and go navy: give them their own high, shadowless sun
   (light linking). A river close to the camera on flat-coloured ground reads as a ramp: keep it thin and far off.
+- **The whole scene detailed, not only the middle.** Elaine, 2026-12-04, with a still of the Up-balloons fly-in
+  (flowers, paths and props around the cottage, bare green slopes and plain blobs everywhere else): "dude why is
+  there only detailed stuff in the scene can we make the whole scene look detailed please". Whatever a lens can see
+  is dressed: far slopes, the ground under the camera, the edges of a wide shot. *(my reading)* Check the widest and
+  highest shot of a film for bare ground first, and any shot whose lower half is plain lawn or plain path.
+- **Sol stands ON the ground.** Elaine, 2026-12-04, with a still of his slump at the end of the Up-balloons film (no
+  feet showing, his body cut off flat by the path): "why is sol stuck in the pavement". A squash, a slump or a tip
+  forward never takes his body through the ground: his feet stay visible and on it. Check the lowest pose of every
+  slump on a still. The same day, on the shot of him waving seen from above: "same issue with the arm" (a stretched
+  raised arm read as a loose slab beside him): no long stretched arms, and no high angle on a raised arm.
 - **Fill the ground too: "there should be SHIT everywhere like irl".** Elaine, 2026-12-01, on a still of the guitar
   film's closing shot (Sol on the stage, looking out over the crowd on the lawn): "err i feel like ther sould be more
   sols also i dont get why they're holding phones and shit errr.... also the park loks bland add paths and flourish
@@ -470,6 +589,31 @@ making the candle episode, not preferences she stated. The dated history behind 
     shock without added pupils, her own smug eye) unless she asks for new shapes. At these shot lengths a one-minute
     film is roughly 25 to 35 shots: plan the render time before starting. Every planned snap zoom, shake, flash, whip
     smear, card swap and long hold is listed with its time for the audit reviewer, or it will be reported as a glitch.
+- **Not too fast: an animation ends before the film moves on, with half a second after it.** Elaine, 2026-12-03, on
+  the guitar film's third cut (59.7 s, 22 shots): "lets keep the gaps between clips 0.5 secconds. when smth has an
+  animation it MUST end before u move on", "the thought bubble should clip between objects slower. its too fast
+  paced", and, with a still of the crowd, "same issue with the sols". In that cut a thought bubble showed each of its
+  two pictures for 0.6 s with a one-frame swap, a run was cut off halfway to where he was going, a happy rocking and
+  a wave were cut in mid-move, sounds ended on the cut, and the crowd's whole cheer was 1.4 s of jumping at more
+  than two bounces a second. So:
+  - **Nothing is cut in mid-move.** Whatever a shot starts (a walk, a reach, a nod, a wave, a bounce, a mark popping
+    in, a change of face with its spring) is finished and at rest before the cut. He arrives where he was going.
+  - **A QUARTER second of rest at the end of every clip** (her correction the same evening, after watching the cut
+    made with half a second, guitar-v4: "can we do a 0.25 gap inbetween each stuff instead"). Read "half a second" as
+    "a quarter second" in the rest of this rule and in section 6; the rule that nothing is cut in mid-move stands.
+    As first written: half a second of rest: after its last action AND its last sound, before the next
+    clip. *(my reading of "gaps between clips")* It is measured per rendered piece, and at a camera cut inside a
+    piece the action is at least finished. It replaces the quarter second of 2026-11-30 (section 6). Flame flicker,
+    breathing and the life of the set go on; that is not "an animation".
+  - **A picture he thinks of stays long enough to read**: about a second and a half each in a thought bubble, and one
+    changes to the next over about half a second (the old one shrinks away, then the new one grows in), not in a snap.
+  - **A crowd moves at a crowd's pace**: about one bounce a second (1.0 to 1.4), each little Sol on his own steady
+    beat, starting a few at a time; a cheer lasts about three seconds and visibly comes to rest.
+  - The hype beats keep their snap (hold, then a 2-frame pose; the cut ONTO an impact frame), but the clip before one
+    has had its half second, and the card holds its last pose for half a second too.
+  *(working practice)* Plan it in the shot list: for each clip write when its last action ends and when its last
+  sound ends, and make the clip half a second longer than the later of the two. `make_edit.py` in the guitar film
+  checks the sounds and the Narrator (`GAP`); the pictures are checked on the audit sheets.
 - **Dynamic camera.** "can these camera angles be dynamic". Plan one purposeful move per shot (push,
   arc, crane, slide) and animate it in the Blender skeleton so the paint pass follows it.
 - **A different angle for each shot.** "I rly love dynamic angles so see if u can make the video more lively and
@@ -562,6 +706,18 @@ making the candle episode, not preferences she stated. The dated history behind 
   like phases and teleports a bit". So: a hop is in the air long enough to be seen going up, floating and coming
   down (at least three drawn poses, a quarter of a second), and he never jumps from one place to another: each move
   in a chain has arrived before the next starts. **Approved 2026-12-01** on the second reel: "looks good! i think we can put this into guidelines now".
+- **Nobody is stuck in the road.** Elaine, 2026-12-04, twice on the Up-balloons film: "why is sol stuck in the
+  pavement" (first cut, Sol) and "why is he stuck in the road" (remake, the tax collector). The paths are a layer
+  lying a few centimetres ABOVE the lawn, so anyone placed at lawn height while standing on a path has his feet
+  under it. Whoever stands or walks on a path, porch, mat or slab is placed at THAT surface's height (the hill's
+  `PATH_Z`), with his feet a little forward of his belly and the lens high enough to see the surface under them.
+  Check each character's feet and shadow on a still from the shot's camera, little Sols included.
+- **No two flat things at one height.** Elaine, 2026-12-04, with a still of the path's end showing through the
+  doorstep: "the pavement is zclipping with the road". The path's ribbon and the step's top were both at 7 cm, and
+  where they overlapped the renderer showed a see-through mix of the two. Every flat layer (lawn, path, slab, step,
+  mat, pond, blanket) gets its own height, at least half a centimetre from any layer of another colour it overlaps
+  (two pieces of the same path may share one), and each place where two meet is looked at on a full-size crop from
+  the shot's camera, in every shot that shows it: in the Up film the same overlap was in the door shot too.
 - **He stands on the ground.** "sol is floating which goes against nature" (2026-11-26). His feet touch the surface
   and his shadow in every frame; after a hop he comes back down. *(working practice)* The painter can leave him in
   the air after a hop: prefer a squash-and-spring with his feet planted, and measure his feet after any hop
@@ -647,6 +803,14 @@ Props must behave like real objects. Each rule below came from a clip she sent b
   should add more sols in the audience or smth". An audience of little Sols bounces, waves its arms and looks happy
   (happy-arc eyes on the keen ones), goes wild at the big moment, and is big (the guitar film went from 53 to 77 at
   the stage). They carry props only when the story has shown why.
+- **What a gag is about stays in the picture until the gag is over.** Elaine, 2026-12-06, on the memory film's V2,
+  where Sol's fish slipped off the hook and left the shot's left edge two frames later (the lens stayed on him, the
+  plop was only heard): "also can the fish be visible when it falls down". *(my reading)* If a thing falls, flies off,
+  breaks or lands, a shot shows it doing that, start to finish, big enough to read on a phone. *(working practice)*
+  The memory film's V3 gave the fall its own shot from low over the water: the fish drawn twice its size near the
+  lens, a white burst behind it while it hangs for a beat (it is the sky's colour), then the dive down the whole frame
+  and a splash. Check on stills that the falling thing crosses nobody's face on the way: the first try dived straight
+  down a little Sol's face.
 - **Nothing stays off-balance by itself.** "dont make the lamp stand up automatically sol should tilt
   it with his hand and when he raises his hand up it should topple down". A tilted prop stays tilted
   only while his hand is on it, and falls back when he lets go.
@@ -674,7 +838,21 @@ Props must behave like real objects. Each rule below came from a clip she sent b
 - **A pause after every narrator line, and whole takes.** Elaine, 2026-11-27: "after every time arthur says smth there
   needs to be a pause ... be really aware of like the pauses make sure that the video flows nicely", and "the 'second'
   from arthur is cut off. make sure that you put full audio for each thing". No take that starts or ends mid-sound.
-  **The gap between two narrator lines is 0.25 s** (Elaine, 2026-11-30: "ik how u said to leave a 0.5 gap between
+  **One exception, the cut-off ending:** when a film ends on a sound whose joke is being cut off (GET OUT), the
+  film CUTS INTO it: the picture and the sound stop 0.25 s before the sound would finish, with no rest after
+  (Elaine, 2026-12-05, of the Up film's ending: "wait can you cut the end like 0.25 its funny", then, when I had
+  only removed the quiet after the scream, "wait no i cut0.25 so the get out would be cut lol"). How: `TRIM` in
+  `film_plan.py` takes the frames off the last piece without a re-render; the sound's slice in `make_edit.py` is
+  0.25 s shorter and ends on the last frame; `"end_on"` in `edit.json` names that one sound so `episode_edit.py`
+  lets it end at the cut. Every other sound and cut keeps the quarter second.
+  **The gap between clips is 0.25 s** (Elaine, 2026-12-03, later, on guitar-v4, which was made with 0.5 s: "can we do
+  a 0.25 gap inbetween each stuff instead"; in the guitar film, `film_plan.py` `GAP = 0.25` and `TRIM`). Earlier the
+  same day she had asked for 0.5 s (on the guitar film's third cut: "lets keep the gaps between
+  clips 0.5 secconds. when smth has an animation it MUST end before u move on"). *(my reading)* A Narrator line, a
+  sound effect and the action in the picture are all over half a second or more before their clip ends, and two
+  Narrator lines are never closer than half a second; the rest of the rule is in section 4, "Not too fast". This
+  replaces the next sentence.
+  *Earlier:* the gap between two narrator lines was 0.25 s (Elaine, 2026-11-30: "ik how u said to leave a 0.5 gap between
   voices can we chop that to 0.25 instead and update the guidelines"). *(my reading)* 0.25 s of quiet is the gap when
   one line follows another with nothing happening in between; it replaces "about a second" (2026-11-27) and the 0.4 to
   0.5 s the edits used. A longer silence is still right where the picture needs it (a crash, a held reaction): that is
@@ -684,6 +862,10 @@ Props must behave like real objects. Each rule below came from a clip she sent b
   splash, water landing, drips) gets its own clear sound, timed to the frame it happens on. *(working practice)*
   Higgsfield's sound search (Epidemic Sound) has them; cut each to its event, peak-match to about -3 dB, keep the
   source list in the episode's `audio/sfx/`.
+- **A crowd of Sols cheers in squeaks.** Elaine, 2026-12-03, on the guitar film's crowd, which cheered with a
+  recording of people: "we dont need the human cheering instead can we just do the squeaking voices". The little
+  Sols' voices are the film's own squeak, many of them at different pitches (`episodes/guitar_noodle/audio/make_squeak_cheer.py`
+  builds the chorus). *(my reading)* No human voices for Sols anywhere: no cheering, laughing or gasping recordings.
 - **Cute sound effects.** "can we add like cute sound effects like squeaks". Small squeaks, boings and
   twinkles on Sol's actions. The candle set is in `episodes/candle_flame_up/audio/sfx/`.
 - **Emotion sounds for Sol's faces.** Elaine, 2026-11-27: "i also put smth in assets called emotion sounds there
@@ -711,22 +893,30 @@ Props must behave like real objects. Each rule below came from a clip she sent b
   playing that we dont cut to the next clip" and "the cuts between the clips are sometimes abrupt so leave some room for
   sound to end before u switch". Every sound effect and every narrator line finishes inside its own clip, with a
   beat of quiet before the picture changes. *(working practice)* `episode_edit.py` now fails the build if a take or a
-  sound effect ends less than `min_tail` (0.25 s) before its clip does. Make room by starting the line earlier,
+  sound effect ends less than `min_tail` (0.25 s) before its clip does; from 2026-12-03 the episode's own `make_edit.py` holds them to half a second (`GAP`). Make room by starting the line earlier,
   using more of the clip, or picking a shorter sound; never by letting it run over.
 - **PG meme sound effects** (Elaine, 2026-11-30: "how about we add the pg memes like GET OUT and FAAAAHH ... they
-  sound effects"). Clean meme clips dropped into the edit on the big moments; the Narrator never says them. One or
-  two a film, each once, on the impact frame of a hype beat, finishing inside its own clip and not over a narrator
+  sound effects"). Clean meme clips dropped into the edit on the big moments; the Narrator never says them. None or
+  one a film (2026-12-03), once, on the impact frame of a hype beat, finishing inside its own clip and not over a narrator
   line (the rule and its limits are in section 2). *(working practice)* The clips are in `assets/memes/`; an
   episode's `audio/make_sfx.sh` cuts them level-matched like the other effects (peak -3 dB, leading silence
   trimmed). They are other people's audio: for a paid ad, also build a cut without them and tell her, as with the
   music.
+- **No meme sounds.** Elaine, 2026-12-04, on the first cut of the Up-balloons film, which ended on the bruh: "also
+  lets skip on the meme sounds". *(my reading)* No meme clips in films from here on unless she asks for one again;
+  Sol's own emotion sounds (a different folder, her rule of 2026-12-02) stay. This replaces "none or one" below.
+  **She can ask for one by name:** the same evening, on that film's third cut, "wait can we add th get out sound at
+  the endd". It went in as the film's last sound, after the sigh, the film ending a quarter second later. Still
+  none unless she names one. **Then she had GET OUT itself cut off:** "wait can you cut the end like 0.25 its
+  funny" (2026-12-05, on the fourth cut), and when I had only removed the quiet after it, "wait no i cut0.25 so the
+  get out would be cut lol". The film now ends 0.25 s before the scream would finish: it stops mid-"OUT".
 - **Use her meme clips, and use each one for what it means.** Elaine, 2026-12-01, after putting eleven clips in
   `assets/memes/`: "i added some meme sound effects into the folder u can use in the video please use them", then
   "before u do that tho u might want to dive into the significance of these memes to understand their origin and
-  therefore you'll be able to use them correctly". **One or two clips a film, no more** (Elaine, 2026-12-02, on
-  the guitar film's first cut, which had six: "theres too many memes i said keep it 1-2 per video"; my earlier
-  reading that "please use them" lifted the limit was wrong). A clip goes in only where the picture is the situation
-  its meme is for: pick the one or two moments that fit best and leave the rest of the folder out. Before using a clip that is new to the folder, look up
+  therefore you'll be able to use them correctly". **None or one clip a film** (Elaine, 2026-12-03, on the guitar film's third cut, which had two: "too many meme
+  sounds i said 0 or 1 per video". On 2026-12-02, on its first cut, which had six: "theres too many memes i said keep
+  it 1-2 per video"; my earlier reading that "please use them" lifted the limit was wrong). A clip goes in only where
+  the picture is the situation its meme is for: pick the ONE moment that fits best, or none, and leave the rest of the folder out. Before using a clip that is new to the folder, look up
   where it comes from and how people use it, and add it below. Still each once, on the frame it happens, never over
   a Narrator line. What each one is (looked up 2026-12-01; Know Your Meme unless noted; the files were identified by
   transcribing them and by their shape, not by ear):
@@ -752,7 +942,28 @@ Props must behave like real objects. Each rule below came from a clip she sent b
     that is not serious.
   - `fading-scream`: a scream trailing off. Someone falling off, or being launched, into the distance. The file has
     0.75 s of silence before the scream.
+  - `get out`: the Tuco "GET OUT" scream (said to sound like Tuco Salamanca of Breaking Bad; on iFunny in 2023, big
+    on TikTok from April 2024; Know Your Meme). Laid over a video that is cut off abruptly right after it: someone
+    being thrown out, or the clip itself being ended. So it goes last, and the film cuts it off: it ends 0.25 s
+    before the scream does ("wait no i cut0.25 so the get out would be cut lol", 2026-12-05). Looked up 2026-12-04;
+    she added the file herself that night. In the Up film it lands as the tax collector stands at Sol's door with
+    the bill.
 - **Music:** use the songs she puts in `assets/music/`.
+- **If a film's song cannot be found, use one she already has.** Elaine, 2026-12-06: "btw if u cant find any music
+  just ues the ones that i have". *(my reading)* When a topic's own song is not in the folder and cannot be found or
+  fetched, do not stall or ask: pick a fitting track from `assets/music/` that has not been used yet, and write it in
+  the sheet's Music cell as usual.
+- **A film-inspired topic gets a song from that film.** Elaine, 2026-12-04, when the tracker's queue had become
+  topics taken from films, shows and games: "the prompts are all like very ghibli and film inspired ... search up
+  like a song from the things for exampled if its Up related the movie u search for Married life ost and then u
+  download the music ... and then put that into the music folder". Done that day for the 53 topics then on the sheet:
+  one song each, named `<Song> (<Film>).mp3` in `assets/music/` (for example `Married Life (Up).mp3`,
+  `Define Dancing (WALL-E).mp3`), so the film in a topic finds its file. For a new film topic with no file yet, find
+  the film's best-known track (an instrumental cue where there is one, since the Narrator talks over it) and add it
+  the same way. *(working practice)* They were fetched with yt-dlp from the composers' and labels' own uploads; these
+  are commercial recordings that YouTube and Instagram match automatically, so a video may be claimed, muted or
+  blocked in some countries: she was told. Several are songs with words (All Star, We Don't Talk About Bruno,
+  In Summer and others): keep those lower under the Narrator.
 - **No black at the end.** "when the clip ends cut the black"; she confirmed "yes no black at last clip".
   The video stops the moment the last clip stops, with no fade or cut to black. Picture and sound end on
   the same frame; trim the audio to the video length.
@@ -764,7 +975,9 @@ Props must behave like real objects. Each rule below came from a clip she sent b
   orange #F07B2A outline, like the captions; this replaces her sheet's "clean white serif with a soft shadow (no
   outline)" for the hook. *(my reading)* Rammetto is wide, so a two-line hook is smaller than the captions (66 px
   with an 8 px outline at 1080 wide in the broom film; captions are 105 and 12); the font, colours and proportions
-  are the captions'. She has not said whether the counter changes too: ask when a film first has one. Optionally, on the left, a running counter: "a small serif label with a
+  are the captions'. **Bigger (2026-12-04):** of the Up-balloons film's 56 px hook she said "lets make the title
+  bigger its too smol rn"; it is now 80 px with a 9 px outline, two lines filling the width. Break the hook into
+  lines short enough to be set at about 80 px. She has not said whether the counter changes too: ask when a film first has one. Optionally, on the left, a running counter: "a small serif label with a
   bigger number under it, ticking up as things get worse" ("Tabs Open", "Hours Until Deadline", "Sols in the Group
   Project"); "the last number should be absurdly big. This is the hook that keeps people watching to the end." All
   text goes on after the Kuwahara pass (composited last, or added in the edit). *(my reading)* The spoken-word
@@ -1219,7 +1432,10 @@ What her notes on the first cut (sections 1, 2, 5 and 6) turned into in the scen
 - **A reach is the arm, not a hop.** No squash or jump to touch something; his body stays whole and the arm goes.
 - **Thought bubble** (`build_bubble`, `bubble_put`): a white cloud of flat discs with two tail bubbles, turned to
   the lens, on twos like his other marks, about as wide as he is so its picture reads on a phone. Put it where the
-  sky is plain: over the moon it looked like one more bubble. One picture at a time, each up for half a second or more.
+  sky is plain: over the moon it looked like one more bubble. One picture at a time, each up for about a second and
+  a half, and the change between two pictures takes about 0.85 s: the old one shrinks away over about five poses,
+  the new one grows in over about five, and he looks at his bubble until it has gone (Elaine, 2026-12-03: "the
+  thought bubble should clip between objects slower"; a 0.4 s change was still read as a pop).
 - **A crowd that cheers** (`build_crowd(mood=, cheer=)`): each little Sol has its own energy and beat; they bounce,
   land with a squash, and the keen ones hold their arms up (scaled 2.1, or the nubs do not read at crowd size) with
   happy-arc eyes; `cheer=<film second>` sends all of them wild. They stand on the lit lawn (22 cm up), so a camera
@@ -1327,6 +1543,12 @@ Elaine, 2026-11-26.
   payload in Python so the caption is not wrapped in quotes. Instagram captions cannot be changed through
   the connector after posting. Her asking for the upload is the go-ahead for Instagram (rule below); making a YouTube
   video public still needs her word. Then set Status "Done" (rule above).
+  *(working practice, 2026-12-06)* The YouTube connection shares a daily API quota that can be used up (it was, twice,
+  on 2026-12-06): listing, reading and `videos.update` then answer `quotaExceeded` while the upload itself may still
+  go through. If so: upload private as usual, check it is not public with the public oEmbed address (it answers
+  Forbidden for a private video), and set and read back "not made for kids" after the quota resets at midnight
+  Pacific (a one-time `CronCreate` retry in the same session, or the next session). Never publish before that
+  read-back. The Instagram account id for the payload is the one in the last upload's log line.
 - **No caption check any more** (Elaine, 2026-12-01, when shown the broom film's caption and asked for a go: "wait
   can we change rule now that i dont look at caption i just immediately accept"). When she asks for an upload, post
   straight away with the sheet's Description cell as the caption, then tell her what went up, with the link. This
@@ -1379,5 +1601,12 @@ These still appear in older guides and in `CLAUDE.md` / `AGENTS.md`. They no lon
 | Draft at 720p, then a 1080p final pass | 720p is final (section 7) |
 | Not a sound on every face: sound, silent, sound (2026-11-27) | Every emotion gets its own sound, each over before the next emotion (section 6, 2026-12-02) |
 | More than one or two meme clips a film (a reading of "please use them", 2026-12-01) | One or two a film: "i said keep it 1-2 per video" (section 6, 2026-12-02) |
+| One or two meme clips a film (2026-12-02) | None or one: "i said 0 or 1 per video" (sections 2 and 6, 2026-12-03) |
+| None or one meme clip a film (2026-12-03) | None: "also lets skip on the meme sounds" (section 6, 2026-12-04) |
+| One minute at most (2026-11-29) | May run over a minute for pacing: "dont be afraid to go over 1 minute" (section 2, 2026-12-03) |
+| 0.5 s between clips (2026-12-03, on guitar-v3) | 0.25 s between clips (the same evening, on guitar-v4); an animation still ends before the cut (sections 4 and 6) |
+| Crowd Sols with arms stretched to 2.1 times their length so they read when raised (2026-12-02) | Short plump arms like Sol's own, roots well inside the body (section 3, 2026-12-03: "why tf are the arms detached") |
+| Background Sols only in soft orange and amber tints, no pink or teal (2026-11-28) | Each one a clean tier of her five-tier palette, mixed through a crowd (section 3, 2026-12-03) |
+| A recorded crowd cheer for the little Sols | They cheer in squeaks (section 6, 2026-12-03) |
 | Sol stands in front of the thing he plays; a short arm nub is enough | Beside it, arm stretched to reach, always joined to his body (sections 1 and 8, 2026-12-02) |
 | "Sol looks up for the whole Narrator turn" as a blanket rule | He looks up when addressed or answering and at the prop while demonstrating (a reading of her clip 1 example, not her words) |

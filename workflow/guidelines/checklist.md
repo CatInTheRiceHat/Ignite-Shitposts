@@ -1171,13 +1171,16 @@ Check these on every explanation film:
   her change of 2026-12-01, it was a white serif before)? If there is a counter on the left, does it tick up to an
   absurdly big last number?
 - [ ] Was all text added after the Kuwahara pass, and is it clear of the captions and of Sol's face?
-- [ ] Is the Narrator calm and deadpan through every hype beat?
+- [ ] Is the Narrator performed, not read flat (her note of 2026-12-06 overrules "calm and deadpan through every hype
+  beat"): CAPS on the words he leans on, the captions showing the same caps, one line he shouts, a quiet punchline after it?
 - [ ] No outlines, no mouth, no 3D motion blur, no AI video pass, no pure black shadows?
 - [ ] *(working practice)* Were the planned snap zooms, shakes, flashes, whip smears, card swaps and long holds given
   to the audit reviewer with their times?
 
 Open, asked 2026-11-30, with the answer being worked to until she replies (details on that page):
-1. Does the one ALL CAPS outburst a film go, now that the Narrator is deadpan throughout? Working answer: it goes.
+1. Does the one ALL CAPS outburst a film go, now that the Narrator is deadpan throughout? ANSWERED 2026-12-06: no. She
+   asked for a more expressive Narrator with an ALL CAPS shout ("SOL STOP FREAKING THINKING AVBOUT THE DAMN FISH") and
+   for caps ("lets play with caps and shit"). current-rules.md, section 2, "More expressive, and he may shout".
 2. "Halftone dots ... never on Sol or the set": only about the impact-burst card, or do the set's shadow dots (the
    comic-book look she liked on 2026-11-29) go too? Working answer: only the card; the set keeps them.
 3. Shock eyes "with tiny pupils" and smug eyes "closed in upward curves": new eye shapes, or the ones in the eyes
@@ -1252,7 +1255,7 @@ loosens the "one or two a film" below. **That reading was wrong.** Elaine, 2026-
   well and tell her, as already done for the music. No clips are saved in the project yet.
 
 - [ ] No swear words, and nothing bleeped or implied?
-- [ ] Meme sound clips ("GET OUT", "FAAAAHH" and the like): one or two in the film, each used once, on a hype beat,
+- [ ] Meme sound clips ("GET OUT", "FAAAAHH" and the like): none or one in the film (2026-12-03; it was one or two), each used once, on a hype beat,
   on the impact frame, not over a narrator line?
 - [ ] Is Bram flat throughout, reacting to what Sol decided and not describing what we can already see?
 
@@ -1405,9 +1408,315 @@ She watched `guitar-v2.mp4` and sent these, with four stills. Her words in quote
       the thought (a thought bubble, a look at what gave him the idea)?
 - [ ] For every thing in the frame: would a viewer ask "why is that there"? Then it explains itself or it goes.
 - [ ] Is the crowd cheering (bouncing, arms up, happy eyes), empty-handed unless the story says why, and big?
-- [ ] Meme clips: one or two in the whole film?
+- [ ] Meme clips: none or one in the whole film? (2026-12-03: "0 or 1 per video"; it was one or two)
 - [ ] Does every face Sol changes to on screen have its own emotion sound, on the frame it appears?
 - [ ] Is each emotion (or meme) sound over before the next face and its sound begin? (`make_edit.py` checks overlap.)
 - [ ] *(working practice)* No change of face on a cut (the new shot would open on the squash).
 - [ ] *(working practice)* A revised cut that goes to her has its own downloads of the catalogue's sounds.
+
+## The guitar film's fourth cut: Elaine's notes (2026-12-03, later)
+
+On guitar-v4 (69.5 s), made from the notes in the next section:
+- **"why tf are the arms detached"** (a still of a purple crowd Sol in s19). The crowd's arms were stretched thin
+  fins. Lasting: every Sol in the picture has short plump arms joined to the body, the crowd included.
+- **"can we just get rid of the last clip"**: the crowd's cheer (s21) is cut; the film ends on the smug close-up.
+  (This film only. It replaces "lets end after the crowd cheers" of the same day.)
+- **"can we do a 0.25 gap inbetween each stuff instead"**: a quarter second of rest after each clip's last action
+  and sound, not a half. Lasting. Nothing is cut in mid-move, as before.
+- **"remove fah sound"**: no meme clip in this film; the shock card has Sol's own shock sound. "None or one" stands.
+
+- [ ] Crowd Sols: short plump arms, visibly joined, in a close still from each crowd shot's camera?
+- [ ] A quarter second of rest after each clip's last action and last sound (not more, not less)?
+
+## The guitar film's third cut: Elaine's notes (2026-12-03)
+
+Her message, on guitar-v3 (59.7 s), with a still of three of the crowd (one orange, two paler): "claude can we fix
+the video i spot a couple of things that we ened to fix also dont be afraid to go over 1 minute its completly fine.
+firstly lets keep the gaps between clips 0.5 secconds. when smth has an animation it MUST end before u move on. also
+too many meme sounds i said 0 or 1 per video. the thought bubble should clip between objects slower. its too fast
+paced. [the still] same issue with tthe sols. also can the sols all be just the same color? we dont need the human
+cheering instead can we just do the squeaking voices also lets end after the crowd 'cheers'."
+
+- **Length.** "dont be afraid to go over 1 minute its completly fine". Lasting: the one-minute cap of 2026-11-29 is
+  lifted where the pacing needs the room. *(my reading)* Still a short, about a minute.
+- **Gaps.** "lets keep the gaps between clips 0.5 secconds". Lasting; replaces 0.25 s (2026-11-30). *(my reading)*
+  Half a second of rest at the end of each clip, after its last action and its last sound; Narrator lines at least
+  half a second apart.
+- **Animations finish.** "when smth has an animation it MUST end before u move on". Lasting.
+- **Memes.** "too many meme sounds i said 0 or 1 per video". Lasting; replaces "1-2" (2026-12-02).
+- **Pace.** "the thought bubble should clip between objects slower. its too fast paced", "same issue with tthe sols".
+  Lasting: pictures in a bubble stay about a second and a half and change over the best part of a second (her
+  words are about the CHANGE: at 0.4 s the fourth cut's first take was still measured as "a pop", so it is 0.85 s
+  now, the old picture shrinking away over about five poses and the new one growing in over about five); a crowd bounces about
+  once a second. *(my reading)* "the sols" is the crowd in her still: its cheer was 1.4 s at two bounces a second.
+- **Colour.** "can the sols all be just the same color?" Asked which colour, she pasted her five-tier palette
+  ("here i have hella shits look": Ember, Flare, Solaris, Cobalt, Nova, each Light / Base / Accent / Deep; the table
+  is in current-rules.md, section 3) and chose "Mix of all five tiers". Lasting: each little Sol is one clean tier
+  all over; a crowd mixes the five. No in-between tints.
+- **Cheer.** "we dont need the human cheering instead can we just do the squeaking voices". Lasting for crowds of Sols.
+- **Ending.** "lets end after the crowd 'cheers'". This film: the fork-and-heart bubble and the bruh are cut.
+
+- [ ] For every clip: when does its last action end, and its last sound? Does the clip run half a second past both?
+- [ ] Is anything cut in mid-move (a walk, a reach, a wave, a rocking, a bounce, a mark popping in)? Does he arrive
+      where he was going before the cut?
+- [ ] Are two Narrator lines ever closer than half a second?
+- [ ] Each picture in a thought bubble: on screen about a second and a half? Does the change take about 0.8 s
+      (several poses out, several in), and does he keep looking at the bubble until it has gone?
+- [ ] At each REST pose (the half second before a cut), look at what is directly behind his outline from that lens:
+      a speaker cone, a lamp, a post or a crowd Sol in the notch of his flame or on his tip reads as an ear, a hole or
+      an extra lobe. Move the lens, or leave that set piece out of the shot. Same for a prop that must read (the fork
+      in front of a lamp read as a lamp on a stick).
+- [ ] A crowd behind him: are the ones hidden behind his edge taken out (build_crowd hide=), so no tips show along
+      his side?
+- [ ] Anything put into a container goes in over the rim, lifted, not carried through its side.
+- [ ] The crowd: about one bounce a second, a cheer of about three seconds that comes to rest?
+- [ ] Is every background Sol painted in one clean tier of her palette (Accent outside, Base inside, Light face), the
+      five tiers mixed through a crowd, no in-between tints? Is Sol himself still the strongest colour?
+- [ ] No human voices for the little Sols (cheer, laugh, gasp): squeaks only?
+- [ ] Meme clips: none (Elaine, 2026-12-04: "lets skip on the meme sounds").
+
+## Up-balloons cut v1: Elaine's notes (2026-12-04)
+
+Her words are quoted in current-rules.md (sections 2, 3 and 6). Lasting:
+- [ ] Does the Narrator's first line state the question and Sol's funny reason for wanting it? Does the explanation
+      start straight after, with no long wordless set-up?
+- [ ] Is it a short, quick watch (about 40 to 45 s) with an entertaining plot and a payoff, the Narrator talking
+      through most of it?
+- [ ] No meme sounds.
+- [ ] Is the WHOLE scene detailed in every shot (far slopes, the ground near the lens, the lower half of the frame),
+      not only the patch around Sol?
+- [ ] Is Sol standing on the ground in every pose, feet showing, never sunk into it (slumps, squashes)?
+- [ ] Is EVERY character (little Sols too) standing on top of the path, porch or mat he is on, at that surface's
+      height, feet and shadow showing? ("why is he stuck in the road", 2026-12-04: the path lies above the lawn.)
+- [ ] Where two flat things meet (path and step, path and slab, mat, pond), are they at different heights, with a
+      clean edge on the still and no see-through mix? ("the pavement is zclipping with the road", 2026-12-04.)
+- [ ] Is the hook title big (about 80 px at 1080 wide, filling the width)? ("lets make the title bigger its too smol
+      rn", 2026-12-04, of a 56 px one.)
+- [ ] Do the Narrator's punchlines sound like a friend teasing, not a verdict? ("the you did not sounds too
+      condesending can we do 'You? yeah no.'", 2026-12-04.)
+- [ ] Does every little Sol seen close look like his tier's colour in the shot's own light, not grey? ("why is he ...
+      grey i told u to make the flams the 5 colors", 2026-12-04.) Fill light on him; confirm on a still.
+- [ ] Arms: joined and plump from every lens, no stretched arm seen from above ("same issue with the arm").
+- [ ] Does each floating emotion icon have its white circle behind it? (She likes it: "it helps it stand out".)
+
+## Memory-fish draft d1: what the reviewers found (reviewer findings, 2026-12-05; not Elaine's words)
+
+The memory film's `scene3d/probe.py` has these checks; copy it for the next film. It builds a shot without a picture and
+prints, frame by frame, what covers Sol (COVER), what lies against his outline (TOUCH), whether both eyes are wholly in
+the frame and uncovered (EYES), and which frame edges he and his bubble touch (EDGES). `PROBE_CAMS` tries lens spots.
+- [ ] Probe the key frames of every shot, the first and last frame of every push or pull included, before any still.
+- [ ] No lens looks straight down the line of his rod: seen end-on it is a stick through his fist.
+- [ ] A little Sol, a post or a bollard standing straight behind him is hidden from one lens and pokes out at his
+      shoulder or flame tip from a lens a little farther back (a push-out reveals it). TOUCH names it.
+- [ ] A fishing line hanging from a rod behind him stands straight up out of his head from a high lens.
+- [ ] Under a low sun a little Sol's long shadow can lie across him as a dark purple smear: check his feet and belly.
+- [ ] From a high lens his face sits at the bottom of his silhouette and reads as looking at the deck: tilt him up
+      when he is meant to watch his bubble or listen.
+- [ ] The clouds drift with the film's time (tens of metres by the last shot), and a cloud seen end-on is a tall narrow
+      column ("chimney smoke" on a post). Check the sky in the frame of each shot that looks along the clouds' rows.
+- [ ] Each icon's white disc is wholly in the frame, clear of his rod and of the bubble's little bubbles.
+- [ ] His thought bubble is wholly in the frame in every shot that shows him and it side by side.
+
+## Memory-fish draft d2: what the reviewers found (reviewer findings, 2026-12-05; not Elaine's words)
+
+- [ ] A close-up of his face always puts his flame in the hook's band at the top: keep his face patch below the hook's
+      last line (her rule: the hook may not sit on his face), or end the hook before that shot.
+- [ ] The hook stays clear of anything zoomed in on: a line or rod seen up close is a thick bar through its words.
+- [ ] A crowd Sol in a pale tier (solaris) seen from its shady side reads khaki, not yellow, even with the north fill:
+      give the end fishers a warm fill from the side the piece's lenses look from (light-linked, shadowless).
+- [ ] A foreground little Sol facing the lens puts its face in the caption band; one facing away is a sack. Keep a
+      background character's facing the same across cuts (a turn between shots reads as a continuity slip).
+- [ ] A rod or prop cut by the frame's edge down to its grip reads as a stick poking out of his fist: keep enough of it
+      in frame to read, or hold it where the lens sees it whole.
+- [ ] A thought bubble that follows his head swings with every nod and look up; a lens aimed at it then jumps. Fix
+      the bubble in place once it is open.
+- [ ] Little bubbles that trail to his head lie on his flame like white spots in a close-up, and under the captions:
+      leave them out of close-ups of the bubble.
+- [ ] Flat pictures made of parts at the same depth z-fight when one grows over another (a sun showing through a fish
+      as a blotch): give each part its own depth.
+- [ ] An icon's mark should go a beat before a snap zoom, so its disc is never cut by the frame on the zoom frame.
+- [ ] An expression swap is a pop (squash and bigger eyes): in a close-up it can push his eyes onto the captions.
+      Return to plain eyes without a second pop.
+- [ ] A hold of more than about 2 s with only a blink reads as a freeze-frame at the 12 fps audit: give it a push, a
+      shiver, a nod, or something crossing behind him.
+- [ ] Check every still with the edit's words laid over it (the hook, the counter at its widest value, a caption):
+      a frame alone does not show what the text will cover.
+- [ ] A rod held up at his side takes the space where the kit puts an icon on that side: put the icon over his head,
+      between the rod and his thought bubble.
+- [ ] Raising a close-up's lens to look down on a bubble over his head brings his whole face into the bottom of the
+      frame, under the captions. Keep that lens level and let only his flame tip show.
+- [ ] Sky clouds behind the counter or the hook make white text on cream: list the clouds in the frame of each shot the
+      text is on (`AIM_SCRIPT` cloud check), and leave a cloud out of a piece only where the shot before does not show it.
+
+## Memory-fish draft d3: what the reviewers found (reviewer findings, 2026-12-06; not Elaine's words)
+
+- [ ] A white "saved" flash must hide the whole flat picture: a white disc the picture's size leaves its ends showing,
+      and parts drawn in front of it (teeth, a brow) float on the white. Hide the parts for the flash instead.
+- [ ] Parts of a flat picture that drift apart must not cross each other on the way (a line sliding over the sun),
+      and every part keeps a margin inside its cloud at its biggest (the line's top, a pond's ends, a grown fish's tail).
+- [ ] A ring pulse going out from a picture runs through the captions and the counter: keep its reach inside the
+      clear band of that shot.
+- [ ] A fish on a line, his rod held up at his side, hangs on his flank or perches on his flame tip from a lens the
+      rod points toward: measure the fish's gap from his outline from each lens (`compscout.py`), then angle the rod
+      or turn the lens.
+- [ ] A push-in carries what sits near the frame's edge out of it: check his rod tip, the fish and the bubble on the
+      push's last frame, not only its first.
+- [ ] A lens flying in from far off sees a little Sol beside him at almost the same bearing: probe the whole fly-in
+      (every 4 frames), not only its end. Mid-flight it stood over his arm for a second.
+- [ ] Far things line up with his outline from one lens only: a lighthouse lamp became a spark on his head, a sail a
+      horn in the notch of his flame, a buoy a cap on his flame tip, a buoy beside a bubble's trail a third little
+      bubble. TOUCH does not name them: look at his outline on each still and leave the thing out of that piece.
+- [ ] Small props in a tray read as a face when two light round ones sit either side of a dark one: lay small props
+      irregularly, in mixed colours and long shapes.
+- [ ] Birds must read as birds at the 12 fps audit: white, with grey outer wings and black tips that flap. Small dark
+      diamonds read as soot or falling leaves.
+- [ ] A shocked hold under several caption lines needs small acting (a peer over the edge, a sigh), not only a
+      tremble; a listening shot of 3 s needs a tilt on a key word.
+- [ ] A thought bubble opening while the lens moves must open where the lens already shows the whole cloud, with what
+      is in it drawn on the cloud's white, not on sky of the same blue.
+- [ ] A one-word caption fitted to 20 px from the frame's sides looks cramped: fit it to the normal caption width.
+- [ ] A fishing line or rod tip of a little Sol behind him peeks out at his outline when he tilts or looks up: probe
+      every acting beat, or let that little Sol sit out the shot where it stands right behind him.
+
+## Memory-fish d4 stills: what Claude's own check found (2026-12-06; not Elaine's words)
+
+- [ ] Place background life (ducks, gulls) from the shot's real lens over the whole shot, not from a planned lens:
+      the s03b ducks, placed from the planned lens, never came past the right edge. Project them every few frames
+      (`objscout.py` in the session's checks) and look at the still.
+- [ ] Something that swims or flies on through a cut lands somewhere new in the next lens: the s07 ducks stopped
+      against his side, half behind him, in s07b. Check every shot it shows in; give each shot its own family if need be.
+- [ ] A snap zoom lifts everything in the sky: gulls flying level under the counter crossed it once the zoom came.
+      Check flight paths against the counter and captions through the zoom, to the end of the shot.
+- [ ] Far flocks in a shallow-focus close-up blur into grey specks, and one can sit on his flame tip: leave them out
+      of close-ups.
+- [ ] The counter pops in bigger than it rests: check clouds and edges against its pop-in size, not only its resting
+      size (d3, reader A: "8 cm" touched a cloud's tip as it popped in).
+
+## Memory-fish v1 audit: findings (reviewers and Claude, 2026-12-06; not Elaine's words)
+
+- [ ] A rod pointing at the lens hangs its fish along the rod, as if skewered. Hold it out across the lens's line of
+      sight and measure the fish's gap to the rod through every turn (`rodclear` in compscout2), not on one still.
+- [ ] From a high lens, a face held level reads as looking at the lens or the deck. To read as looking up to the voice
+      or the bubble he tips back further (about 13°) and turns toward it; check on a still from that lens.
+- [ ] A tight push-in takes his hands and rod out of the frame and lays the captions on his feet. End the push where
+      his feet sit above the caption text (y 1505 at 1080x1920).
+- [ ] From a high lens drawing back, his rod tip lands on whatever stands behind him (a fisher's fist). If no rod angle
+      clears it, that fisher sits the shot out.
+- [ ] Small things at the end of a caption line read as punctuation (a red buoy, a mug's rim). Look at what lies
+      behind the end of each caption line.
+- [ ] A prop's edge right under his fist reads as part of him (a tackle box lid became a stick in his hand).
+- [ ] Gulls 30 m off read as white sparkles or specks. Bring them within 16-20 m, bank them, and route them clear of
+      his head and his rod.
+- [ ] A sit-out switched on film time can land a frame off the cut: `(t + NOW) - NOW` is not exact. Compare the
+      frame-rounded piece time (`piece_t()`), and check the fishers' places on the frames either side of each cut.
+- [ ] `make_edit.py` only flags a piece that ends too soon after its line, never one that runs on too long. Before
+      rendering, read each piece's "room after the words" in `film_plan.py`'s table against its last action: past her
+      quarter second, a still tail shows (v1, reader B: c03 held 0.70 s after its last word, a 1.1 s voice gap across
+      the cut).
+- [ ] Gulls flying in only partway through a shot leave its opening bare. Bring them in at the cut (in from an edge)
+      and fly them out over an edge, not into the middle of the sky (v1, reader C: s11 plain until 47.9).
+- [ ] End a flock's leg with every bird out of the frame AND before any lens move that could carry them back in: s11's
+      lens begins easing back about 0.4 s before the bubble opens; a test leg that ran on into that ease brought the
+      gulls back into the frame a frame before they vanished.
+- [ ] A V of three on a steep climb strings out: the third bird trails far behind (300 px in s11). Use two there.
+- [ ] Probe every other frame through a lunge or step, not only a shot's first and last frames: as he moves toward the
+      lens his outline grows, and a swinging arm stub can land on a little Sol behind him (v1 s10: f45-f54, the ember
+      fisher). Keep that arm low for the shot, or move the little Sol.
+
+## Elaine, 2026-12-06: "the videos seem boring", and a music fallback
+
+Her words: "also the videos seem boring seems like ppl arent watching ot the end" and "btw if u cant find any music
+just ues the ones that i have". The checks below are Claude's reading of the first (proposed to her, not yet
+confirmed); the last is hers.
+
+- [ ] First two seconds: the film's funniest or strangest picture is on screen and the Narrator is already talking.
+- [ ] No Narrator line longer than about four seconds; in the first 20 s no gap in his voice over about 1.5 s.
+- [ ] Every explanation beat comes with its own visible change or gag; nothing is explained over a still Sol.
+- [ ] Something escalates from early on (a counter, a thing that grows).
+- [ ] The answer is said once. No recap line.
+- [ ] No shot of Sol only standing and listening.
+- [ ] Planned length about 30 to 38 s (actions still finish; each clip still rests a quarter second).
+- [ ] Music: the topic's own song if it can be found; otherwise an unused track from `assets/music/`, without asking.
+
+### Later the same day: "get straight to te shits"
+
+Her words, when asked whether to remake the memory film: "i feel like isntead of setting scene up we should like get
+straight to te shits". Hers:
+
+- [ ] No set-up shots: no fly-in, no opening line that explains who Sol is and what he is up to, no plan bubble before
+      the question. The film starts on the thing itself.
+
+How it was applied in the memory film's script V2 (Claude's reading; she had not seen that cut when this was written):
+
+- [ ] The question is the first thing said, over the result (the end state, the funniest picture); the answer is the
+      next line.
+- [ ] A piece that is cut from a script takes its sit-outs, gulls and ducks with it: with two cut times made equal, a
+      flock's leg of 0.2 s was left over and would have flashed into the next shot (found while re-timing c04).
+- [ ] The hook's three lines end at y 480 of 1920 and the captions start at 1530: an opening card with a thought bubble
+      is framed wider and aimed higher than the same card later in the film, and measured with the layout check.
+- [ ] A set whose life runs on the film's clock (boats, clouds, fishers) was checked at the seconds its shots had in
+      the earlier script. When pieces are re-ordered or dropped, keep each piece's set clock where its shots were checked
+      (memory film: `LAKE_T0` in clips.py) and re-check only the shots whose clock still moved. One did: a rowboat came
+      out from under the bubble at a piece's first frame.
+- [ ] Hiding a boat hides its rower too: the rower is posed on its own, not parented to the hull.
+
+### From the audit of the memory film's V2 (two fresh readers, 2026-12-06; technical findings, not Elaine's words)
+
+- [ ] Cutting the "listening" shots must not leave close-ups of the same thing back to back: V2 had three close-ups of
+      the thought bubble in a row (7.75 s without Sol's face), and cloud-to-cloud cuts at the same size read as jump
+      cuts. Alternate: Sol with the bubble, close on the bubble, Sol again. Put the beat in the shot with him and let
+      him react to it.
+- [ ] A snap zoom comes on the line's first word. Two seconds of a held hero pose before it read as a frozen picture.
+- [ ] A card that runs longer than it did before needs its hearts and sparkles checked for its whole length: on the
+      2.4 s glow card they rose from behind his arm (a half-heart sticking out of him); on the 1.5 s one they did not.
+- [ ] After changing a set's clock, probe every shot of that piece again, the ones "already checked" included: a white
+      sail stood at his shoulder for a whole shot, and the probe had been run on the other clock.
+- [ ] One composition for the film's first four seconds is still slow, however good the picture: the opening needs a
+      change about every second (a thing growing in steps through the question).
+- [ ] planned.txt lists every planned effect near the frame's edge too (the plop's ring by the lens was reported as a smear).
+
+### Elaine on the memory film's V2, 2026-12-06 (her words; the readings are mine)
+
+- [ ] "can we amke narator voice more expressive like 'SOL STOP FREAKING THINKING AVBOUT THE DAMN FISH'": the takes
+      are performed. Two reads of each line, caps and a tone tag in the text, a looser voice setting; the pieces are
+      timed to the takes that were picked. *(open)* "damn": see current-rules.md, section 2.
+- [ ] "lets play with caps and shit": the captions carry the caps of the script line (make_edit.py takes them from
+      film_plan.py's lines). Check each caption's width: a caps word is wider, and a shouted line breaks into one
+      word per caption, which suits it.
+- [ ] "also can the fish be visible when it falls down": in V2 the fish slipped off the hook and left the shot's
+      left edge two frames later; the lens stayed on Sol. *(my reading)* The thing a gag is about stays in the
+      picture until the gag is over: if it falls, a shot shows it falling and landing. *(technical)* A 13 cm prop
+      is about 100 px in a wide shot: give it its own shot, near the lens, and something bright behind it if it is
+      the sky's colour.
+
+### From the audit of the memory film's V3 (two fresh readers, 2026-12-06; technical findings, not Elaine's words)
+
+- [ ] When an event's time moves, look at every window built from it. A pan timed "from the end of his turn to just
+      before the wriggle" shrank from 0.43 s to 0.10 s when the wriggle moved up: the lens jumped in one frame, and
+      no still showed it. After re-timing a piece, list each camera move's length (anything under about a quarter
+      second that is not a planned snap is a bug) and look at two stills either side of it.
+- [ ] Check stills taken AT an effect's time show only the effect (every one of the frenzy's stills was a white
+      flash). Add frames between the beats.
+- [ ] A thing that has escaped needs air between it and what held it: hanging right at the tip of his rod, the
+      loose fish read as held up on the rod until it dived.
+- [ ] A new reaction in a wide shot must be big enough for that shot: a start of two frames of shut eyes read as a
+      blink, and a few degrees of lean did not read at all. A thing that changes size needs a lens close enough for
+      the change to be seen (30 px was not).
+- [ ] A card that got longer: check the counter against the biggest pose of what is under it (the whale's spring
+      touched "cm"), and give Sol a blink or a bounce for every second he holds a pose.
+- [ ] The same deck in two pieces has the same things on it (a tin stood on the towel in one piece and not the next).
+- [ ] Measure each line's level in the finished mix (volumedetect on its seconds), not only the takes: the quiet last
+      line sat 4 dB under the rest. A remix is a new file (the build will not overwrite a cut); compare its picture
+      with the audited cut frame by frame (psnr) and say which frames differ.
+- [ ] Reused pieces carry their old flaws into the new cut: list them again in its audit and its offer.
+
+### Elaine on the memory film's V3, 2026-12-06 (her words; the reading is mine)
+
+- [ ] "yes love the meotion lol have u tried using the [emotion] bar things? lets just try that for the next viceo":
+      the performed Narrator is confirmed. Next film: an emotion tag in square brackets on every Narrator line, written
+      into the script (V3 had them on seven of eight lines; she may not have known, the captions drop them), a second
+      tag inside a line where the mood turns, and the list of tags used told to her with the script.
+- [ ] "its good! its good" (on eight tagged test lines: excited, sarcastic, whispers, laughs, gasps + shouting,
+      cheerful + suspicious, disappointed + sighs, deadpan): these tags, and two tags in one line, are cleared for
+      the next script. She named no favourite.
 

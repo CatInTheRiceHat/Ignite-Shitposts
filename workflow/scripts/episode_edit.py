@@ -34,6 +34,11 @@ Optional (added for the 3D wet-shirt film, 2026-11-28; the defaults are the pain
 
   "min_tail":          seconds of room every narrator take and sound effect must leave before its clip ends, default 0.25
                        (Elaine, 2026-11-27: no sound still playing at a cut, and room for it to end before the switch).
+  "end_on":            optional: the file name of ONE sound effect in the LAST clip that may end at the film's last frame,
+                       with no min_tail room. To cut a sound off mid-way, give it a shorter slice that ends on the last
+                       frame (Elaine, 2026-12-05, of the GET OUT meme ending the Up film: "wait can you cut the end like
+                       0.25 its funny", then "wait no i cut0.25 so the get out would be cut lol"). Every other sound keeps
+                       min_tail.
 
 After building it checks the result and prints PASS/FAIL lines: no sound across a cut, room before each cut, length, picture and sound ending together, and no
 black at the end. It exits 1 if a check fails.
@@ -114,13 +119,30 @@ for take, ci, start, phrases in VOICE:
 # This ffmpeg build has no subtitle/drawtext filter, so each caption is a transparent PNG overlay.
 capdir = EP / "renders" / ("captions-" + OUT.stem)
 capdir.mkdir(parents=True, exist_ok=True)
-wide = [(round(width(t)), t) for _, _, t in events if width(t) > FW - 40]
+
+
+def fit_font(txt):
+    """The captions' font; for a single word too wide for the frame on its own (the memory film, 2026-12-05:
+    "reconsolidation," is 1102 px at 105), the same font a few sizes smaller, so the word is whole and in the frame."""
+    if width(txt) <= MAX_WIDTH:                                   # (the memory film's d3: fitted to 20 px from each edge, "reconsolidation," ran 26 px from the frame's sides)
+        return font
+    size = CFG.get("caption_size", 105)
+    while size > 60:
+        size -= 1
+        f2 = ImageFont.truetype(str(FONTDIR / "RammettoOne-Regular.ttf"), size)
+        if f2.getlength(txt) + 2 * STROKE <= MAX_WIDTH:
+            break
+    print(f"caption {txt!r} drawn at {size} px (one word wider than the frame at {CFG.get('caption_size', 105)})")
+    return f2
+
+
+wide = [(round(width(t)), t) for _, _, t in events if width(t) > FW - 40 and " " in t.strip()]
 if wide:
     sys.exit(f"caption wider than the frame: {wide}")
 caps = []
 for i, (a_, b_, txt) in enumerate(events):
     im = Image.new("RGBA", (FW, 300), (0, 0, 0, 0))
-    ImageDraw.Draw(im).text((FW // 2, 150), txt, font=font, fill="#FFFFFF", anchor="mm",
+    ImageDraw.Draw(im).text((FW // 2, 150), txt, font=fit_font(txt), fill="#FFFFFF", anchor="mm",
                             stroke_width=STROKE, stroke_fill="#F07B2A")
     f = capdir / f"cap{i:02d}.png"
     im.save(f)
@@ -176,6 +198,7 @@ black = [l for l in r.stderr.splitlines() if "black_start" in l]
 # "the cuts between the clips are sometimes abrupt so leave some room for sound to end before u switch".
 # Every narrator take and sound effect must END at least "min_tail" seconds (default 0.25) before its clip ends.
 MIN_TAIL = CFG.get("min_tail", 0.25)
+END_ON = CFG.get("end_on")                     # one sound effect in the last clip the film may be cut right after (see above)
 
 
 def flen(path):
@@ -184,13 +207,15 @@ def flen(path):
     return float(r.stdout.strip())
 
 
-tails = [(f"{take} in clip {ci + 1}", CLIPS[ci][1] - (start + flen(VOICE_DIR / take))) for take, ci, start, _ in VOICE]
-tails += [(f"{f} at {t_}s in clip {ci + 1}", CLIPS[ci][1] - (t_ + min(b_, flen(SFX_DIR / f)) - a_)) for f, a_, b_, ci, t_, _ in SFX]
-across = [f"{n} runs {-r:.2f}s past the cut" for n, r in tails if r < 0]
-tight = [f"{n} leaves {r:.2f}s" for n, r in tails if 0 <= r < MIN_TAIL - 1e-6]
+tails = [(f"{take} in clip {ci + 1}", CLIPS[ci][1] - (start + flen(VOICE_DIR / take)), False) for take, ci, start, _ in VOICE]
+tails += [(f"{f} at {t_}s in clip {ci + 1}", CLIPS[ci][1] - (t_ + min(b_, flen(SFX_DIR / f)) - a_), f == END_ON and ci == len(CLIPS) - 1)
+          for f, a_, b_, ci, t_, _ in SFX]
+across = [f"{n} runs {-r:.2f}s past the cut" for n, r, _ in tails if r < 0]
+tight = [f"{n} leaves {r:.2f}s" for n, r, ex in tails if 0 <= r < MIN_TAIL - 1e-6 and not ex]
+ended = [f"; {n} ends {r:.2f}s before the last frame (end_on)" for n, r, ex in tails if ex]
 checks = [
     ("no sound runs across a cut", not across, "; ".join(across) or "every take and sound effect ends inside its clip"),
-    (f"room before each cut ({MIN_TAIL}s)", not tight, "; ".join(tight) or f"least room {min(r for _, r in tails):.2f}s"),
+    (f"room before each cut ({MIN_TAIL}s)", not tight, "; ".join(tight) or f"least room {min(r for _, r, ex in tails if not ex):.2f}s" + "".join(ended)),
     ("length matches the clips", abs(vd - total) < 0.1, f"video {vd:.2f}s, planned {total:.2f}s"),
     ("picture and sound end together", abs(vd - ad) < 0.08, f"video {vd:.2f}s, audio {ad:.2f}s"),
     ("no black at the end", not black, black[0].split("]")[-1].strip() if black else "last 1.5s clean"),

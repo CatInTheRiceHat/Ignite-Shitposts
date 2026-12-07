@@ -21,13 +21,19 @@ card, spotlight), a "What if ___?" hook and an optional counter added after the 
 Narrator. All in Blender EEVEE, lineless, mouthless. How it is applied and what is still to check with her:
 `workflow/guidelines/current-rules.md`, sections 2, 3, 4 and 6.
 
+**2026-12-06: the Narrator is performed, not flat.** Elaine, on the memory film: "can we amke narator voice more
+expressive like 'SOL STOP FREAKING THINKING AVBOUT THE DAMN FISH'", "lets play with caps and shit". This overrules
+"calm, deadpan Narrator" above: CAPS on the words he leans on (captions show them), one shouted line a film, tone tags.
+How it is done, and the open question about "damn": `workflow/guidelines/current-rules.md`, section 2, "More expressive,
+and he may shout".
+
 **Read `workflow/guidelines/current-rules.md` first.** It is the one-page summary of everything Elaine
 has asked for (Sol, script, look, motion, props, sound, pipeline) and the step-by-step way an episode is
 made. Where an older line in this file disagrees with it (on-twos, paired stills, Sol's voice), that page
 wins. Fold new lasting feedback into it as well as the checklist.
 
-Latest finished episode (2026-12-02): **Why Does A Guitar String Look Like A Wavy Noodle On A Phone Camera?**,
-workflow/episodes/guitar_noodle/ (before it: the broom film, workflow/episodes/broom_balance/). New topics come from the tracker sheet (current-rules.md, section 10).
+Latest finished episode (2026-12-06): **Do Memories Really Change Every Time You Replay Them Like In Inside Out?**,
+workflow/episodes/memory_fish/ (before it: the Up film, workflow/episodes/up_balloons/). New topics come from the tracker sheet (current-rules.md, section 10).
 Preserve every earlier episode folder (escalator, fire_discovery and the rest).
 
 Read `workflow/AGENTS.md`, `workflow/README.md` and the linked creative guides
